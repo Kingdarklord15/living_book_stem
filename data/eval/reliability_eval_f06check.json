@@ -1,0 +1,140 @@
+{
+ "tag": "f06check",
+ "generated_at": "2026-11-25T05:22:28.779485+00:00",
+ "elapsed_s": 25.9,
+ "llm_unavailable_rows": [],
+ "summary": {
+  "overall": {
+   "n": 1,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 66.7,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 3,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 1
+   }
+  },
+  "figure": {
+   "n": 1,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 66.7,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 3,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "f06",
+   "category": "figure",
+   "question": "What does Figure 3-1 illustrate about wavefronts and ray aberrations?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    129,
+    130,
+    156,
+    158,
+    159,
+    161,
+    162,
+    164,
+    165,
+    166
+   ],
+   "evidence_pages": [
+    130,
+    129,
+    156,
+    128,
+    128,
+    128,
+    15,
+    622,
+    105
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    130,
+    129,
+    128
+   ],
+   "citation_precision_gold": 66.7,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 130,
+     "quote": "Figure 3-1. Relationship between ray deviation and the aberration function in one dimension",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 129,
+     "quote": "Figure 3-1 is based upon a diagram by Scherzer and illustrates the relationship between wavefronts and ray aberrations (Scherzer 1949 ). From the figure, it is apparent that ray deviations depend upon the gradient of the aberration function",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 128,
+     "quote": "The relationship between these two approaches can be understood by recalling that a ray travels perpendicular to a wavefront (surface of constant phase)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 3-1 illustrates the relationship between wavefronts and ray deviations (ray aberrations) in one dimension, showing that ray deviations depend upon the gradient of the aberration function.\n\n### Intuitive Explanation\nImagine light or electron waves traveling together as a wavefront. When lenses have imperfections, or aberrations, different parts of the wavefront are delayed or distorted by varying amounts. Figure 3-1 shows that the direction a specific ray travels is perpe",
+   "answer": "### Direct Answer\nFigure 3-1 illustrates the relationship between wavefronts and ray deviations (ray aberrations) in one dimension, showing that ray deviations depend upon the gradient of the aberration function.\n\n### Intuitive Explanation\nImagine light or electron waves traveling together as a wavefront. When lenses have imperfections, or aberrations, different parts of the wavefront are delayed or distorted by varying amounts. Figure 3-1 shows that the direction a specific ray travels is perpendicular to the wavefront, and how much that ray bends or deviates away from its ideal path depends directly on how steeply the wavefront is distorted—specifically, the gradient (or slope) of the aberration function.\n\n### Detailed Technical Explanation\nBased on a diagram by Scherzer (1949), Figure 3-1 depicts the one-dimensional relationship between ray deviations and the aberration function (Ch. 3, PDF p.130 / Book p.120). In geometrical optics, a ray always travels perpendicular to a wavefront (which is a surface of constant phase) (Ch. 3, PDF p.128 / Book p.118). From the figure and associated discussion, it is apparent that ray deviations depend upon the gradient of the aberration function, expressed approximately as $\\delta \\approx d\\chi / dr$ (Ch. 3, PDF p.130 / Book p.120). Alternatively, this definition of ray deviation can be used as a starting point to define a geometrical aberration function whose gradient yields the ray deviation (Ch. 3, PDF p.129 / Book p.119).\n\n### Figure 3–1 (PDF p.130 / Book p.120)\n\n**Stated in the caption:** Relationship between ray deviation and the aberration function in one dimension. We can see that δ ≈ d χ / dr . Based on Scherzer ( 1949 ).\n\n**Stated in the surrounding text:** Figure 3–1 is based upon a diagram by Scherzer and illustrates the relationship between wavefronts and ray aberrations (Scherzer 1949 ). From the figure, it is apparent that ray deviations depend upon the gradient of the aberration function.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The layout of the labels 'Wavefront', 'Ray', 'δ', and 'dχ/dr' relative to one another represents how the slope of a distorted wavefront dictates the angular deflection of individual rays.\n\n### Equations & Definitions\nδ ≈ dχ / dr\n\nwhere:\n- δ = ray deviation\n- χ = aberration function\n- r = coordinate/radius",
+   "latency_s": 25.9
+  }
+ ]
+}

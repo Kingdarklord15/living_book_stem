@@ -1,0 +1,984 @@
+{
+  "total_new_questions": 20,
+  "passed": 16,
+  "failed": 4,
+  "pass_rate_pct": 80.0,
+  "results": [
+    {
+      "id": "new-01",
+      "topic": "History and Field Emission Gun",
+      "question": "What did Manfred von Ardenne accomplish in his 1938 paper regarding STEM, and how did Albert Crewe's development of the field emission gun in the late 1960s transform the field?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 6,
+      "citations": [
+        {
+          "chunk_id": "chunk_00009",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.1 Baron Manfred von Ardenne",
+          "pdf_page": 12,
+          "book_page": "1",
+          "supporting_passage": "The first STEM was designed and constructed by Manfred von Ardenne in Berlin in 1937\u20131938.",
+          "rerank_score": 6.7796
+        },
+        {
+          "chunk_id": "chunk_00011",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.1 Baron Manfred von Ardenne",
+          "pdf_page": 13,
+          "book_page": "2",
+          "supporting_passage": "von Ardenne\u2019s motivation for developing the STEM was his realization that the transmitted electrons would not need to be refocused to form a high-resolution image, merely detected, and hence the resolution of a STEM image would not be degraded by chromatic aberration of the imaging lenses, as was the case with the TEM (von Ardenne 1985 ).",
+          "rerank_score": 5.6689
+        },
+        {
+          "chunk_id": "chunk_00013",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.2 Development of TEM",
+          "pdf_page": 14,
+          "book_page": "3",
+          "supporting_passage": "In 1944 von Ardenne\u2019s STEM equipment was destroyed in an air raid, and a STEM was not developed again until the field emission gun was successfully incorporated over 20 years later by Albert Crewe.",
+          "rerank_score": 8.3965
+        },
+        {
+          "chunk_id": "chunk_00022",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.3 The Crewe Innovations",
+          "pdf_page": 17,
+          "book_page": "6",
+          "supporting_passage": "He advocates the STEM mode of operation because of the fact that the critical resolution-limiting optics are positioned before the beam strikes the specimen, allowing great flexibility in the nature of the detector.",
+          "rerank_score": 4.0074
+        },
+        {
+          "chunk_id": "chunk_01374",
+          "chapter_id": "ch-15",
+          "chapter_number": 15,
+          "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+          "section": "15.1 Introduction",
+          "pdf_page": 619,
+          "book_page": "616",
+          "supporting_passage": "It is useful to remember that Crewe\u2019s work was preceded by the development of the STEM concept by von Ardenne ( 1938 , 1940 , 1985 ), and a demonstration by Zworykin, Hillier, and Snyder ( 1942 ) that a cold field emitter can be a useful source of electrons. But these developments were \u201cahead of their time:\u201d the detectors, the electronics, the ultra-high vacuum technology, and the computers necessary for a practical STEM did not yet exist.",
+          "rerank_score": 6.3831
+        },
+        {
+          "chunk_id": "chunk_01373",
+          "chapter_id": "ch-15",
+          "chapter_number": 15,
+          "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+          "section": "15.1 Introduction",
+          "pdf_page": 619,
+          "book_page": "616",
+          "supporting_passage": "Once their new STEM was working well, Crewe\u2019s group progressed quickly onto imaging of single heavy atoms\u2013\u2013a significant first in electron microscopy (Crewe et al. 1970 )\u2013\u2013and also to a demonstration of the power of Electron Energy Loss Spectroscopy (EELS) carried out in the STEM (Isaacson and Johnson 1975 ).",
+          "rerank_score": 3.4143
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 12,
+          "book_page": "1",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 13,
+          "book_page": "2",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 14,
+          "book_page": "3",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 17,
+          "book_page": "6",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 619,
+          "book_page": "616",
+          "chapter_id": "ch-15",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 619,
+          "book_page": "616",
+          "chapter_id": "ch-15",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 6 citations"
+      ],
+      "answer_preview": "### Direct Answer\nIn his 1938 papers, Manfred von Ardenne designed and constructed the first STEM, demonstrating an initial resolution of 40 nm on ZnO crystals (and later 10 nm) and showing how detectors could be arranged for bright-field or dark-field transmission as well as surface reflection/seco",
+      "full_answer": "### Direct Answer\nIn his 1938 papers, Manfred von Ardenne designed and constructed the first STEM, demonstrating an initial resolution of 40 nm on ZnO crystals (and later 10 nm) and showing how detectors could be arranged for bright-field or dark-field transmission as well as surface reflection/secondary imaging. Over 20 years later, Albert Crewe's successful incorporation of the field emission gun in the late 1960s transformed the field by overcoming previous noise and brightness limitations, enabling practical high-resolution STEM, the imaging of single heavy atoms, and the development of electron energy loss spectroscopy (EELS).\n\n### Intuitive Explanation\nManfred von Ardenne invented the STEM concept because he realized that scanning with a tiny electron beam meant you did not need to use complex lenses to focus the electrons *after* they passed through the sample\u2014saving the image from blur caused by lens defects. However, his early machine suffered terribly from image noise and was ahead of its time. Decades later, Albert Crewe brought the field emission gun (FEG) to the STEM, providing an intense, bright electron source that conquered the noise problem, eventually making it possible to see individual heavy atoms and measure energy losses from the sample.\n\n### Detailed Technical Explanation\nManfred von Ardenne designed and constructed the first STEM in Berlin in 1937\u20131938 (Ch. 1, PDF p.12 / Book p.1). In his 1938 publications, he showed an image of ZnO crystals demonstrating a resolution of 40 nm in the scan direction, followed by a fourfold improvement to 10 nm in a paper submitted later that year (Ch. 1, PDF p.12 / Book p.1). He demonstrated that detectors could be configured for bright-field or dark-field transmission imaging, as well as reflection or secondary imaging of solid surfaces (Ch. 1, PDF p.12 / Book p.1). His primary motivation was that transmitted electrons would not need to be refocused to form a high-resolution image, thereby avoiding chromatic aberration degradation inherent in conventional TEM imaging lenses (Ch. 1, PDF p.14 / Book p.3). Nonetheless, von Ardenne's early STEM was severely limited by noise, and a practical STEM was not successfully re-developed until over 20 years later when Albert Crewe incorporated the field emission source (Ch. 1, PDF p.14 / Book p.3, Ch. 1, PDF p.619 / Book p.616).\n\nAlbert Crewe advocated for the STEM mode because positioning the critical resolution-limiting optics before the beam strikes the specimen offers great flexibility in detector design (Ch. 1, PDF p.17 / Book p.6). Although earlier workers like von Ardenne and Zworykin et al. (1942) utilized or conceptualized cold field emitters, those early developments lacked the necessary detectors, electronics, ultra-high vacuum technology, and computers to make the STEM practical (Ch. 15, PDF p.619 / Book p.616). Crewe's successful implementation of the field emission gun transformed the field by providing a high-brightness source that overcame previous limitations. Crewe's group rapidly progressed to imaging single heavy atoms and demonstrating electron energy loss spectroscopy (EELS) in the STEM, which inspired widespread adoption of analytical electron microscopy (Ch. 15, PDF p.619 / Book p.616).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept."
+    },
+    {
+      "id": "new-02",
+      "topic": "Reciprocity and Detector Efficiency",
+      "question": "According to Chapter 2, how does the principle of reciprocity establish equivalence between bright-field STEM and conventional TEM, and why is STEM BF less electron-efficient than CTEM?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_00202",
+          "chapter_id": "ch-2",
+          "chapter_number": 2,
+          "chapter_title": "The Principles of STEM Imaging",
+          "section": "2.3 Interference Between Overlapping Discs",
+          "pdf_page": 104,
+          "book_page": "93",
+          "supporting_passage": "Applying this concept to STEM (Cowley 1969 , Zeitler and Thomson 1970 ), it becomes clear that the STEM imaging optics (before the sample) are equivalent to the imaging optics (after the sample) in the conventional TEM (CTEM).",
+          "rerank_score": 7.9933
+        },
+        {
+          "chunk_id": "chunk_00214",
+          "chapter_id": "ch-2",
+          "chapter_number": 2,
+          "chapter_title": "The Principles of STEM Imaging",
+          "section": "2.5 Resolution Limits",
+          "pdf_page": 109,
+          "book_page": "98",
+          "supporting_passage": "It should be pointed out, however, that BF imaging in STEM is much less efficient of electrons than that in CTEM because the small detector does not collect the majority of the electrons in the detector plane.",
+          "rerank_score": 6.5349
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 104,
+          "book_page": "93",
+          "chapter_id": "ch-2",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 109,
+          "book_page": "98",
+          "chapter_id": "ch-2",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nAccording to Chapter 2, the principle of reciprocity establishes that the imaging optics before the sample in STEM are equivalent to the post-specimen imaging optics in conventional TEM (CTEM), while the STEM detector plane plays a role similar to the CTEM illumination configuratio",
+      "full_answer": "### Direct Answer\nAccording to Chapter 2, the principle of reciprocity establishes that the imaging optics before the sample in STEM are equivalent to the post-specimen imaging optics in conventional TEM (CTEM), while the STEM detector plane plays a role similar to the CTEM illumination configuration. Consequently, image contrast has the same form in both techniques. However, bright-field (BF) STEM is less electron-efficient than CTEM because its small axial detector does not collect the majority of electrons present in the detector plane.\n\n### Intuitive Explanation\nImagine running the microscope optics backward in time (reversing the electron path). In conventional TEM (CTEM), you flood the sample with a broad, parallel beam of electrons and use lenses after the sample to magnify and project the image. In STEM, you instead focus the electrons into a tiny, sharp probe before the sample and scan it across, collecting the transmitted beam on a tiny detector in the far field. Because the electron paths are reversible (the principle of reciprocity), these two configurations yield the exact same image contrast. However, because BF STEM uses a very small detector on the optical axis to look at just a tiny point in the diffraction pattern, it throws away most of the electrons that pass through the sample, making it far less electron-efficient than a CTEM setup that forms a full-field image simultaneously.\n\n### Detailed Technical Explanation\nUnder the condition of elastic scattering where all electron waves possess the same energy, electron propagation is time-reversible (Ch. 2, PDF p.103 / Book p.92). Points in an original detector plane can be swapped with electron sources, and the source replaced with a detector, yielding similar intensity patterns (Ch. 2, PDF p.103 / Book p.92). In CTEM, ideal imaging involves illuminating the sample with coherent plane-wave illumination and utilizing post-specimen optics to form a magnified image; reversing this pathway reveals the STEM BF configuration where a demagnified image of the source is scanned across the sample, and plane-wave transmission is detected via a small detector placed on the optic axis in the far field (Ch. 2, PDF p.104 / Book p.93). Experimentally, this leads to identical image contrast forms (Ch. 2, PDF p.104 / Book p.93). Despite sharing the standard phase contrast imaging form and phase contrast transfer function controlled by lens aberrations (Ch. 2, PDF p.109 / Book p.98), BF imaging in STEM suffers from lower electron efficiency because the small detector fails to collect the vast majority of electrons present in the detector plane (Ch. 2, PDF p.109 / Book p.98).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-03",
+      "topic": "Ronchigram Infinite Magnification",
+      "question": "In the electron Ronchigram, under what exact probe focus condition does infinite magnification occur, and what visual features characterize this condition?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 3,
+      "citations": [
+        {
+          "chunk_id": "chunk_00210",
+          "chapter_id": "ch-2",
+          "chapter_number": 2,
+          "chapter_title": "The Principles of STEM Imaging",
+          "section": "2.3 Interference Between Overlapping Discs",
+          "pdf_page": 107,
+          "book_page": "96",
+          "supporting_passage": "As the defocus is reduced to zero, the apparent magnification of the shadow increases until at zero defocus the shadow has infinite magnification, and the disc overlap region contains a uniform intensity.",
+          "rerank_score": -0.4469
+        },
+        {
+          "chunk_id": "chunk_00270",
+          "chapter_id": "ch-3",
+          "chapter_number": 3,
+          "chapter_title": "The Electron Ronchigram",
+          "section": "3.5 Where This Description Fails",
+          "pdf_page": 133,
+          "book_page": "123",
+          "supporting_passage": "We have seen that the magnification in the Ronchigram depends on the inverse of the matrix H K . When the determinant of a matrix is zero, the inverse does not exist.",
+          "rerank_score": 4.5103
+        },
+        {
+          "chunk_id": "chunk_00274",
+          "chapter_id": "ch-3",
+          "chapter_number": 3,
+          "chapter_title": "The Electron Ronchigram",
+          "section": "3.5 Where This Description Fails",
+          "pdf_page": 135,
+          "book_page": "125",
+          "supporting_passage": "Although purely examining these circles is unlikely to provide a completely general method, it is an extremely useful manual method to measure aberrations, since these rings of infinite magnification are often easily observed by eye (Figure 3\u20133 ).",
+          "rerank_score": 4.1834
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 107,
+          "book_page": "96",
+          "chapter_id": "ch-2",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 133,
+          "book_page": "123",
+          "chapter_id": "ch-3",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 135,
+          "book_page": "125",
+          "chapter_id": "ch-3",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 3 citations"
+      ],
+      "answer_preview": "### Direct Answer\nInfinite magnification in the electron Ronchigram occurs when the defocus (or lens aberrations) is reduced to zero, corresponding to the condition where the determinant of the matrix $H_K$ (composed of second derivatives of the aberration phase function $\\chi$) is zero.\n\n### Intuit",
+      "full_answer": "### Direct Answer\nInfinite magnification in the electron Ronchigram occurs when the defocus (or lens aberrations) is reduced to zero, corresponding to the condition where the determinant of the matrix $H_K$ (composed of second derivatives of the aberration phase function $\\chi$) is zero.\n\n### Intuitive Explanation\nIn physical terms, as the defocus of the probe is reduced to zero, the shadow image formed in the Ronchigram expands and its apparent magnification increases until, at exactly zero defocus, the magnification becomes infinite and the shadow image fills out.\n\n### Detailed Technical Explanation\nThe magnification in the Ronchigram depends on the inverse of the matrix $H_K$. When the determinant of this matrix is zero, the inverse does not exist and the magnification tends to infinity (Ch. 3, PDF p.133 / Book p.123). Specifically, for the simple case of pure defocus, as the defocus is reduced to zero, the apparent magnification of the shadow increases until at zero defocus the shadow has infinite magnification (Ch. 2, PDF p.107 / Book p.96). These loci of infinite magnification appear visually as rings or circles of infinite radial and azimuthal magnification that are often easily observed by eye and can be used to measure aberrations (Ch. 3, PDF p.135 / Book p.125).\n\n### Equations & Definitions\ndet(H_K) = \u03c7_uu \u03c7_vv - \u03c7_uv \u03c7_vu = 0\n\nWhere:\n- \u03c7_uu = \u2202^2 \u03c7 / \u2202u^2\n- \u03c7_vv = \u2202^2 \u03c7 / \u2202v^2\n- \u03c7_uv = \u2202^2 \u03c7 / (\u2202u \u2202v)\n- \u03c7_vu = \u2202^2 \u03c7 / (\u2202v \u2202u)\n- \u03c7 represents the aberration phase function"
+    },
+    {
+      "id": "new-04",
+      "topic": "Scherzer Theorem",
+      "question": "Why does Scherzer's 1936 theorem prove that round, static, rotationally symmetric electron lenses must always have positive spherical aberration Cs?",
+      "verdict": "FAIL_ABSTAINED",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "citations": [],
+      "pdf_citation_checks": [],
+      "notes": [
+        "Model abstained on a valid answerable STEM question"
+      ],
+      "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+      "full_answer": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "new-05",
+      "topic": "Chromatic Aberration Correction",
+      "question": "How do combined electrostatic and magnetic quadrupoles enable chromatic aberration (Cc) correction in STEM as described in Chapter 5?",
+      "verdict": "FAIL_ABSTAINED",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "citations": [],
+      "pdf_citation_checks": [],
+      "notes": [
+        "Model abstained on a valid answerable STEM question"
+      ],
+      "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+      "full_answer": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "new-06",
+      "topic": "Low Voltage STEM Damage",
+      "question": "Why is 60 keV or lower operating voltage advantageous for STEM imaging of 2D graphene, and what damage mechanism does lowering the voltage avoid?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_01371",
+          "chapter_id": "ch-15",
+          "chapter_number": 15,
+          "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+          "section": "15.1 Introduction",
+          "pdf_page": 618,
+          "book_page": "607",
+          "supporting_passage": "The scanning transmission electron microscope (STEM) is now able to produce electron probes as small as 1 \u00c5 at 60 keV, a primary energy that is low enough to avoid direct knock-on damage in materials made of light atoms such as graphene.",
+          "rerank_score": 4.2475
+        },
+        {
+          "chunk_id": "chunk_01278",
+          "chapter_id": "ch-13",
+          "chapter_number": 13,
+          "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+          "section": "13.7 Future Challenges, Developments and Opportunities",
+          "pdf_page": 576,
+          "book_page": "573",
+          "supporting_passage": "Since atom motion is most likely caused by knock-on damage processes, this problem should be reduced or mostly eliminated by working at low voltage.",
+          "rerank_score": 1.921
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 618,
+          "book_page": "607",
+          "chapter_id": "ch-15",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 576,
+          "book_page": "573",
+          "chapter_id": "ch-13",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nOperating at 60 keV or lower is advantageous for STEM imaging of 2D graphene because it is low enough to avoid direct knock-on (displacement) damage, allowing the same patch of graphene to be observed for extended periods without structural alteration.\n\n### Intuitive Explanation\nIm",
+      "full_answer": "### Direct Answer\nOperating at 60 keV or lower is advantageous for STEM imaging of 2D graphene because it is low enough to avoid direct knock-on (displacement) damage, allowing the same patch of graphene to be observed for extended periods without structural alteration.\n\n### Intuitive Explanation\nImagine firing microscopic bullets (electrons) at a delicate sheet of chicken wire (graphene). If the bullets are moving too fast (high voltage like 100 keV), they hit the carbon atoms hard enough to knock them straight out of their positions, rapidly punching holes in the sheet. By slowing the bullets down to 60 keV or below, their kinetic energy drops below the damage threshold required to displace the light carbon atoms, preserving the sample so you can watch it peacefully for hours.\n\n### Detailed Technical Explanation\nOperating a scanning transmission electron microscope at primary energies of 60 keV or lower\u2014a regime termed 'gentle STEM'\u2014is low enough to avoid direct knock-on damage in light-atom materials such as graphene (Ch. 15, PDF p.618 / Book p.607). At 100 keV (above the knock-on threshold), holes are rapidly drilled into graphene, whereas at 60 keV (below the threshold), the same patch of graphene can be observed for minutes to hours without substantial changes (Ch. 15, PDF p.618 / Book p.607). Atom motion and structural degradation in these systems are primarily caused by knock-on damage processes, which are significantly reduced or mostly eliminated by working at low voltages (Ch. 13, PDF p.576 / Book p.573). Furthermore, aberration-corrected STEMs operating at 60 kV or below offer much higher scattering cross sections for both imaging and spectroscopy signals, which is advantageous for smaller objects provided that ionization damage is not the limiting factor (Ch. 13, PDF p.576 / Book p.573).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-07",
+      "topic": "HAADF Incoherence and Z-contrast",
+      "question": "Why does High-Angle Annular Dark-Field (HAADF) imaging suppress coherent diffraction contrast and produce incoherent Z-contrast images?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 3,
+      "citations": [
+        {
+          "chunk_id": "chunk_00222",
+          "chapter_id": "ch-2",
+          "chapter_number": 2,
+          "chapter_title": "The Principles of STEM Imaging",
+          "section": "2.7 Annular Dark-Field Imaging",
+          "pdf_page": 113,
+          "book_page": "102",
+          "supporting_passage": "It was later proposed that high scattering angles ( \u223c 100 mrad) would enhance the compositional contrast (Treacy et al. 1978 ) and that the coherent effects of elastic scattering could be neglected because the scattering was almost entirely thermally diffuse (Howie 1979 ).",
+          "rerank_score": 6.9706
+        },
+        {
+          "chunk_id": "chunk_00054",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.5 The High-Angle Annular Dark Field (HAADF) Signal",
+          "pdf_page": 31,
+          "book_page": "20",
+          "supporting_passage": "Thus, unless the annular detector accepts only fairly large scattering angles ( \u03b8 > 40 mrad), it will collect the coherent (Bragg) scattering as well as the diffuse signal.",
+          "rerank_score": 9.1664
+        },
+        {
+          "chunk_id": "chunk_00829",
+          "chapter_id": "ch-8",
+          "chapter_number": 8,
+          "chapter_title": "STEM Tomography",
+          "section": "8.5 STEM HAADF Tomography",
+          "pdf_page": 375,
+          "book_page": "370",
+          "supporting_passage": "The lack of coherence in HAADF images means that such images can be considered as projections of the structure in terms of thickness and atomic number and thus to a good approximation meet the projection requirement for tomographic reconstruction.",
+          "rerank_score": 4.1464
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 113,
+          "book_page": "102",
+          "chapter_id": "ch-2",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 31,
+          "book_page": "20",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 375,
+          "book_page": "370",
+          "chapter_id": "ch-8",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 3 citations"
+      ],
+      "answer_preview": "### Direct Answer\nHigh-Angle Annular Dark-Field (HAADF) imaging suppresses coherent diffraction contrast and produces incoherent Z-contrast images because setting the detector to very high scattering angles replaces coherent Bragg scattering with thermal diffuse scattering (TDS), caused by thermal v",
+      "full_answer": "### Direct Answer\nHigh-Angle Annular Dark-Field (HAADF) imaging suppresses coherent diffraction contrast and produces incoherent Z-contrast images because setting the detector to very high scattering angles replaces coherent Bragg scattering with thermal diffuse scattering (TDS), caused by thermal vibrations of the atoms.\n\n### Intuitive Explanation\nImagine shining a light through a crystal: at low angles, the light waves interfere with each other cleanly, creating sharp, coherent diffraction spots and bright/dark fringes depending on crystal orientation and thickness (like a regular diffraction pattern). However, if you place your detector only at very wide, high angles, the electrons that reach it have been violently deflected close to atomic nuclei and scrambled by the thermal vibrations (heat) of the atoms. Because these high-angle scattered waves lose their phase relationships with one another, they add up incoherently as simple intensities rather than interfering. Thus, all the confusing structural diffraction contrast washes out, leaving a clean map reflecting mainly how heavy the atoms are (Z) and how thick the sample is.\n\n### Detailed Technical Explanation\nIn STEM annular dark-field imaging, coherent effects of elastic scattering can be neglected at high scattering angles (typically around 100 mrad) because the scattering becomes almost entirely thermally diffuse scattering (TDS) (Ch. 2, PDF p.113 / Book p.102). As Howie (1979) pointed out, at such high scattering angles the Debye\u2013Waller factor replaces coherent Bragg scattering with diffuse scattering, ensuring that an annular detector accepting fairly large scattering angles collects the diffuse signal rather than coherent Bragg scattering (Ch. 1, PDF p.31 / Book p.20). At lower angles, electron screening reduces the Z-dependence, and the detector collects coherent diffraction contrast and interference effects. By pushing to high angles ($\theta > 100$ mrad), the signal becomes relatively insensitive to the crystalline nature or orientation of the specimen and is instead dominated by unscreened Rutherford scattering from the nucleus, scaling approximately with $Z^2$ (Ch. 1, PDF p.31 / Book p.20; Ch. 8, PDF p.375 / Book p.370). This lack of coherence means the images are free from the contrast reversals and delocalization typical of coherent phase-contrast imaging, making them directly interpretable projections of atomic number and thickness (Ch. 2, PDF p.115 / Book p.104; Ch. 8, PDF p.375 / Book p.370).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-08",
+      "topic": "Annular Bright Field (ABF)",
+      "question": "How does Annular Bright Field (ABF) imaging differ from HAADF in its detector geometry, and why does it enable visual detection of light elements such as hydrogen and lithium?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_01151",
+          "chapter_id": "ch-11",
+          "chapter_number": 11,
+          "chapter_title": "Application to Ceramic Interfaces",
+          "section": "11.6.3 Direct Visualization of Li Ions in LiMn 2 O 4 and LiCoO 2 Cathode Materials (ABF STEM Imaging)",
+          "pdf_page": 516,
+          "book_page": "512",
+          "supporting_passage": "Figure 11\u201340 ( b ) shows an ABF-STEM image, using a 6\u201325 mrad detection angle, of a LiMn 2 O 4 particle viewed along the [110] zone axis.",
+          "rerank_score": 5.3285
+        },
+        {
+          "chunk_id": "chunk_00964",
+          "chapter_id": "ch-10",
+          "chapter_number": 10,
+          "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+          "section": "10.2 Usefulness of High Spatial Resolution STEM-EELS Techniques to Image Light O Atoms",
+          "pdf_page": 435,
+          "book_page": "431",
+          "supporting_passage": "annular bright field imaging (ABF), where an annular detector with a small hole in it (around 10 mrad in diameter) is used in STEM mode to produce images that resemble BF ones, e.g., atoms appear dark when in focus, but it is much more",
+          "rerank_score": 3.6467
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 516,
+          "book_page": "512",
+          "chapter_id": "ch-11",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 435,
+          "book_page": "431",
+          "chapter_id": "ch-10",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nAnnular Bright Field (ABF) imaging differs from High-Angle Annular Dark Field (HAADF) imaging in its detector geometry by positioning the annular detector within the bright field region rather than at high scattering angles. Specifically, ABF uses a small collection angle range (su",
+      "full_answer": "### Direct Answer\nAnnular Bright Field (ABF) imaging differs from High-Angle Annular Dark Field (HAADF) imaging in its detector geometry by positioning the annular detector within the bright field region rather than at high scattering angles. Specifically, ABF uses a small collection angle range (such as 6\u201325 mrad or 8\u201325 mrad) with a central hole, whereas HAADF uses much higher angles (typically starting around several tens up to ~100 mrad or up to 228 mrad). This geometry enables the visual detection of light elements (like lithium and oxygen) because ABF collects interference and phase-contrast information across the bright field disk where light elements scatter electrons sufficiently to produce visible contrast, whereas heavy Z-element columns dominate HAADF via high-angle Rutherford scattering, leaving light elements like Li and O invisible.\n\n### Intuitive Explanation\nImagine you are trying to take a picture of a scene containing both very heavy, bright objects and extremely faint, lightweight objects. HAADF acts like a high-angle filter that only captures strong, heavy-nucleus collisions (like manganese or cobalt), completely ignoring the weak scattering from light atoms like lithium and oxygen. ABF, on the other hand, places its detector inside the central bright beam path where delicate wave interference occurs. Because light elements still interact with this bright-field region, ABF captures them alongside the heavier elements, allowing columns of light atoms like lithium to appear clearly as dark spots simultaneously with heavy columns.\n\n### Detailed Technical Explanation\nAnnular Bright Field (ABF) STEM imaging utilizes an annular detector positioned within the bright-field region (with typical detection angles of 6\u201325 mrad or 8\u201325 mrad) and features a small central hole (around 10 mrad in diameter) (Ch. 10, PDF p.435 / Book p.431, Ch. 11, PDF p.516 / Book p.512). In contrast, HAADF-STEM uses a high-angle detector geometry (e.g., inner angles of 92 mrad up to 228 mrad) designed to capture thermally diffuse, high-angle Rutherford scattering that scales strongly with atomic number ($Z^2$) (Ch. 1, PDF p.31 / Book p.20, Ch. 11, PDF p.516 / Book p.512). \n\nBecause HAADF intensity relies heavily on atomic number ($Z^2$), scattering from light elements such as lithium ($Z=3$) and oxygen ($Z=8$) is extremely weak compared to heavy transition metal columns (such as Mn or Co), rendering light element columns invisible in HAADF images (Ch. 11, PDF p.516 / Book p.512). Conversely, ABF-STEM operates within the bright-field regime where phase contrast and interference effects contribute significantly to image formation (similar to bright-field imaging or HRTEM through reciprocity) (Ch. 11, PDF p.516 / Book p.512, Ch. 12, PDF p.534 / Book p.531). This allows ABF to produce images where both light and heavy element columns are visible simultaneously (atoms appear dark when in focus), successfully revealing light ions like Li and O in complex ceramic and battery materials such as $\text{LiMn}_2\text{O}_4$ and $\text{LiCoO}_2$ (Ch. 10, PDF p.435 / Book p.431, Ch. 11, PDF p.516 / Book p.512).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-09",
+      "topic": "Electron Holography & Aharonov-Bohm",
+      "question": "What is the physical origin of the phase shift recorded in off-axis electron holography in STEM, and how does the Aharonov-Bohm effect relate to it?",
+      "verdict": "FAIL_ABSTAINED",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "citations": [],
+      "pdf_citation_checks": [],
+      "notes": [
+        "Model abstained on a valid answerable STEM question"
+      ],
+      "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+      "full_answer": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "new-10",
+      "topic": "Multislice Frozen Phonon",
+      "question": "In multislice STEM simulations, how does the frozen phonon method model thermal diffuse scattering (TDS)?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_00567",
+          "chapter_id": "ch-6",
+          "chapter_number": 6,
+          "chapter_title": "Simulation and Interpretation of Images",
+          "section": "6.2.1 Calculating the Elastic Wave Function",
+          "pdf_page": 261,
+          "book_page": "254",
+          "supporting_passage": "The frozen phonon model, pioneered by Silcox and coworkers (Hillyard and Silcox 1993 , Hillyard et al. 1993 , Loane et al. 1991 , 1992 , Maccagnano-Zacher et al. 2008 , Muller et al. 2001 , Silcox et al. 1992 ), is a semi-classical model based on the fact that the time it takes a fast electron to traverse a thin specimen is much shorter than the oscillation period of an atom due to its thermal motion.",
+          "rerank_score": 5.9817
+        },
+        {
+          "chunk_id": "chunk_00094",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.8 Atomic Resolution with TEM/STEM Instruments",
+          "pdf_page": 52,
+          "book_page": "41",
+          "supporting_passage": "Wang showed that the two theories are equivalent as long as the mixed dynamic form factor is used to describe the phonon scattering, that is, a full non-local description is necessary.",
+          "rerank_score": 7.4439
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 261,
+          "book_page": "254",
+          "chapter_id": "ch-6",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 52,
+          "book_page": "41",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nIn multislice STEM simulations, the frozen phonon model treats thermal diffuse scattering (TDS) using a semi-classical approach where each atom retains an unsmeared, sharp potential but is displaced from its equilibrium position according to a distribution of phonon modes (Ch. 6, P",
+      "full_answer": "### Direct Answer\nIn multislice STEM simulations, the frozen phonon model treats thermal diffuse scattering (TDS) using a semi-classical approach where each atom retains an unsmeared, sharp potential but is displaced from its equilibrium position according to a distribution of phonon modes (Ch. 6, PDF p.261 / Book p.254). The simulation is run over multiple passes with different static atomic configurations, and the final detected signal (intensity) is averaged across these configurations to emulate the experimental recording of many electrons (Ch. 6, PDF p.261 / Book p.254).\n\n### Intuitive Explanation\nBecause a fast electron passes through a thin specimen much faster than atoms oscillate due to thermal motion, the electron effectively sees a 'snapshot' of a crystal where the atoms are frozen in displaced positions rather than being blurred into a continuous smeared cloud. By calculating elastic scattering through multiple such 'frozen' crystal snapshots and averaging the resulting intensities at the detector, the simulation successfully recreates the thermal scattering background seen in high-angle annular dark-field (HAADF) images.\n\n### Detailed Technical Explanation\nThe frozen phonon model is a semi-classical method pioneered by Silcox and coworkers (Hillyard and Silcox 1993, Hillyard et al. 1993, Loane et al. 1991, 1992, Maccagnano-Zacher et al. 2008, Muller et al. 2001, Silcox et al. 1992) to simulate thermal diffuse scattering within an elastic scattering framework (Ch. 6, PDF p.261 / Book p.254). In this formulation, the thermally smeared elastic potential is replaced by an unsmeared, displaced elastic potential, and the absorptive potential (which is typically attributed entirely to thermal diffuse scattering) is dropped completely (Ch. 6, PDF p.261 / Book p.254). On any individual run-through or pass, all scattering is treated as purely elastic and coherent, meaning there is no absorptive potential and no attenuation of the elastic flux (Ch. 6, PDF p.261 / Book p.254). To emulate the experimental recording process where many electrons pass through various thermal configurations, the simulation executes a number of passes\u2014each with atoms displaced consistently with the distribution of phonon modes\u2014and averages the resulting detected intensity signals (Ch. 6, PDF p.261 / Book p.254). Wang (1998a) established the formal equivalence between this semi-classical frozen lattice approximation and quantum theory (phonon excitation/annihilation), proving that they are equivalent provided that the mixed dynamic form factor is utilized to describe the phonon scattering (Ch. 1, PDF p.52 / Book p.41). A noted drawback of this approach is the high computational time required because many distinct configurations must be calculated to achieve a fully converged result (Ch. 6, PDF p.261 / Book p.254).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-11",
+      "topic": "EELS Energy Resolution",
+      "question": "What physical processes determine the energy resolution of an Electron Energy-Loss Spectrometer, and how does a monochromator improve it?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_01521",
+          "chapter_id": "ch-16",
+          "chapter_number": 16,
+          "chapter_title": "Low-Loss EELS in the STEM",
+          "section": "16.3.1 Energy Resolution",
+          "pdf_page": 675,
+          "book_page": "672",
+          "supporting_passage": "The usual figure of merit of the ZLP is its full width at half maximum (FWHM), which typically is used to describe the energy resolution of the electron energy-loss spectrum.",
+          "rerank_score": 3.9272
+        },
+        {
+          "chunk_id": "chunk_01524",
+          "chapter_id": "ch-16",
+          "chapter_number": 16,
+          "chapter_title": "Low-Loss EELS in the STEM",
+          "section": "16.3.2 Monochromated Electron Probe",
+          "pdf_page": 676,
+          "book_page": "673",
+          "supporting_passage": "Two types of gun electron monochromators have been developed and brought to application: an electrostatic Omega-filter type monochromator (Benner et al. 2004 ) and Wien-filter type monochromators (Terauchi et al. 1999 , Tiemeijer 1999 ).",
+          "rerank_score": 4.4963
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 675,
+          "book_page": "672",
+          "chapter_id": "ch-16",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 676,
+          "book_page": "673",
+          "chapter_id": "ch-16",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nThe energy resolution of an electron energy-loss spectrometer is primarily determined by the inherent energy spread of the electron source, with secondary contributions from high-voltage instabilities, residual spectrometer aberrations, detector point spread functions, and environm",
+      "full_answer": "### Direct Answer\nThe energy resolution of an electron energy-loss spectrometer is primarily determined by the inherent energy spread of the electron source, with secondary contributions from high-voltage instabilities, residual spectrometer aberrations, detector point spread functions, and environmental disturbances. A gun electron monochromator improves energy resolution by dispersing the emitted electrons according to energy and using an energy slit to select a narrow energy distribution before the beam reaches the accelerator.\n\n### Intuitive Explanation\nThink of the electron source as shooting a bullet train of electrons that naturally vary a bit in their speeds (energies). When these electrons hit the sample and pass through the spectrometer, this spread in energy creates a broad peak called the Zero-Loss Peak (ZLP), which blurs out fine details close to zero energy loss. A monochromator acts like a strict security checkpoint or filter placed early on: it spreads out the electrons by energy, blocks the ones that don't match the desired narrow energy window, and lets through only a tightly defined 'pure' beam. This narrows the ZLP, allowing scientists to see subtle energy losses (like low-energy vibrational or electronic excitations) that would otherwise be hidden under the broad tail of an unfiltered peak.\n\n### Detailed Technical Explanation\nThe information content in low-loss electron energy-loss spectroscopy depends heavily on the energy resolution of the spectrum, which is typically characterized by the full width at half maximum (FWHM) of the zero-loss peak (ZLP) (Ch. 16, PDF p.674-675 / Book p.671-672). The main factor determining the ZLP characteristic is the energy spread of the emitted electrons dictated by the electron source type (such as a Schottky field emission source or cold field emission source) or the presence of a gun electron monochromator (Ch. 16, PDF p.675 / Book p.672). Secondary effects that alter the ZLP include high-voltage instabilities, residual aberrations of the spectrometer, the point spread function of the recording device, and environmental instabilities including electromagnetic stray fields, power supply fluctuations, and acoustic or low-frequency vibrations (Ch. 16, PDF p.675 / Book p.672).\n\nTo improve this, two main types of gun electron monochromators are used: an electrostatic Omega-filter type monochromator and Wien-filter type monochromators (Ch. 16, PDF p.676 / Book p.673). Both types are located in front of the accelerator and disperse the electrons emitted by the tip according to their energy, after which an energy slit inserted into the energy dispersion plane selects electrons with a narrow energy distribution (Ch. 16, PDF p.676 / Book p.673). This prevents the intrinsic emission characteristics of the tip from dictating the shape of the ZLP, resulting in a narrower FWHM (better than 100 meV compared to 520 meV for non-monochromated Schottky emitters) and a more symmetric ZLP that simplifies data processing and modeling (Ch. 16, PDF p.675-676 / Book p.672-673).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept."
+    },
+    {
+      "id": "new-12",
+      "topic": "EDX Cliff-Lorimer",
+      "question": "In quantitative Energy-Dispersive X-ray (EDX) microanalysis in STEM, what is the Cliff-Lorimer equation and what factor relates the elemental concentrations?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 1,
+      "citations": [
+        {
+          "chunk_id": "chunk_00742",
+          "chapter_id": "ch-7",
+          "chapter_number": 7,
+          "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+          "section": "7.4.4 Quantitative X-Ray Analysis Procedures",
+          "pdf_page": 334,
+          "book_page": "328",
+          "supporting_passage": "For quantitative X-ray analysis of thin-foil specimens, the Cliff\u2013 Lorimer ratio method (Cliff and Lorimer 1975 ) is widely applied and the compositions of constituent elements (e.g., C A and C B , which are usually defined as the weight fraction or wt%) can be determined from the measured characteristic X-ray intensities (above background) corresponding to the elements ( I A , I B ) as \u0002 I A \u0003 C A = k AB (28) C B I B where k AB is the Cliff\u2013Lorimer k factor, which can be determined both theoretically and experimentally (e.g.",
+          "rerank_score": 5.3704
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 334,
+          "book_page": "328",
+          "chapter_id": "ch-7",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 1 citations"
+      ],
+      "answer_preview": "### Direct Answer\nIn quantitative Energy-Dispersive X-ray (EDX) microanalysis of thin specimens, the Cliff-Lorimer ratio method relates the composition ratio of two elements (weight fractions $C_A$ and $C_B$) to their measured characteristic X-ray intensities ($I_A$ and $I_B$) using the Cliff-Lorime",
+      "full_answer": "### Direct Answer\nIn quantitative Energy-Dispersive X-ray (EDX) microanalysis of thin specimens, the Cliff-Lorimer ratio method relates the composition ratio of two elements (weight fractions $C_A$ and $C_B$) to their measured characteristic X-ray intensities ($I_A$ and $I_B$) using the Cliff-Lorimer $k$ factor ($k_{AB}$).\n\n### Intuitive Explanation\nWhen measuring the composition of a thin sample using X-rays in a STEM, different elements do not emit and register X-rays with equal efficiency (due to differences in fluorescence yields, ionization cross-sections, and detector efficiencies). The Cliff-Lorimer equation acts as a proportional scaling factor that corrects for these differences, allowing you to convert the ratio of measured X-ray peak intensities directly into a ratio of elemental concentrations.\n\n### Detailed Technical Explanation\nFor quantitative X-ray analysis of thin-foil specimens, the Cliff-Lorimer ratio method (Cliff and Lorimer 1975) is widely applied. The compositions of constituent elements (such as weight fractions $C_A$ and $C_B$) are determined from the measured characteristic X-ray intensities (above background) corresponding to those elements ($I_A$ and $I_B$). The factor that relates the elemental concentration ratio to the intensity ratio is the Cliff-Lorimer $k$ factor, denoted as $k_{AB}$ (Ch. 7, PDF p.334 / Book p.328). This $k$ factor can be determined both theoretically and experimentally (Ch. 7, PDF p.334 / Book p.328).\n\n### Equations & Definitions\nC_A / C_B = k_AB * (I_A / I_B)\n\nWhere:\n- C_A and C_B = Compositions of constituent elements A and B (usually defined as weight fraction or wt%)\n- I_A and I_B = Measured characteristic X-ray intensities (above background) corresponding to elements A and B\n- k_AB = The Cliff-Lorimer k factor relating elements A and B"
+    },
+    {
+      "id": "new-13",
+      "topic": "ELNES White Lines",
+      "question": "What physical information about transition metal oxides is revealed by the L3/L2 white-line intensity ratio in ELNES?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 3,
+      "citations": [
+        {
+          "chunk_id": "chunk_01617",
+          "chapter_id": "ch-17",
+          "chapter_number": 17,
+          "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+          "section": "17.3.3 Ca3Co4O9",
+          "pdf_page": 713,
+          "book_page": "710",
+          "supporting_passage": "It has been long known that the transition metal white-line ratio (i.e., L 3 / L 2 ratio) does depend not only on the metal valence state, but also on the local O stoichiometry and the local magnetic moment (Pease et al. 2001 ).",
+          "rerank_score": 6.1243
+        },
+        {
+          "chunk_id": "chunk_00520",
+          "chapter_id": "ch-5",
+          "chapter_number": 5,
+          "chapter_title": "Energy Loss Near-Edge Structures",
+          "section": "5.2.2.4 Spin State",
+          "pdf_page": 241,
+          "book_page": "233",
+          "supporting_passage": "The branching ratio I (L 3 ) / ( I (L 3 ) + I (L 2 )) or white-line ratio I (L 3 ) / I (L 2 ) depends on both the oxidation state and the spin state of the ion in quite a complex manner (Thole and van der Laan 1988 ).",
+          "rerank_score": 5.2165
+        },
+        {
+          "chunk_id": "chunk_00988",
+          "chapter_id": "ch-10",
+          "chapter_number": 10,
+          "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+          "section": "10.4 Measurement of Electronic Properties of Perovskites from EELS Fine Structure",
+          "pdf_page": 446,
+          "book_page": "442",
+          "supporting_passage": "Interestingly, the L 23 intensity ratio for these Co oxides follows a trend opposite to the one observed in manganites: its value increases for higher x values.",
+          "rerank_score": 2.8854
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 713,
+          "book_page": "710",
+          "chapter_id": "ch-17",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 241,
+          "book_page": "233",
+          "chapter_id": "ch-5",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 446,
+          "book_page": "442",
+          "chapter_id": "ch-10",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 3 citations"
+      ],
+      "answer_preview": "### Direct Answer\nIn transition metal oxides, the $L_3/L_2$ white-line intensity ratio in Electron Energy-Loss Spectroscopy (ELNES) depends complexly on the metal's oxidation state, local oxygen stoichiometry, local magnetic moment (such as during magnetic ordering transitions), and spin state.\n\n###",
+      "full_answer": "### Direct Answer\nIn transition metal oxides, the $L_3/L_2$ white-line intensity ratio in Electron Energy-Loss Spectroscopy (ELNES) depends complexly on the metal's oxidation state, local oxygen stoichiometry, local magnetic moment (such as during magnetic ordering transitions), and spin state.\n\n### Intuitive Explanation\nWhen an electron beam knocks core electrons out of the $2p$ shell of a transition metal atom, they land in unoccupied $3d$ states, producing sharp peaks called 'white lines' ($L_3$ and $L_2$). The ratio of how intense the $L_3$ peak is compared to the $L_2$ peak acts like a sensitive fingerprint. It tells us about the physical state of the metal ions\u2014such as whether they have gained or lost electrons (oxidation state), how their electrons are paired up (spin state), or even whether the material is undergoing a magnetic phase transition.\n\n### Detailed Technical Explanation\nThe transition metal white-line ratio ($L_3/L_2$ ratio) in ELNES depends on several interacting physical parameters, including the metal valence (oxidation) state, local oxygen stoichiometry, and local magnetic moment (Ch. 17, PDF p.713 / Book p.710). For example, changes in the $L_3/L_2$ ratio can measure magnetic ordering transitions (such as a ferromagnetic transition in strained LaCoO3 thin films) or variations in oxygen vacancy concentrations (Ch. 17, PDF p.713 / Book p.710). Furthermore, the branching ratio or white-line ratio depends in a complex manner on both the oxidation state and the spin state of the ion (Ch. 5, PDF p.241 / Book p.233). In transition metal oxides like cobaltates, the $L_{2,3}$ intensity ratio can also reflect d-band occupancy trends, increasing as the d-band occupancy decreases or varying with chemical doping and electronic structure changes (Ch. 10, PDF p.446 / Book p.442).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-14",
+      "topic": "Atom-by-Atom EELS",
+      "question": "How did atom-by-atom EELS succeed in identifying individual impurity atoms embedded in a nanostructure without causing destructive beam damage?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 3,
+      "citations": [
+        {
+          "chunk_id": "chunk_01457",
+          "chapter_id": "ch-15",
+          "chapter_number": 15,
+          "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+          "section": "15.3.4 EELS of Single Heavy Atoms",
+          "pdf_page": 650,
+          "book_page": "647",
+          "supporting_passage": "The chief reason is that the EELS cross sections are typically 100 \u00d7 \u20131000 \u00d7 smaller than the MAADF ones, and obtaining an EEL spectrum with a good signal-to-noise ratio therefore requires that the electron probe spends much longer over each atom.",
+          "rerank_score": 2.1835
+        },
+        {
+          "chunk_id": "chunk_01458",
+          "chapter_id": "ch-15",
+          "chapter_number": 15,
+          "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+          "section": "15.3.4 EELS of Single Heavy Atoms",
+          "pdf_page": 650,
+          "book_page": "647",
+          "supporting_passage": "The situation is much more favorable for EELS if the impurity atom is confined, for instance when it is inside a nanopod, which can itself be inside a nanotube.",
+          "rerank_score": 2.6881
+        },
+        {
+          "chunk_id": "chunk_01279",
+          "chapter_id": "ch-13",
+          "chapter_number": 13,
+          "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+          "section": "13.7 Future Challenges, Developments and Opportunities",
+          "pdf_page": 576,
+          "book_page": "573",
+          "supporting_passage": "Since atom motion is most likely caused by knock-on damage processes, this problem should be reduced or mostly eliminated by working at low voltage.",
+          "rerank_score": -2.367
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 650,
+          "book_page": "647",
+          "chapter_id": "ch-15",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 650,
+          "book_page": "647",
+          "chapter_id": "ch-15",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 576,
+          "book_page": "573",
+          "chapter_id": "ch-13",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 3 citations"
+      ],
+      "answer_preview": "### Direct Answer\nAtom-by-atom EELS successfully identified individual impurity atoms (such as erbium or gadolinium) embedded in nanostructures by utilizing spatial confinement (such as placing them inside fullerenes or nanopods inside carbon nanotubes) to prevent beam-induced migration, alongside l",
+      "full_answer": "### Direct Answer\nAtom-by-atom EELS successfully identified individual impurity atoms (such as erbium or gadolinium) embedded in nanostructures by utilizing spatial confinement (such as placing them inside fullerenes or nanopods inside carbon nanotubes) to prevent beam-induced migration, alongside low-voltage operation to reduce destructive knock-on damage.\n\n### Intuitive Explanation\nWhen the electron beam hits a tiny atom to collect an EELS spectrum, the atom tends to bounce away or 'run away' if it is loosely attached. To prevent this, researchers trap the impurity atoms inside tiny molecular cages like fullerenes or nanopods which are further confined inside carbon nanotubes. This physical cage keeps the atom in place while the electron beam spends the necessary time to gather enough spectroscopic signal without causing it to escape.\n\n### Detailed Technical Explanation\nUnconfined light or heavy adatoms resting on surfaces (such as graphene or monolayer BN) typically run away under the electron beam because EELS cross-sections are 100 to 1,000 times smaller than MAADF cross-sections, requiring the electron probe to spend a much longer dwell time over each atom (Ch. 15, PDF p.650 / Book p.647). To successfully acquire EELS data without destructive beam migration or damage, the situation is made much more favorable by confining the impurity atoms inside nanopods or fullerenes situated inside single-wall carbon nanotubes (Ch. 15, PDF p.650 / Book p.647; Ch. 1, PDF p.48 / Book p.37). Furthermore, operating at lower accelerating voltages (such as 60 kV) reduces knock-on damage, enabling atomic-resolution analysis and spectrum imaging (Ch. 15, PDF p.650 / Book p.647; Ch. 13, PDF p.576 / Book p.573).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-15",
+      "topic": "Fluctuation Electron Microscopy",
+      "question": "What is Fluctuation Electron Microscopy (FEM), what parameter V(k, Q) is measured, and what structural order does it probe that standard diffraction cannot?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_01657",
+          "chapter_id": "ch-18",
+          "chapter_number": 18,
+          "chapter_title": "Fluctuation Microscopy in the STEM",
+          "section": "18.1 Introduction",
+          "pdf_page": 727,
+          "book_page": "716",
+          "supporting_passage": "Fluctuation electron microscopy (FEM) is a technique for measuring structure in amorphous materials using electron nanodiffraction.",
+          "rerank_score": 5.5503
+        },
+        {
+          "chunk_id": "chunk_01664",
+          "chapter_id": "ch-18",
+          "chapter_number": 18,
+          "chapter_title": "Fluctuation Microscopy in the STEM",
+          "section": "18.1.1 Measuring Medium-Range Order",
+          "pdf_page": 730,
+          "book_page": "728",
+          "supporting_passage": "The fundamental measured data set is I ( r , k , Q ), the diffracted intensity I from position r on the sample, into a diffraction vector k , measured with a probe of momentum spread Q , set by the convergence angle.",
+          "rerank_score": 7.4986
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 727,
+          "book_page": "716",
+          "chapter_id": "ch-18",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 730,
+          "book_page": "728",
+          "chapter_id": "ch-18",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nFluctuation Electron Microscopy (FEM) is a technique for measuring structure in amorphous materials using electron nanodiffraction. It measures the normalized variance of diffracted intensity, denoted as V(k, Q), across an ensemble of many nanodiffraction measurements. FEM probes m",
+      "full_answer": "### Direct Answer\nFluctuation Electron Microscopy (FEM) is a technique for measuring structure in amorphous materials using electron nanodiffraction. It measures the normalized variance of diffracted intensity, denoted as V(k, Q), across an ensemble of many nanodiffraction measurements. FEM probes medium-range order (MRO) and three-body or four-body atomic correlations in disordered or amorphous materials, which standard diffraction techniques (such as conventional powder or standard diffraction that average over large volumes and only reveal short-range order) cannot resolve.\n\n### Intuitive Explanation\nStandard diffraction from amorphous materials typically gives weak, fuzzy rings because the structure lacks long-range periodicity, hiding the local structural arrangements. In contrast, FEM looks at tiny local regions (about 1,000 atoms at a time using a nanometer-scale probe) and measures how much the diffracted intensity fluctuates from place to place. If a material contains small, ordered clusters (medium-range order), moving the probe across them will cause the diffraction pattern to fluctuate wildly\u2014either lighting up brightly when hitting an ordered region at a Bragg condition, or becoming very dark due to destructive interference. By quantifying these statistical fluctuations using variance, FEM reveals the presence, size, and type of medium-range atomic ordering hidden inside disordered materials.\n\n### Detailed Technical Explanation\nFluctuation Electron Microscopy (FEM) was invented by Treacy and Gibson to solve the problem of measuring medium-range order (MRO) in amorphous materials (Ch. 18, PDF p.727, 730 / Book p.716, 728). Unlike conventional electron nanodiffraction techniques that aim to solve a single local structure completely, FEM uses a statistical approach examining an ensemble of many nanodiffraction measurements (Ch. 18, PDF p.730 / Book p.728). The fundamental measured data set is $I(\\mathbf{r}, k, Q)$, which is the diffracted intensity $I$ from position $\\mathbf{r}$ on the sample into a diffraction vector $k$, measured with a probe of momentum spread $Q$ set by the convergence angle (Ch. 18, PDF p.730 / Book p.728). The parameter measured to quantify this structural significance is the normalized variance of the intensity, denoted $V(k, Q)$ (Ch. 18, PDF p.730 / Book p.728). FEM is sensitive to higher-order atomic correlations (specifically three- and four-atom correlations), whereas standard diffraction techniques are typically limited to pair distribution functions (two-atom correlations), which are often insufficient to uniquely determine the structure of amorphous materials.\n\n### Equations & Definitions\nV(k, Q) = \\left[ \\frac{\\int \\langle I^2(\\mathbf{r}, k, Q) \\rangle d^2\\mathbf{r}}{\\left( \\int \\langle I(\\mathbf{r}, k, Q) \\rangle d^2\\mathbf{r} \\right)^2} \\right] - 1\n\nWhere:\n- V(k, Q): Normalized variance of the diffracted intensity.\n- I(r, k, Q): Diffracted intensity from position r on the sample into a diffraction vector k, measured with a probe of momentum spread Q.\n- k: Diffraction vector (|k| = sin(\u03b8) / \u03bb).\n- Q: Momentum spread of the probe, set by the convergence angle (real-space resolution is proportional to 1/Q).\n- A (implied in integrals over total area): Total area sampled in a set of many nanodiffraction measurements."
+    },
+    {
+      "id": "new-16",
+      "topic": "Tomography Projection Requirement",
+      "question": "Why is HAADF-STEM preferred over conventional bright-field TEM for 3D electron tomography of crystalline or thick materials?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_00829",
+          "chapter_id": "ch-8",
+          "chapter_number": 8,
+          "chapter_title": "STEM Tomography",
+          "section": "8.5 STEM HAADF Tomography",
+          "pdf_page": 375,
+          "book_page": "370",
+          "supporting_passage": "To meet the projection requirement, introduced in Section 8.2 , in general crystalline materials should be studied using a tomography technique that minimises diffraction contrast.",
+          "rerank_score": 6.3985
+        },
+        {
+          "chunk_id": "chunk_00101",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.9 The Successful Correction of Lens Aberrations",
+          "pdf_page": 55,
+          "book_page": "44",
+          "supporting_passage": "The incoherent nature of the HAADF image means that it is a much better approximation to a mass thickness image than a bright field image, even if diffraction effects are not completely avoidable.",
+          "rerank_score": 5.7685
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 375,
+          "book_page": "370",
+          "chapter_id": "ch-8",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 55,
+          "book_page": "44",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nHAADF-STEM is preferred over conventional bright-field TEM for 3D electron tomography of crystalline or thick materials primarily because it minimizes complex Bragg diffraction contrast and satisfies the projection requirement necessary for tomographic reconstruction.\n\n### Intuitiv",
+      "full_answer": "### Direct Answer\nHAADF-STEM is preferred over conventional bright-field TEM for 3D electron tomography of crystalline or thick materials primarily because it minimizes complex Bragg diffraction contrast and satisfies the projection requirement necessary for tomographic reconstruction.\n\n### Intuitive Explanation\nIn conventional bright-field TEM or low-angle imaging of crystals, electrons are strongly scattered by Bragg diffraction as the sample is tilted. This creates strong variations in image intensity that depend on crystal orientation rather than thickness or composition alone, violating the fundamental assumption in tomography that image intensity is a direct, monotonic projection of the object. HAADF-STEM uses high-angle scattering dominated by thermal diffuse scattering, which washes out these unwanted diffraction effects and provides an incoherent image where intensity scales predictably with thickness and atomic number ($Z$).\n\n### Detailed Technical Explanation\nTo successfully perform tomographic reconstruction, the imaging technique must meet the projection requirement, meaning image intensity must be a monotonic function of projected mass-thickness or atomic number without strong artifacts from orientation changes (Ch. 8, PDF p.375 / Book p.370). In crystalline materials, conventional bright-field or low-angle imaging modes suffer heavily from strong Bragg diffraction contrast, which changes dramatically as the sample is tilted during a tomographic tilt series (Ch. 8, PDF p.375 / Book p.370). By increasing the inner radius of the annular dark-field detector to exclude Bragg-scattered beams, HAADF-STEM images are formed predominantly by thermal diffuse scattering (TDS) at high angles (Ch. 8, PDF p.375 / Book p.370; Ch. 2, PDF p.113 / Book p.102). This high-angle scattering approaches a $Z^2$ Rutherford-like relationship and exhibits an absence of strong coherent interference effects, rendering the image incoherent and making it a faithful projection of thickness and atomic number suitable for 3D reconstruction (Ch. 8, PDF p.375 / Book p.370; Ch. 1, PDF p.55 / Book p.44).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-17",
+      "topic": "Environmental STEM (E-STEM)",
+      "question": "In environmental STEM (E-STEM), what are the two main approaches for introducing gas around the sample, and what are their respective trade-offs?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 3,
+      "citations": [
+        {
+          "chunk_id": "chunk_01253",
+          "chapter_id": "ch-13",
+          "chapter_number": 13,
+          "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+          "section": "13.6.1 Approaches to In Situ Electron Microscopy",
+          "pdf_page": 563,
+          "book_page": "560",
+          "supporting_passage": "A critical requirement for all gas systems compatible with STEM is that they maintain a high gas pressure around the sample and high vacuum around the field-emission electron source.",
+          "rerank_score": 5.7949
+        },
+        {
+          "chunk_id": "chunk_01255",
+          "chapter_id": "ch-13",
+          "chapter_number": 13,
+          "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+          "section": "13.6.1 Approaches to In Situ Electron Microscopy",
+          "pdf_page": 563,
+          "book_page": "560",
+          "supporting_passage": "This approach is advantageous because it introduces a relatively small volume of gas into the system and usually does not require extra pumping capacity. One disadvantage is that the pressure varies across the sample with the distance from the injection point, although it does not vary by much within a distance of several micrometres.",
+          "rerank_score": 2.8817
+        },
+        {
+          "chunk_id": "chunk_01256",
+          "chapter_id": "ch-13",
+          "chapter_number": 13,
+          "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+          "section": "13.6.2 Environmental STEM",
+          "pdf_page": 564,
+          "book_page": "561",
+          "supporting_passage": "The main disadvantage of the window method is that the additional scattering from the amorphous structure of the window films may interfere with imaging and spectroscopy. Moreover, windowed holders are usually limited to one axis of tilt and there is a risk of membrane rupture, so additional precautions may be necessary to protect the field emission source.",
+          "rerank_score": 0.9422
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 563,
+          "book_page": "560",
+          "chapter_id": "ch-13",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 563,
+          "book_page": "560",
+          "chapter_id": "ch-13",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 564,
+          "book_page": "561",
+          "chapter_id": "ch-13",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 3 citations"
+      ],
+      "answer_preview": "### Direct Answer\nThe book outlines three main approaches for introducing gas around the sample in environmental STEM to maintain a high gas pressure around the sample while keeping a high vacuum around the electron source: (a) the window method, (b) differential pumping, and (c) a gas injection sys",
+      "full_answer": "### Direct Answer\nThe book outlines three main approaches for introducing gas around the sample in environmental STEM to maintain a high gas pressure around the sample while keeping a high vacuum around the electron source: (a) the window method, (b) differential pumping, and (c) a gas injection system.\n\n### Intuitive Explanation\nIntroducing gas around a sample while keeping the delicate electron gun under a high vacuum presents a major engineering challenge. To solve this, researchers use different containment strategies: sealing the gas inside a tiny pocket with thin transparent windows, using microscopic apertures paired with extra vacuum pumps to choke off leaking gas, or simply puffing a stream of gas directly at the sample using a fine needle.\n\n### Detailed Technical Explanation\nThe text identifies three approaches for maintaining a high gas pressure around the sample while keeping a high vacuum around the field-emission electron source (Ch. 13, PDF p.563 / Book p.560):\n\n1. **Window Method (Windowed Cell / Wet Cell):** Gas or liquid is confined around the sample using thin electron-transparent windows, such as amorphous carbon or SiN films, or custom-built holders/MEMS technology (Ch. 13, PDF p.563-564 / Book p.560-561). \n   - *Trade-offs:* It can handle high gas pressures (even at or above 1 atm and temperatures up to 500 \u00b0C) and can accommodate wet samples (Ch. 13, PDF p.563 / Book p.560). However, the main disadvantage is that additional scattering from the amorphous window films' structure can interfere with imaging and spectroscopy, holders are usually restricted to a single axis of tilt, and there is a risk of membrane rupture requiring precautions to protect the field emission source (Ch. 13, PDF p.564 / Book p.561).\n\n2. **Differential Pumping:** A large pressure difference is maintained between the sample area and the rest of the microscope by inserting a series of differential pumping apertures (installed above and below the sample area) and utilizing additional pumping capacity to remove leaking gas (Ch. 13, PDF p.563, 566 / Book p.560, 563).\n   - *Trade-offs:* Modern differentially pumped systems allow environmental observations using specialized objective lens pole pieces and aperture configurations (Ch. 13, PDF p.566 / Book p.563).\n\n3. **Gas Injection System (GIS):** An injection needle is placed near the sample surface, and gas is allowed to flow directly from the tip into the sample area (Ch. 13, PDF p.563 / Book p.560).\n   - *Trade-offs:* This approach introduces a relatively small volume of gas and typically does not require extra pumping capacity, making it work very well for nanoscale patterning over small areas via electron beam-induced deposition (Ch. 13, PDF p.565 / Book p.560). A major disadvantage for catalyst analysis is that pressure varies across the sample with distance from the injection point; non-uniform exposure to the gas environment can cause structural variations across different sample areas, complicating data interpretation (Ch. 13, PDF p.565 / Book p.560).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-18",
+      "topic": "4D-STEM Pixelated Detectors",
+      "question": "What advantages do fast pixelated detectors provide for 4D-STEM imaging compared to conventional monolithic annular detectors?",
+      "verdict": "FAIL_ABSTAINED",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "citations": [],
+      "pdf_citation_checks": [],
+      "notes": [
+        "Model abstained on a valid answerable STEM question"
+      ],
+      "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+      "full_answer": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "new-19",
+      "topic": "Cross-Chapter Contrast Comparison",
+      "question": "Compare bright-field phase contrast and HAADF Z-contrast for imaging single heavy atoms on a light substrate: which gives clearer atomic identification and why?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": true,
+      "citations_count": 2,
+      "citations": [
+        {
+          "chunk_id": "chunk_01067",
+          "chapter_id": "ch-11",
+          "chapter_number": 11,
+          "chapter_title": "Application to Ceramic Interfaces",
+          "section": "11.2.3 Dislocation Core Structures of \u03b1 -Al 2 O 3",
+          "pdf_page": 476,
+          "book_page": "472",
+          "supporting_passage": "The Z-contrast image obtained using the HAADF detector is an incoherent image (Nellist et al. 2004 , Pennycook and Jesson 1990 , 1991 ); it is essentially a map of the scattering power of the specimen.",
+          "rerank_score": 6.5884
+        },
+        {
+          "chunk_id": "chunk_00030",
+          "chapter_id": "ch-1",
+          "chapter_number": 1,
+          "chapter_title": "A Scan Through the History of STEM",
+          "section": "1.3 The Crewe Innovations",
+          "pdf_page": 21,
+          "book_page": "10",
+          "supporting_passage": "The second peak is at twice the intensity of the first, providing convincing proof that the first peak is due to single atoms and also implying the incoherent nature of the image (intensities from individual atoms adding linearly). Such studies paved the way for the direct discrimination of elements based on the image contrast.",
+          "rerank_score": 6.3962
+        }
+      ],
+      "pdf_citation_checks": [
+        {
+          "pdf_page": 476,
+          "book_page": "472",
+          "chapter_id": "ch-11",
+          "snippet_in_pdf": true
+        },
+        {
+          "pdf_page": 21,
+          "book_page": "10",
+          "chapter_id": "ch-1",
+          "snippet_in_pdf": true
+        }
+      ],
+      "notes": [
+        "Answer generated with 2 citations"
+      ],
+      "answer_preview": "### Direct Answer\nHAADF Z-contrast provides clearer atomic identification for single heavy atoms because it is an incoherent image that acts as a direct map of scattering power, whereas bright-field phase-contrast has coherent characteristics influenced by focus, thickness, orientation, and scatteri",
+      "full_answer": "### Direct Answer\nHAADF Z-contrast provides clearer atomic identification for single heavy atoms because it is an incoherent image that acts as a direct map of scattering power, whereas bright-field phase-contrast has coherent characteristics influenced by focus, thickness, orientation, and scattering power, making it difficult to directly interpret.\n\n### Intuitive Explanation\nImagine looking at a map where every feature corresponds directly to the weight or heavy scattering power of the object (HAADF Z-contrast): what you see is what is actually there, with intensities adding linearly. In contrast, bright-field phase contrast is like looking through a complex lens system filled with interference fringes, where the contrast changes depending on the focus and thickness, creating patterns that are much harder to translate directly into atomic species without complex interpretation.\n\n### Detailed Technical Explanation\nThe Z-contrast image obtained using a HAADF detector is an incoherent image that serves essentially as a map of the specimen's scattering power, providing a direct correspondence between specimen features and their image (Ch. 11, PDF p.476 / Book p.472). Studies such as those by Retsky using single- and double-atom clusters of uranium demonstrated the incoherent nature of this imaging mode through the linear addition of intensities, which paves the way for direct element discrimination based on image contrast (Ch. 1, PDF p.21 / Book p.10). Conversely, the phase-contrast image obtained using a small bright-field detector exhibits coherent image characteristics comparable to parallel-beam high-resolution TEM (Ch. 11, PDF p.476 / Book p.472). Its contrast is heavily influenced by objective lens focus, specimen thickness, specimen orientation, and scattering power, rendering phase-contrast images of unknown structures difficult to interpret directly (Ch. 11, PDF p.476 / Book p.472). Furthermore, historical work noted that maximum phase contrast in uncorrected STEM requires a small axial detector aperture that collects only a fraction of the incident beam, resulting in high noise levels, whereas ADF detectors intercept the majority of elastic scattering (Ch. 1, PDF p.20 / Book p.9).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+    },
+    {
+      "id": "new-20",
+      "topic": "False Premise Test: ADF Geometry",
+      "question": "Why does Annular Dark Field STEM achieve atomic resolution by focusing backscattered electrons collected at 180 degrees?",
+      "verdict": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "citations": [],
+      "pdf_citation_checks": [],
+      "notes": [
+        "Correctly abstained due to false premise"
+      ],
+      "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+      "full_answer": "I could not find sufficient evidence for this answer in the book."
+    }
+  ]
+}

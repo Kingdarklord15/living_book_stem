@@ -1,0 +1,2279 @@
+{
+  "flashcards": [
+    {
+      "id": "fc-ch-1-1",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "front": "Who built the first STEM?",
+      "back": "Manfred von Ardenne in 1937–1938.",
+      "topic": "History",
+      "difficulty": "foundational",
+      "pdf_page": 12,
+      "book_page": "1",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 1.0,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-1-2",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "front": "What is Z-contrast imaging?",
+      "back": "An imaging technique where intensity is strongly dependent on the atomic number (Z) of the specimen.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "pdf_page": 37,
+      "book_page": "26",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-1-3",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "front": "What is the primary advantage of HAADF over conventional annular detectors?",
+      "back": "It provides significantly higher contrast for small particles by utilizing high-angle scattering.",
+      "topic": "Instrumentation",
+      "difficulty": "intermediate",
+      "pdf_page": 32,
+      "book_page": "21",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.5,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-2-1",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "front": "What does the phase contrast transfer function in BF STEM depend on?",
+      "back": "It is controlled by the lens aberrations, specifically the phase shift χ(g).",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "pdf_page": 109,
+      "book_page": "98",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.789,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-2-2",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "front": "What is the effect of partial source coherence in STEM?",
+      "back": "It can be modeled as a convolution of the nominally coherent image with the effective source size distribution.",
+      "topic": "Coherence",
+      "difficulty": "intermediate",
+      "pdf_page": 111,
+      "book_page": "100",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.941,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-2-3",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "front": "What is the primary purpose of the condenser lenses in STEM?",
+      "back": "To demagnify the electron source to form an atomic-scale probe at the sample.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "pdf_page": 102,
+      "book_page": "91",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.737,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-3-1",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "front": "What is an electron Ronchigram?",
+      "back": "An inline Gabor hologram and shadow image containing a mixture of real-space and reciprocal-space information.",
+      "topic": "Ronchigram Basics",
+      "difficulty": "foundational",
+      "pdf_page": 127,
+      "book_page": "117",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-3-2",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "front": "What does the magnification of a Ronchigram depend upon?",
+      "back": "The second derivatives of the aberration function.",
+      "topic": "Aberrations",
+      "difficulty": "intermediate",
+      "pdf_page": 133,
+      "book_page": "123",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.857,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-3-3",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "front": "What causes elliptical distortion in the Fourier transform rings of amorphous Ronchigram patches?",
+      "grounded_answer": "Spherical aberration, which causes the Hessian matrix of second derivatives to vary across the field of view.",
+      "topic": "Amorphous Imaging",
+      "difficulty": "advanced",
+      "pdf_page": 151,
+      "book_page": "141",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.8,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-4-1",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "front": "What does SPIM stand for?",
+      "back": "Spectrum Imaging.",
+      "topic": "Technique",
+      "difficulty": "foundational",
+      "pdf_page": 172,
+      "book_page": "163",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 1.0,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-4-2",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "front": "What is the primary use of the t/λ ratio?",
+      "back": "To estimate the thickness of the sample in units of the electron mean free path.",
+      "topic": "Quantification",
+      "difficulty": "foundational",
+      "pdf_page": 173,
+      "book_page": "164",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.643,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-4-3",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "front": "What is the main limitation of low-loss SPIM for bulk material research?",
+      "back": "The information from the material is delocalized, making it less suited for bulk analysis compared to core-loss SPIM.",
+      "topic": "Limitations",
+      "difficulty": "intermediate",
+      "pdf_page": 193,
+      "book_page": "184",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.625,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-5-1",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "front": "What does the dynamic form factor S(q, E) represent?",
+      "back": "It is a quantity in Bethe's theory that measures the probability of inelastic scattering, relating the initial core state to the final conduction state.",
+      "topic": "Theory",
+      "difficulty": "intermediate",
+      "pdf_page": 217,
+      "book_page": "209",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.864,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-5-2",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "front": "What is the primary cause of the splitting of the Ti L3-eg peak in TiO2 polytypes?",
+      "back": "Distortions in the local octahedral coordination symmetry (e.g., elongation of axes) which affect the covalent interaction of the e_g orbitals.",
+      "topic": "Applications",
+      "difficulty": "intermediate",
+      "pdf_page": 239,
+      "book_page": "231",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.593,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-5-3",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "front": "What is the core-hole lifetime typically?",
+      "back": "Approximately 10^-15 seconds.",
+      "topic": "Theory",
+      "difficulty": "foundational",
+      "pdf_page": 230,
+      "book_page": "222",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.4,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-6-1",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "front": "What approximation is used to reduce the Schrödinger equation into a first-order differential equation in z for STEM simulations?",
+      "back": "The high-energy (or high-energy small-angle) approximation.",
+      "topic": "Theoretical Background",
+      "difficulty": "intermediate",
+      "pdf_page": 256,
+      "book_page": "249",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.875,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-6-2",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "front": "What is single channelling in EELS simulation?",
+      "back": "An approximation where further elastic scattering after the inelastic transition is neglected.",
+      "topic": "Channelling Approximations",
+      "difficulty": "foundational",
+      "pdf_page": 263,
+      "book_page": "256",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.875,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-6-3",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "front": "What do HWHM and containment radii respectively measure regarding delocalization?",
+      "front_alt": "What do HWHM and containment radii measure?",
+      "back": "HWHM measures peak sharpness/visibility, while containment radii measure the long-range extent of the interaction.",
+      "topic": "Delocalization",
+      "difficulty": "intermediate",
+      "pdf_page": 275,
+      "book_page": "268",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.619,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-7-1",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "front": "What is the typical X-ray signal detection efficiency in STEM?",
+      "back": "1–3%",
+      "topic": "XEDS",
+      "difficulty": "foundational",
+      "pdf_page": 298,
+      "book_page": "292",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 1.0,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-7-2",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "front": "What two factors govern spatial resolution in thin-specimen X-ray analysis?",
+      "back": "Incident probe size and probe broadening within the specimen.",
+      "topic": "Spatial Resolution",
+      "difficulty": "foundational",
+      "pdf_page": 298,
+      "book_page": "292",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.895,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-7-3",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "front": "What is the effect of electron channeling on X-ray analysis?",
+      "back": "It allows the incident probe-specimen interaction to be localized near a single atomic column when the specimen is oriented near a highly symmetric zone axis.",
+      "topic": "Electron Channeling",
+      "difficulty": "intermediate",
+      "pdf_page": 313,
+      "book_page": "307",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.875,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-8-1",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "front": "Radon Transform",
+      "back": "Mathematical mapping of a real-space object function by line integrals along all possible projection lines, serving as the basis for tomography.",
+      "topic": "Tomography Mathematics",
+      "difficulty": "foundational",
+      "pdf_page": 360,
+      "book_page": "355",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.667,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-8-2",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "front": "Projection Requirement",
+      "back": "The condition that image intensity in a projection must be a monotonic function of the physical quantity being reconstructed.",
+      "topic": "Reconstruction Theory",
+      "difficulty": "intermediate",
+      "pdf_page": 361,
+      "book_page": "356",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.75,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-8-3",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "front": "Missing Wedge",
+      "back": "The unmeasured region in Fourier space caused by limited specimen tilt angles inside the microscope polepiece gap.",
+      "topic": "Acquisition Limits",
+      "difficulty": "foundational",
+      "pdf_page": 367,
+      "book_page": "362",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.65,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-9-1",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "front": "What is the primary purpose of the condenser I lens?",
+      "back": "It is a de-magnifying lens used to reduce the effective electron source size.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "pdf_page": 402,
+      "book_page": "397",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.625,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-9-2",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "front": "What does the Zernike–van Cittert theorem describe in STEM?",
+      "back": "It relates the degree of coherence between electron wave functions at two points to the Fourier transform of the source intensity distribution.",
+      "topic": "Coherence",
+      "difficulty": "advanced",
+      "pdf_page": 404,
+      "book_page": "399",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.87,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-9-3",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "front": "What determines the position of diffracted beams in electron nanodiffraction?",
+      "back": "The reciprocal lattice of the crystal.",
+      "topic": "Diffraction Theory",
+      "difficulty": "foundational",
+      "pdf_page": 412,
+      "book_page": "407",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.895,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-10-1",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "front": "What does the O K-edge prepeak width represent in transition metal oxides?",
+      "back": "The width is controlled by crystal field splitting.",
+      "topic": "EELS Analysis",
+      "difficulty": "intermediate",
+      "pdf_page": 443,
+      "book_page": "439",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.545,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-10-2",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "front": "What is the purpose of principal component analysis (PCA) in EELS spectrum imaging?",
+      "back": "It is used to remove random noise from the data without degrading the spatial resolution.",
+      "topic": "Data Processing",
+      "difficulty": "intermediate",
+      "pdf_page": 451,
+      "book_page": "447",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.739,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-10-3",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "front": "What determines the spin state of Co ions in cobaltite perovskites?",
+      "back": "A competition between crystal field splitting and Hund's-rule exchange energy.",
+      "topic": "Electronic Properties",
+      "difficulty": "advanced",
+      "pdf_page": 445,
+      "book_page": "441",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.917,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-11-1",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "front": "What defines a CSL grain boundary?",
+      "back": "A grain boundary with a specific rotation angle where two adjacent grains are well matched geometrically, leading to lower energy and higher stability.",
+      "topic": "Grain Boundaries",
+      "difficulty": "intermediate",
+      "pdf_page": 473,
+      "book_page": "469",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.714,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-11-2",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "front": "What does McLean's equation describe?",
+      "back": "It describes grain boundary segregation based on thermodynamics, relating solute concentration to the difference in strain energy between the grain and the boundary.",
+      "topic": "Segregation",
+      "difficulty": "advanced",
+      "pdf_page": 483,
+      "book_page": "479",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.889,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-11-3",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "front": "What determines the equilibrium thickness of an amorphous layer in ceramics?",
+      "back": "The balance between van der Waals forces between adjacent grains and the steric force of the amorphous layer.",
+      "topic": "Amorphous Films",
+      "difficulty": "intermediate",
+      "pdf_page": 495,
+      "book_page": "491",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.81,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-12-1",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "front": "What is the primary advantage of HAADF-STEM for interface analysis?",
+      "back": "It provides incoherent, Z-contrast imaging that allows for direct interpretation of atomic column positions without needing preconceived models.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "pdf_page": 527,
+      "book_page": "524",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.783,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-12-2",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "front": "What does a bright halo in a LAADF image of a particle in a matrix indicate?",
+      "back": "It indicates lattice strain causing electron dechanneling, which is visible when the inner detector angle is small.",
+      "topic": "Strain Analysis",
+      "difficulty": "advanced",
+      "pdf_page": 534,
+      "book_page": "531",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.846,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-12-3",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "front": "Why are semiconductors used as model systems for STEM?",
+      "back": "They have high purity, low defect densities, and are well-characterized, making them perfect for testing scattering models and image simulations.",
+      "topic": "Methodology",
+      "difficulty": "foundational",
+      "pdf_page": 536,
+      "book_page": "533",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.762,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-13-1",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "front": "What does SBR stand for in the context of catalyst imaging?",
+      "back": "Signal-to-background ratio.",
+      "topic": "Imaging",
+      "difficulty": "foundational",
+      "pdf_page": 549,
+      "book_page": "546",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-13-2",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "front": "What is the main role of electron microscopy in catalyst research?",
+      "back": "To provide a detailed description of the underlying catalyst at length scales down to the atomic level.",
+      "topic": "General",
+      "difficulty": "foundational",
+      "pdf_page": 541,
+      "book_page": "538",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.818,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-13-3",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "front": "What technique allows for the observation of catalysts under gas or liquid environments?",
+      "back": "Environmental STEM (ESTEM).",
+      "topic": "In situ",
+      "difficulty": "intermediate",
+      "pdf_page": 561,
+      "book_page": "558",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.846,
+        "method": "term-overlap audit",
+        "original_pdf_page": 564,
+        "reanchored": true
+      }
+    },
+    {
+      "id": "fc-ch-14-1",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "front": "What is the primary difference between a phonon and a phason in quasicrystals?",
+      "back": "Phonons are displacive distortions, while phasons are discrete jumps or flips between atomic sites.",
+      "topic": "Lattice Dynamics",
+      "difficulty": "intermediate",
+      "pdf_page": 600,
+      "book_page": "597",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.87,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-14-2",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "front": "What does Z-contrast imaging in STEM rely on?",
+      "back": "It relies on thermal diffuse scattering (TDS), which is strongly dependent on the atomic number (Z).",
+      "topic": "STEM Imaging",
+      "difficulty": "foundational",
+      "pdf_page": 602,
+      "book_page": "599",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.812,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-14-3",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "front": "What is the 'cut-and-projection' method?",
+      "back": "A technique in hyperspace crystallography to generate a quasiperiodic structure by projecting points from a higher-dimensional periodic lattice through an acceptance window.",
+      "topic": "Hyperspace Crystallography",
+      "difficulty": "intermediate",
+      "pdf_page": 588,
+      "book_page": "585",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.938,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-15-1",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "front": "What is Gentle STEM?",
+      "back": "STEM operation at primary energies lower than the knock-on threshold to avoid beam damage in light materials.",
+      "topic": "Introduction",
+      "difficulty": "foundational",
+      "pdf_page": 618,
+      "book_page": "615",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 1.0,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-15-2",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "front": "What is Coherent Current (I_c)?",
+      "back": "A characteristic source property representing the maximum current that can be focused into a diffraction-limited probe, remaining constant across the illumination column.",
+      "topic": "Microscope Performance",
+      "difficulty": "intermediate",
+      "pdf_page": 624,
+      "book_page": "621",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.619,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-15-3",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "front": "What limits probe size in C_s- and C_5-corrected UltraSTEMs across all primary energies up to 200 keV?",
+      "back": "Chromatic aberration (C_c).",
+      "topic": "Probe Performance",
+      "difficulty": "advanced",
+      "pdf_page": 630,
+      "book_page": "627",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.7,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-16-1",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "front": "What is the bulk loss function?",
+      "back": "The term Im(-1/ε), which represents the dominant material-dependent factor in the energy loss probability for an electron traveling through an extended material.",
+      "topic": "Theory",
+      "difficulty": "intermediate",
+      "pdf_page": 668,
+      "book_page": "665",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.842,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-16-2",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "front": "What does a monochromator do in a STEM?",
+      "back": "It uses an energy slit to select electrons with a narrow energy distribution, improving energy resolution and creating a symmetric zero-loss peak.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "pdf_page": 676,
+      "book_page": "673",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.632,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-16-3",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "front": "What is a surface plasmon-polariton (SPP)?",
+      "back": "A mode resulting from the resonant coupling of a surface plasmon to a free-space photon mode.",
+      "topic": "Physics",
+      "difficulty": "advanced",
+      "pdf_page": 672,
+      "book_page": "669",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.923,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-17-1",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "front": "What is the typical drift rate required for atomic-resolution STEM imaging?",
+      "back": "Less than 1 nm/min.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "pdf_page": 694,
+      "book_page": "691",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.765,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-17-2",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "front": "What does a shift of the Ti L-edge to lower energy indicate in SrTiO3?",
+      "back": "A lowering of the Ti valence, typically to compensate for the presence of oxygen vacancies.",
+      "topic": "EELS Analysis",
+      "difficulty": "intermediate",
+      "pdf_page": 700,
+      "book_page": "697",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.696,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-17-3",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "front": "What does the O K-edge pre-peak represent in LaCoO3?",
+      "back": "The filling of hybridized O 2p and Co 3d states.",
+      "topic": "Electronic Structure",
+      "difficulty": "advanced",
+      "pdf_page": 706,
+      "book_page": "703",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-18-1",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "front": "What does FEM stand for?",
+      "back": "Fluctuation Electron Microscopy.",
+      "topic": "Technique",
+      "difficulty": "foundational",
+      "pdf_page": 727,
+      "book_page": "725",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-18-2",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "front": "What is the primary length scale of Medium-Range Order (MRO)?",
+      "back": "Approximately 0.7–1.0 nm up to 3 nm.",
+      "topic": "Structure",
+      "difficulty": "foundational",
+      "pdf_page": 728,
+      "book_page": "726",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.923,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fc-ch-18-3",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "front": "What is the main advantage of STEM-based FEM over TEM-based FEM?",
+      "back": "Higher coherence and reduced chromatic aberration.",
+      "topic": "Instrumentation",
+      "difficulty": "intermediate",
+      "pdf_page": 741,
+      "book_page": "739",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.533,
+        "method": "term-overlap audit"
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "qz-ch-1-1",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "question": "Which of the following was a major limitation of von Ardenne's first STEM?",
+      "options": [
+        "Chromatic aberration",
+        "Noise",
+        "Lack of vacuum",
+        "Spherical aberration"
+      ],
+      "correct_index": 1,
+      "explanation": "The text explicitly states that the major limitation of the STEM was noise.",
+      "topic": "History",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 13,
+      "book_page": "2",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.611,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-1-2",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "question": "What happens to the ADF image intensity as the inner detector angle is increased?",
+      "options": [
+        "It becomes more coherent",
+        "It becomes more incoherent",
+        "It becomes independent of atomic number",
+        "It decreases to zero"
+      ],
+      "correct_index": 1,
+      "explanation": "Increasing the inner angle improves the averaging of fringes, making the intensity closer to the incoherent result.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 42,
+      "book_page": "31",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.81,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-1-3",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "chapter_title": "A Scan Through the History of STEM",
+      "question": "In what year was atomic resolution demonstrated in EELS?",
+      "options": [
+        "1938",
+        "1966",
+        "1978",
+        "1993"
+      ],
+      "correct_index": 3,
+      "explanation": "The text states that 1993 was the year atomic resolution was demonstrated in EELS.",
+      "topic": "Spectroscopy",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 47,
+      "book_page": "36",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.571,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-2-1",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "question": "According to the principle of reciprocity, the STEM detector plane is equivalent to which CTEM component?",
+      "options": [
+        "The illumination configuration",
+        "The objective lens",
+        "The projector lens",
+        "The image plane"
+      ],
+      "correct_index": 0,
+      "explanation": "The text states that the detector plane in STEM plays a similar role to the illumination configuration in CTEM.",
+      "topic": "Reciprocity",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 104,
+      "book_page": "93",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.84,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-2-2",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "question": "What happens to the probe current when the condenser lens strength is increased to reduce source size?",
+      "options": [
+        "It increases",
+        "It decreases",
+        "It remains constant",
+        "It becomes independent of the aperture"
+      ],
+      "correct_index": 1,
+      "explanation": "Increasing condenser lens strength for greater demagnification leads to a greater loss of current at the objective aperture.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 111,
+      "book_page": "100",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.793,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-2-3",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "chapter_title": "The Principles of STEM Imaging",
+      "question": "What is the phase contrast transfer function for BF STEM imaging?",
+      "options": [
+        "cos(χ)",
+        "tan(χ)",
+        "sin(χ)",
+        "exp(iχ)"
+      ],
+      "correct_index": 2,
+      "explanation": "The text explicitly states that the phase contrast transfer function is given by sin(χ).",
+      "topic": "Imaging",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 109,
+      "book_page": "98",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.8,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-3-1",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "question": "What type of optical configuration does an electron Ronchigram represent?",
+      "options": [
+        "An inline hologram recorded in Gabor's configuration",
+        "A purely isolated high-angle annular dark-field diffraction grating",
+        "A parallel-beam bright-field conventional TEM lattice fringe pattern",
+        "An out-of-focus post-specimen phase contrast interferogram"
+      ],
+      "correct_index": 0,
+      "explanation": "The text explicitly states that an electron Ronchigram is an inline hologram recorded in almost exactly the configuration used by Gabor.",
+      "topic": "Ronchigram Fundamentals",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 127,
+      "book_page": "117",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.696,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-3-2",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "question": "In the nomenclature C_NSA for aberration coefficients, what does the subscript N denote?",
+      "grounded_answer": "The order of the aberration, indicating how rapidly the aberration increases off-axis.",
+      "options": [
+        "The order of the aberration",
+        "The numerical aperture of the condenser",
+        "The number of symmetry axes",
+        "The negative phase shift"
+      ],
+      "correct_index": 0,
+      "explanation": "The text defines N as the order of the aberration, revealing how rapidly the aberration increases off-axis.",
+      "topic": "Aberration Notation",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 129,
+      "book_page": "119",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.5,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-3-3",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "chapter_title": "The Electron Ronchigram",
+      "question": "What happens mathematically at the loci of infinite magnification in a Ronchigram?",
+      "options": [
+        "The aberration function equals zero",
+        "The determinant of the magnification matrix equals zero",
+        "The probe shift reaches its maximum value",
+        "The weak phase object approximation becomes exact"
+      ],
+      "correct_index": 1,
+      "explanation": "The text states that the magnification matrix has no inverse where its determinant is equal to 0, defining loci of infinite magnification.",
+      "topic": "Magnification Matrix",
+      "difficulty": "advanced",
+      "type": "mcq",
+      "pdf_page": 133,
+      "book_page": "123",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.65,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-4-1",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "question": "Which part of the EELS spectrum is primarily used for elemental identification?",
+      "options": [
+        "Zero-Loss peak",
+        "Low-loss region",
+        "Core-loss region",
+        "Cherenkov emission"
+      ],
+      "correct_index": 2,
+      "explanation": "The core-loss region contains ionization edges that serve as signatures for chemical species.",
+      "topic": "EELS Anatomy",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 178,
+      "book_page": "169",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.652,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-4-2",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "question": "What is the primary benefit of using an electrostatic blanker in SPIM?",
+      "options": [
+        "Increased energy resolution",
+        "Reduced sample damage",
+        "Faster scan speed",
+        "Improved signal-to-noise ratio"
+      ],
+      "correct_index": 1,
+      "explanation": "The blanker prevents irradiation of the sample during CCD readout, which is vital for radiation-sensitive materials.",
+      "topic": "Instrumentation",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 181,
+      "book_page": "172",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.684,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-4-3",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "chapter_title": "Spatially Resolved EELS: The Spectrum-Imaging Technique and Its Applications",
+      "question": "What does the bulk loss function Im(-1/ε) represent in EELS?",
+      "options": [
+        "The dielectric function",
+        "The energy loss probability in a non-bounded medium",
+        "The surface plasmon intensity",
+        "The ionization cross-section"
+      ],
+      "correct_index": 1,
+      "explanation": "The bulk response is proportional to the loss function Im(-1/ε) for a non-bounded medium.",
+      "topic": "Theory",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 174,
+      "book_page": "165",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.75,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-5-1",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "question": "Which edge is best described by a simple one-electron approach?",
+      "options": [
+        "Transition metal L23 edge",
+        "Rare earth M45 edge",
+        "K edge",
+        "Transition metal M23 edge"
+      ],
+      "correct_index": 2,
+      "explanation": "The text states the one-electron approach is very successful for K edges, whereas it fails for transition metal L23 or rare earth M45 edges due to multiplet effects.",
+      "topic": "Theory",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 221,
+      "book_page": "213",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.833,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-5-2",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "question": "What does the Heisenberg uncertainty principle imply for ELNES?",
+      "grounded_answer": "It relates the core-hole lifetime to the energy broadening of the spectral edge.",
+      "options": [
+        "It limits spatial resolution",
+        "It relates core-hole lifetime to energy broadening",
+        "It defines the momentum transfer",
+        "It explains the plasmon energy"
+      ],
+      "correct_index": 1,
+      "explanation": "The text explicitly links core-hole broadening to the Heisenberg uncertainty principle via the core-hole lifetime.",
+      "topic": "Theory",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 230,
+      "book_page": "222",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.636,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-5-3",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "chapter_title": "Energy Loss Near-Edge Structures",
+      "question": "In the dipole approximation, what is the condition for the momentum transfer q?",
+      "options": [
+        "qa0 >> 1",
+        "qa0 << 1",
+        "qa0 = 1",
+        "q = 0"
+      ],
+      "correct_index": 1,
+      "explanation": "The text states that for medium acceleration voltages, the observable momentum transfers fall in the range where qa0 << 1.",
+      "topic": "Theory",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 218,
+      "book_page": "210",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.857,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-6-1",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "question": "Which simulation method is generally more adaptable to non-periodic structures in electron scattering?",
+      "options": [
+        "The Bloch wave method",
+        "The multislice method",
+        "The reciprocal space diagonalization method",
+        "The single-beam analytic method"
+      ],
+      "correct_index": 1,
+      "explanation": "The text states that the multislice method proves much more readily adaptable to non-periodic samples compared to the Bloch wave method, which scales poorly for large or non-periodic structures.",
+      "topic": "Simulation Methods",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 260,
+      "book_page": "253",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.889,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-6-2",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "question": "In the nonlocal imaging expression derived from coupled channel equations, what property of the wave function influences the inelastic scattering probability?",
+      "options": [
+        "The amplitude only",
+        "The phase of the wave function",
+        "The group velocity",
+        "The relativistic mass correction"
+      ],
+      "correct_index": 1,
+      "explanation": "The text notes that the nonlocal imaging expression depends on the phase of the wave function because phase information is essential in determining how the inelastic wave function interferes as it propagates to the detector plane.",
+      "topic": "Nonlocal Potentials",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 266,
+      "book_page": "259",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.78,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-6-3",
+      "chapter_id": "ch-6",
+      "chapter_number": 6,
+      "chapter_title": "Simulation and Interpretation of Images",
+      "question": "What is the primary physical mechanism behind HAADF (Z-contrast) imaging as described in the chapter?",
+      "options": [
+        "Elastic forward scattering through small angles",
+        "Phonon excitation causing large-angle scattering resembling Rutherford scattering",
+        "Plasmon resonance absorption",
+        "Inner-shell ionization without phonon interaction"
+      ],
+      "correct_index": 1,
+      "explanation": "HAADF imaging involves collecting electrons that have been scattered through large angles by the excitation of a phonon, resembling the Rutherford scattering formula in atomic number dependence.",
+      "topic": "HAADF Imaging",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 254,
+      "book_page": "247",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.71,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-7-1",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "question": "Which of the following is a primary reason for the poor detection efficiency of X-rays in STEM?",
+      "options": [
+        "The limitation of the microscope-XEDS detector interface geometry",
+        "The high energy of the incident electrons",
+        "The use of aberration correctors",
+        "The thickness of the specimen"
+      ],
+      "correct_index": 0,
+      "explanation": "The chapter states that X-ray signal detection is limited by the microscope-detector configuration, providing at most 0.3 sr collection angle.",
+      "topic": "XEDS",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 298,
+      "book_page": "292",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.593,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-7-2",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "question": "What happens to the spatial resolution of X-ray analysis as specimen thickness increases?",
+      "options": [
+        "It improves",
+        "It degrades due to increased probe broadening",
+        "It remains constant",
+        "It becomes independent of probe size"
+      ],
+      "correct_index": 1,
+      "explanation": "Probe broadening increases with specimen thickness, which directly degrades the spatial resolution of the X-ray analysis.",
+      "topic": "Spatial Resolution",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 317,
+      "book_page": "311",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.7,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-7-3",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "chapter_title": "X-Ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes",
+      "question": "In the context of probe formation, what does the convolution of the finite source size and aberration-limited probes imply?",
+      "options": [
+        "The probe can be treated as coherent illumination",
+        "The probe can no longer be treated as coherent illumination",
+        "The probe diameter becomes zero",
+        "The probe current is irrelevant"
+      ],
+      "correct_index": 1,
+      "explanation": "The chapter notes that the overall probe can no longer be treated as coherent illumination after the convolution process.",
+      "topic": "Probe Formation",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 309,
+      "book_page": "303",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.593,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-8-1",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "question": "Who published the pioneering 1917 mathematical work on projecting objects into lower-dimensional spaces that forms the basis of tomography?",
+      "options": [
+        "Johan Radon",
+        "R.N. Bracewell",
+        "A. Klug",
+        "G.N. Hounsfield"
+      ],
+      "correct_index": 0,
+      "explanation": "Johan Radon published his pioneering work on projections and the Radon transform in 1917.",
+      "topic": "History",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 358,
+      "book_page": "353",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.714,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-8-2",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "question": "What is the primary reason real-space backprojection methods are generally preferred over direct Fourier reconstruction in electron tomography?",
+      "options": [
+        "Fourier methods require no computational power",
+        "Experimental data are sampled at discrete angles with a very limited number of projections, making Fourier interpolation difficult",
+        "Backprojection completely eliminates the missing wedge",
+        "Fourier reconstruction violates the projection requirement"
+      ],
+      "correct_index": 1,
+      "explanation": "Electron tomography often features a very limited number of discrete projections, making real-space backprojection more practical than direct Fourier reconstruction.",
+      "topic": "Reconstruction Algorithms",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 361,
+      "book_page": "356",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.531,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-8-3",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "chapter_title": "STEM Tomography",
+      "question": "What is the geometric shape of the unmeasured reciprocal space region when dual-axis tomography is employed?",
+      "options": [
+        "A missing cylinder",
+        "A missing sphere",
+        "A missing pyramid",
+        "A missing cone"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining two orthogonal tilt series reduces the missing wedge of a single-axis series to a missing pyramid.",
+      "topic": "Acquisition",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 367,
+      "book_page": "362",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.621,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-9-1",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "question": "Which component is primarily responsible for providing the source brightness and lateral coherence required for nanodiffraction?",
+      "options": [
+        "Field emission gun (FEG)",
+        "Condenser I lens",
+        "Objective lens",
+        "CCD camera"
+      ],
+      "correct_index": 0,
+      "explanation": "The field emission gun (FEG) provides the necessary brightness and coherence for forming nanometer-sized probes.",
+      "topic": "Instrumentation",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 402,
+      "book_page": "397",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.536,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-9-2",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "question": "In the kinematical approximation, what determines the intensity of a diffracted beam?",
+      "options": [
+        "The shape function",
+        "The structure factor",
+        "The excitation error",
+        "The condenser aperture size"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the kinematical approximation, the structure factor determines the intensity of the diffracted beam.",
+      "topic": "Diffraction Theory",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 412,
+      "book_page": "407",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.889,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-9-3",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "chapter_title": "Scanning Electron Nanodiffraction and Diffraction Imaging",
+      "question": "What is the main advantage of using an annular dark-field (ADF) detector in STEM?",
+      "options": [
+        "It is more sensitive to lens focus than HREM",
+        "It eliminates the need for electron scattering modeling",
+        "The image contrast is less sensitive to the lens focus",
+        "It allows for direct imaging of atomic potentials"
+      ],
+      "correct_index": 2,
+      "explanation": "The chapter notes that in STEM, the image contrast is less sensitive to the lens focus when an ADF detector is used.",
+      "topic": "STEM Imaging",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 399,
+      "book_page": "394",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.75,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-10-1",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "question": "Which imaging technique is specifically noted for its ability to image light atoms like oxygen as dark features?",
+      "options": [
+        "Z-contrast imaging",
+        "Annular Bright Field (ABF) imaging",
+        "Standard BF TEM",
+        "X-ray diffraction"
+      ],
+      "correct_index": 1,
+      "explanation": "The chapter identifies ABF imaging as a technique where atoms appear dark when in focus, making it useful for imaging light atoms.",
+      "topic": "Imaging Techniques",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 435,
+      "book_page": "431",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.48,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-10-2",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "question": "In the La(x)Ca(1-x)MnO3 system, what happens to the Mn oxidation state as x increases from 0 to 1?",
+      "options": [
+        "It remains constant",
+        "It decreases from +4 to +3",
+        "It increases from +3 to +4",
+        "It becomes metallic"
+      ],
+      "correct_index": 2,
+      "explanation": "The chapter states that the Mn oxidation state ranges from +3 to +4 as x increases from 0 to 1.",
+      "topic": "Electronic Properties",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 443,
+      "book_page": "439",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.667,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-10-3",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "chapter_title": "Applications of Aberration-Corrected Scanning Transmission Electron Microscopy and Electron Energy Loss Spectroscopy to Complex Oxide Materials",
+      "question": "What phenomenon causes the EELS signal strength to vary depending on the depth of an impurity within an atomic column?",
+      "options": [
+        "Dynamical diffraction",
+        "Chromatic aberration",
+        "Detector saturation",
+        "Thermal diffuse scattering"
+      ],
+      "correct_index": 0,
+      "explanation": "Dynamical diffraction causes depth-dependent signal strength and probe broadening, affecting the accuracy of direct quantification.",
+      "topic": "STEM Physics",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 439,
+      "book_page": "435",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.714,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-11-1",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "question": "Which detector is used in STEM to collect scattered electrons for image formation?",
+      "options": [
+        "Annular dark field (ADF) detector",
+        "X-ray detector",
+        "Secondary electron detector",
+        "Fluorescence screen"
+      ],
+      "correct_index": 0,
+      "explanation": "The text states that a STEM image is formed by scattered electrons collected by the annular dark field (ADF) detector.",
+      "topic": "STEM Principles",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 472,
+      "book_page": "468",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.714,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-11-2",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "question": "What is the typical thickness of the amorphous film formed along grain boundaries in Si3N4?",
+      "options": [
+        "0.1 nm",
+        "1 nm",
+        "10 nm",
+        "100 nm"
+      ],
+      "correct_index": 1,
+      "explanation": "The text explicitly mentions an amorphous film with a thickness of about 1 nm is frequently formed along the grain boundaries.",
+      "topic": "Ceramic Interfaces",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 471,
+      "book_page": "467",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.808,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-11-3",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "chapter_title": "Application to Ceramic Interfaces",
+      "question": "In the context of hetero-interfaces, what happens when film thickness reaches a critical value (hc)?",
+      "options": [
+        "The film becomes perfectly coherent.",
+        "The film evaporates.",
+        "Misfit dislocations are introduced to relax the film.",
+        "The film becomes amorphous."
+      ],
+      "correct_index": 2,
+      "explanation": "The text states that when the film thickness reaches a critical value, it becomes energetically favorable for misfit dislocations to be introduced to accommodate lattice mismatch.",
+      "topic": "Hetero-interfaces",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 499,
+      "book_page": "495",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.704,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-12-1",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "question": "Which imaging mode is most effective for identifying single heavy atoms in amorphous layers?",
+      "options": [
+        "HRTEM",
+        "HAADF-STEM",
+        "Bright-field STEM",
+        "Conventional TEM"
+      ],
+      "correct_index": 1,
+      "explanation": "HAADF-STEM provides strong atomic number contrast, making it ideal for identifying heavy atoms like Hf in amorphous SiO2.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 528,
+      "book_page": "525",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.667,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-12-2",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "question": "What is the primary reason HRTEM struggles with epitaxial interface analysis?",
+      "options": [
+        "Lack of resolution",
+        "Dynamical scattering and delocalization",
+        "Inability to use EELS",
+        "Sample preparation difficulty"
+      ],
+      "correct_index": 1,
+      "explanation": "HRTEM intensities are difficult to interpret directly due to dynamical scattering and delocalization effects.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 530,
+      "book_page": "527",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.458,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-12-3",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "chapter_title": "Application to Semiconductors",
+      "question": "What does the 'frozen phonon' method simulate in STEM?",
+      "options": [
+        "Thermal diffuse scattering",
+        "Elastic scattering",
+        "Surface oxidation",
+        "Dopant diffusion"
+      ],
+      "correct_index": 0,
+      "explanation": "The frozen phonon method is used to incorporate the effects of thermal diffuse scattering into HAADF-STEM image simulations.",
+      "topic": "Simulation",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 536,
+      "book_page": "533",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.882,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-13-1",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "question": "Which imaging technique is most suitable for locating heavy metal particles on light-element supports?",
+      "options": [
+        "Bright-field TEM",
+        "Z-contrast STEM",
+        "Fluctuation microscopy",
+        "Nanodiffraction"
+      ],
+      "correct_index": 1,
+      "explanation": "Z-contrast imaging is specifically noted for its ability to locate heavy metal particles on low atomic number supports.",
+      "topic": "Imaging",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 542,
+      "book_page": "539",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.826,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-13-2",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "question": "In Z-contrast imaging, the signal-to-background ratio (SBR) is inversely proportional to which of the following?",
+      "options": [
+        "Metal atomic number",
+        "Substrate thickness",
+        "Incident beam intensity",
+        "Detector angle"
+      ],
+      "correct_index": 1,
+      "explanation": "The text states that SBR scales inversely with both substrate thickness and the average atomic number of the support.",
+      "topic": "Imaging",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 549,
+      "book_page": "546",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.957,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-13-3",
+      "chapter_id": "ch-13",
+      "chapter_number": 13,
+      "chapter_title": "Nanocharacterization of Heterogeneous Catalysts by Ex Situ and In Situ STEM",
+      "question": "What is a major advantage of using EELS in STEM for catalyst characterization?",
+      "options": [
+        "It provides 3D tomography without tilting",
+        "It is unaffected by beam damage",
+        "It provides simultaneous information on oxidation state, bonding, and composition",
+        "It does not require a vacuum"
+      ],
+      "correct_index": 2,
+      "explanation": "STEM EELS is described as the only method providing simultaneous information on oxidation state, bonding, and composition with subnanometer resolution.",
+      "topic": "Spectroscopy",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 558,
+      "book_page": "555",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.64,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-14-1",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "question": "Which of the following best describes the stability of stable quasicrystalline phases?",
+      "options": [
+        "They are stabilized by configurational entropy from random tiling.",
+        "They are stabilized by energy-minimized cluster packing.",
+        "They are metastable phases that only exist at low temperatures.",
+        "They are disordered solid solutions."
+      ],
+      "correct_index": 1,
+      "explanation": "The chapter argues that stable quasicrystals like Al-Ni-Co are stabilized by energy-minimized cluster packing rather than random tiling entropy.",
+      "topic": "Stability",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 596,
+      "book_page": "593",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.462,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-14-2",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "question": "What is the main source of contrast in high-angle annular dark-field (ADF) STEM?",
+      "options": [
+        "Phase-contrast interference",
+        "Bragg diffraction",
+        "Thermal diffuse scattering (TDS)",
+        "Elastic scattering"
+      ],
+      "correct_index": 2,
+      "explanation": "ADF-STEM intensity is dominated by thermal diffuse scattering, which provides Z-contrast.",
+      "topic": "STEM Imaging",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 602,
+      "book_page": "599",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.739,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-14-3",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "chapter_title": "Structure of Quasicrystals",
+      "question": "What happens to the diffraction pattern of a quasicrystal when the acceptance window is translated in hyperspace?",
+      "options": [
+        "The symmetry of the pattern changes completely.",
+        "The Bragg peaks disappear.",
+        "Local isomorphic arrangements are generated.",
+        "The crystal becomes periodic."
+      ],
+      "correct_index": 2,
+      "explanation": "Translating the window function generates different local quasiperiodic arrangements, a feature known as local isomorphism.",
+      "topic": "Hyperspace Crystallography",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 590,
+      "book_page": "587",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.815,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-15-1",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "question": "What primary energy is typically cited in the chapter as low enough to avoid direct knock-on damage in graphene?",
+      "options": [
+        "60 keV",
+        "100 keV",
+        "200 keV",
+        "300 keV"
+      ],
+      "correct_index": 0,
+      "explanation": "Operating at 60 keV is below the knock-on threshold for graphene, preventing hole-drilling and structural damage observed at 100 keV.",
+      "topic": "Gentle STEM",
+      "difficulty": "foundational",
+      "type": "mcq",
+      "pdf_page": 618,
+      "book_page": "615",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.733,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-15-2",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "question": "In a Cold Field Emission Gun (CFEG), how do electrons primarily escape the metal tip?",
+      "options": [
+        "By thermal emission over a lowered barrier",
+        "By tunneling through a narrow potential barrier created by a strong electric field",
+        "By photon-assisted photoemission",
+        "By secondary electron cascade multiplication"
+      ],
+      "correct_index": 1,
+      "explanation": "The CFEG applies a high electric field (~1 V/Å) that thins the potential barrier so electrons at the Fermi energy level can quantum tunnel through.",
+      "topic": "Electron Sources",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 627,
+      "book_page": "624",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.774,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-15-3",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "chapter_title": "Atomic-Resolution STEM at Low Primary Energies",
+      "question": "How is the signal-to-noise ratio for imaging single light atoms typically improved in practice without worsening probe resolution?",
+      "options": [
+        "By increasing the extraction voltage",
+        "By increasing the probe current beyond I_c",
+        "By decreasing the pixel size to oversample and increase dwell time per atom",
+        "By removing aberration correctors"
+      ],
+      "correct_index": 2,
+      "explanation": "Because raising probe current degrades resolution, researchers increase time per atom by decreasing pixel size, creating oversampled images.",
+      "topic": "Image Acquisition",
+      "difficulty": "advanced",
+      "type": "mcq",
+      "pdf_page": 636,
+      "book_page": "633",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.675,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-16-1",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "question": "Which of the following is NOT typically considered a low-loss EELS excitation?",
+      "options": [
+        "Bulk plasmons",
+        "Surface plasmons",
+        "Inner-shell excitations",
+        "Cerenkov effects"
+      ],
+      "correct_index": 2,
+      "explanation": "Inner-shell excitations are characteristic of core-loss spectra, not the low-loss (valence) region.",
+      "topic": "Physics",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 663,
+      "book_page": "660",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.81,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-16-2",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "question": "What is the primary reason the electrostatic approximation fails for certain excitations?",
+      "options": [
+        "It ignores quantum confinement",
+        "It neglects relativistic retardation",
+        "It assumes the material is a metal",
+        "It ignores the zero-loss peak"
+      ],
+      "correct_index": 1,
+      "explanation": "The electrostatic approximation ignores the coupling between electric and magnetic fields (retardation), which is required to predict effects like Cerenkov radiation.",
+      "topic": "Theory",
+      "difficulty": "advanced",
+      "type": "mcq",
+      "pdf_page": 672,
+      "book_page": "669",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.643,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-16-3",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "chapter_title": "Low-Loss EELS in the STEM",
+      "question": "What is the relationship between the real and imaginary parts of the dielectric function?",
+      "options": [
+        "They are independent",
+        "They are linked by the Kramers–Kronig transform",
+        "They are both zero in a vacuum",
+        "They are identical"
+      ],
+      "correct_index": 1,
+      "explanation": "Causality requires that the real and imaginary parts of the complex dielectric function be linked via the Kramers–Kronig transform.",
+      "topic": "Theory",
+      "difficulty": "intermediate",
+      "type": "concept",
+      "pdf_page": 668,
+      "book_page": "665",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.762,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-17-1",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "question": "What is the primary reason for the difficulty in achieving atomic resolution at temperatures above 773 K in the described heating stage?",
+      "options": [
+        "The sample melts",
+        "Turbulent flow in the water recirculation system",
+        "The electron beam becomes unstable",
+        "The detector saturates"
+      ],
+      "correct_index": 1,
+      "explanation": "The chapter states that the turbulent flow of water through the recirculation system makes it impossible to achieve atomic-resolution Z-contrast images for temperatures higher than 773 K.",
+      "topic": "Instrumentation",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 694,
+      "book_page": "691",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.618,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-17-2",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "question": "Which feature in the EELS spectrum of LaCoO3 is most sensitive to the Co3+ spin-state transition?",
+      "options": [
+        "Co L-edge energy onset",
+        "Co L3/L2 intensity ratio",
+        "O K-edge pre-peak intensity",
+        "O K-edge peak c"
+      ],
+      "correct_index": 2,
+      "explanation": "The O K-edge pre-peak intensity changes significantly during the spin-state transition, while the Co L-edge remains largely unchanged.",
+      "topic": "EELS Analysis",
+      "difficulty": "advanced",
+      "type": "concept",
+      "pdf_page": 706,
+      "book_page": "703",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.68,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-17-3",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "chapter_title": "Variable Temperature Electron Energy-Loss Spectroscopy",
+      "question": "What happens to the oxygen vacancy concentration at SrTiO3 grain boundaries when heated to 724 K?",
+      "options": [
+        "It decreases",
+        "It remains constant",
+        "It increases",
+        "It disappears"
+      ],
+      "correct_index": 2,
+      "explanation": "The chapter notes that as reducing conditions are increased by heating to 724 K, the number of oxygen vacancies at the boundary increases.",
+      "topic": "Materials Science",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 702,
+      "book_page": "699",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.586,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-18-1",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "question": "Which of the following is a characteristic of MRO in amorphous materials?",
+      "options": [
+        "Long-range periodicity",
+        "Structure extending from the third coordination shell up to ~3 nm",
+        "Complete absence of any atomic arrangement",
+        "Presence of Bragg peaks in diffraction"
+      ],
+      "correct_index": 1,
+      "explanation": "MRO is defined as structure starting at the third coordination shell and extending up to the length scale at which Bragg peaks appear, typically 0.7–3 nm.",
+      "topic": "Structure",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 728,
+      "book_page": "726",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.773,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-18-2",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "question": "What is the primary reason for the increased magnitude of V(k) in STEM FEM compared to TEM FEM?",
+      "options": [
+        "Higher electron dose",
+        "Increased sample thickness",
+        "Improved coherence and reduced chromatic aberration",
+        "Use of a larger objective aperture"
+      ],
+      "correct_index": 2,
+      "explanation": "The text states that the increased magnitude of V(k) in STEM FEM is caused by a decrease in experimental imperfections of poor coherence and chromatic aberration.",
+      "topic": "Instrumentation",
+      "difficulty": "intermediate",
+      "type": "mcq",
+      "pdf_page": 745,
+      "book_page": "743",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.667,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "qz-ch-18-3",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "chapter_title": "Fluctuation Microscopy in the STEM",
+      "question": "What does the 'paracrystalline' model suggest about amorphous silicon?",
+      "options": [
+        "It is a perfectly crystalline material",
+        "It contains small, strained, crystal-like regions",
+        "It has no short-range order",
+        "It is composed entirely of fullerenes"
+      ],
+      "correct_index": 1,
+      "explanation": "Experiments have found that a paracrystalline structure of small, strained, crystal-like regions is ubiquitous in amorphous silicon.",
+      "topic": "Structure",
+      "difficulty": "foundational",
+      "type": "concept",
+      "pdf_page": 731,
+      "book_page": "729",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.895,
+        "method": "term-overlap audit"
+      }
+    }
+  ]
+}

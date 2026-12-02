@@ -1,0 +1,521 @@
+{
+  "diagrams": [
+    {
+      "id": "diag-1",
+      "title": "STEM Probe Formation & Multi-Signal Detection Architecture",
+      "type": "flowchart",
+      "subtitle": "Physical pathway from electron source and aberrations to multi-channel simultaneous imaging and spectroscopy.",
+      "chapters": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "label": "Electron Source & Brightness Conservation",
+          "detail": "Brightness (current per unit area per unit solid angle) is conserved in an optical system, so the source brightness sets the current available in a probe of given size and convergence angle.",
+          "chapter_number": 2,
+          "pdf_page": 111,
+          "book_page": "100",
+          "tag": "Ch. 2",
+          "next_ids": [
+            "s2"
+          ],
+          "audit_note": "Removed 'Liouville's theorem' (not named in the book); wording now follows Ch. 2, PDF p.111.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.81,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "s2",
+          "label": "Aberration Function & Ronchigram Tuning",
+          "detail": "Phase shifts introduced by lens aberrations (Cs, C5) are measured using the electron Ronchigram and corrected via multipole correctors.",
+          "chapter_number": 3,
+          "pdf_page": 128,
+          "book_page": "118",
+          "tag": "Ch. 3",
+          "next_ids": [
+            "s3"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.556,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "s3",
+          "label": "Sub-Angstrom Probe Formation",
+          "detail": "High convergence semi-angle optics focus electrons into an intense sub-nanometer probe, governed by Geometric and Chromatic limitations.",
+          "chapter_number": 7,
+          "pdf_page": 299,
+          "book_page": "293",
+          "tag": "Ch. 7",
+          "next_ids": [
+            "s4a",
+            "s4b",
+            "s4c"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.5,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "s4a",
+          "label": "High-Angle Annular Dark Field (HAADF)",
+          "detail": "Incoherent Z-contrast imaging formed by Rutherford scattering of high-angle electrons across atomic columns.",
+          "chapter_number": 1,
+          "pdf_page": 37,
+          "book_page": "26",
+          "tag": "Ch. 1",
+          "next_ids": [],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.7,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "s4b",
+          "label": "EELS Spectrum-Imaging (SPIM)",
+          "detail": "Simultaneous low-loss and core-loss electron spectroscopy mapped pixel-by-pixel for electronic and bonding structure.",
+          "chapter_number": 4,
+          "pdf_page": 172,
+          "book_page": "163",
+          "tag": "Ch. 4",
+          "next_ids": [],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.625,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "s4c",
+          "label": "X-Ray Energy-Dispersive Spectrometry (EDXS)",
+          "detail": "Detection of characteristic X-rays emitted following core-level ionization, mapped across the specimen under channeling conditions.",
+          "chapter_number": 7,
+          "pdf_page": 313,
+          "book_page": "307",
+          "tag": "Ch. 7",
+          "next_ids": [],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.25,
+            "method": "term-overlap audit"
+          }
+        }
+      ],
+      "comparison_rows": []
+    },
+    {
+      "id": "diag-2",
+      "title": "Historical Evolution of STEM & Aberration Correction",
+      "type": "timeline",
+      "subtitle": "Key milestones from early scanning concepts to sub-angstrom aberration-corrected analytical electron microscopy.",
+      "chapters": [
+        1
+      ],
+      "steps": [
+        {
+          "id": "t1",
+          "label": "Invention of the STEM",
+          "detail": "M. Ardenne builds the first scanning transmission electron microscope, establishing the foundational geometry.",
+          "chapter_number": 1,
+          "pdf_page": 12,
+          "book_page": "1",
+          "tag": "1937",
+          "next_ids": [
+            "t2"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.571,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "t2",
+          "label": "Z-Contrast & Incoherent Imaging",
+          "detail": "Crewe demonstrates heavy atom visibility using annular detectors, laying the groundwork for incoherent Z-contrast imaging.",
+          "chapter_number": 1,
+          "pdf_page": 27,
+          "book_page": "16",
+          "tag": "1970s",
+          "next_ids": [
+            "t3"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.467,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "t3",
+          "label": "Atomic Resolution Z-Contrast",
+          "detail": "Pennycook and Boatner (1988) report Z-contrast imaging of the high-temperature superconductors YBa2Cu3O7−δ and ErBa2Cu3O7−δ; thickness-insensitive incoherent imaging was later analysed with Bloch waves (Pennycook and Jesson 1990).",
+          "chapter_number": 1,
+          "pdf_page": 36,
+          "book_page": "25",
+          "tag": "1988",
+          "next_ids": [
+            "t4"
+          ],
+          "audit_note": "Date corrected from 1989 to 1988 per Ch. 1, PDF p.36.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.524,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "t4",
+          "label": "Aberration Correction Era",
+          "detail": "Practical hexapole and multipole aberration correctors overcome spherical aberration limits, dropping probe sizes below 1 Å.",
+          "chapter_number": 1,
+          "pdf_page": 65,
+          "book_page": "54",
+          "tag": "Late 1990s - 2000s",
+          "next_ids": [
+            "t5"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.143,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "t5",
+          "label": "Atomic-resolution STEM at low primary energies",
+          "detail": "Chapter 15 describes ADF imaging and EELS at low primary energies (e.g. 60 keV) to stay below knock-on damage thresholds in materials such as graphene (Krivanek et al., 'Gentle STEM', 2010).",
+          "chapter_number": 15,
+          "pdf_page": 618,
+          "book_page": "615",
+          "tag": "2010",
+          "next_ids": [],
+          "audit_note": "Tag '2011+' replaced by the 2010 reference cited in Ch. 15; 'monochromated' removed (not supported on the cited page).",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.842,
+            "method": "term-overlap audit"
+          }
+        }
+      ],
+      "comparison_rows": []
+    },
+    {
+      "id": "diag-3",
+      "title": "Electron Ronchigram Aberration Measurement & Tuning Loop",
+      "type": "process",
+      "subtitle": "Iterative feedback loop for quantifying and tuning lens aberrations using Ronchigram interference patterns.",
+      "chapters": [
+        3,
+        15
+      ],
+      "steps": [
+        {
+          "id": "p1",
+          "label": "Acquire Amorphous Region Ronchigram",
+          "detail": "Form a diffraction pattern through an amorphous support film (e.g., carbon) to visualize the broad phase-contrast shadow image.",
+          "chapter_number": 3,
+          "pdf_page": 141,
+          "book_page": "131",
+          "tag": "Step 1",
+          "next_ids": [
+            "p2"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.667,
+            "method": "term-overlap audit",
+            "original_pdf_page": 127,
+            "reanchored": true
+          }
+        },
+        {
+          "id": "p2",
+          "label": "Identify Central Flat-Phase Region",
+          "detail": "Locate the central magnification disc where the aberration function chi(k) is nearly constant, defining the uncorrected aperture limit.",
+          "chapter_number": 3,
+          "pdf_page": 133,
+          "book_page": "123",
+          "tag": "Step 2",
+          "next_ids": [
+            "p3"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.263,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "p3",
+          "label": "Nion Method / Second Derivatives Analysis",
+          "detail": "Measure fringe spacings and symmetries to extract quantitative values for defocus, astigmatism, coma, and spherical aberration (Cs, C5).",
+          "chapter_number": 3,
+          "pdf_page": 136,
+          "book_page": "126",
+          "tag": "Step 3",
+          "next_ids": [
+            "p4"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.45,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "p4",
+          "label": "Apply Multipole Corrector Adjustments",
+          "detail": "Adjust hexapole/octupole lens currents to counteract measured wavefront distortions and expand the flat region.",
+          "chapter_number": 3,
+          "pdf_page": 145,
+          "book_page": "135",
+          "tag": "Step 4",
+          "next_ids": [
+            "p1"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.1,
+            "method": "term-overlap audit"
+          }
+        }
+      ],
+      "comparison_rows": []
+    },
+    {
+      "id": "diag-4",
+      "title": "Coherent BF/ABF vs. Incoherent HAADF Z-Contrast Regimes",
+      "type": "concept_map",
+      "subtitle": "Comparison of scattering regimes, phase sensitivity, and atomic number dependencies across STEM detector geometries.",
+      "chapters": [
+        1,
+        2,
+        6,
+        10
+      ],
+      "steps": [],
+      "comparison_rows": [
+        {
+          "modality": "Bright Field (BF) / ABF",
+          "signal_mechanism": "Coherent phase-contrast interference; bright field uses axial/inner transmitted disc.",
+          "spatial_resolution": "High, but strongly dependent on defocus and sample thickness.",
+          "primary_information": "Light element visibility (e.g., oxygen columns, lithium), mixed phase and amplitude contrast.",
+          "key_limitation": "Prone to interpretation artifacts; highly sensitive to defocus, astigmatism, and channeling.",
+          "chapter_number": 10,
+          "pdf_page": 435,
+          "book_page": "431",
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.333,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "modality": "High-Angle Annular Dark Field (HAADF)",
+          "signal_mechanism": "Incoherent thermal-diffuse Rutherford scattering at high angles (>50 mrad).",
+          "spatial_resolution": "Sub-angstrom, determined directly by probe size.",
+          "primary_information": "Z-contrast: at high angles the cross-section approaches the Z² dependence of unscreened Rutherford scattering (rather than ~Z^3/2 at lower angles).",
+          "key_limitation": "Light columns next to heavy ones are weak in the image (see ABF/BF for light elements).",
+          "chapter_number": 1,
+          "pdf_page": 31,
+          "book_page": "20",
+          "audit_note": "Replaced 'Z^1.7 to Z^2' and '>50 mrad'/'high dose' (not in the book) with Ch. 1, PDF p.31 wording.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.882,
+            "method": "term-overlap audit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "diag-5",
+      "title": "EELS Spectrum-Imaging & ELNES Electronic Structure Pipeline",
+      "type": "process",
+      "subtitle": "Pipeline from 2D beam rastering and multi-dimensional data collection to core-loss fine structure analysis.",
+      "chapters": [
+        4,
+        5,
+        16
+      ],
+      "steps": [
+        {
+          "id": "e1",
+          "label": "2D Beam Rastering & SPIM Acquisition",
+          "detail": "The probe is scanned across the sample area while an electron spectrometer records a full energy-loss spectrum at every pixel.",
+          "chapter_number": 4,
+          "pdf_page": 172,
+          "book_page": "163",
+          "tag": "Acquisition",
+          "next_ids": [
+            "e2"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.619,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "e2",
+          "label": "Zero-Loss & Low-Loss Processing",
+          "detail": "Deconvolute the zero-loss peak and analyze bulk/surface plasmons using the dielectric formalism and Drude-Lorentz models.",
+          "chapter_number": 16,
+          "pdf_page": 663,
+          "book_page": "660",
+          "tag": "Low-Loss",
+          "next_ids": [
+            "e3"
+          ],
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.562,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "e3",
+          "label": "Core-Loss Ionization Edge Extraction",
+          "detail": "Isolate core-loss edges by subtracting background power-law decay to reveal inner-shell ionization thresholds.",
+          "chapter_number": 4,
+          "pdf_page": 178,
+          "book_page": "169",
+          "tag": "Core-Loss",
+          "next_ids": [
+            "e4"
+          ],
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.294,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "id": "e4",
+          "label": "ELNES & Atomic Multiplet Interpretation",
+          "detail": "Interpret Energy Loss Near-Edge Structures (ELNES) using the dipole approximation, DFF, and atomic multiplet effects for oxidation/bonding states.",
+          "chapter_number": 5,
+          "pdf_page": 217,
+          "book_page": "209",
+          "tag": "Analysis",
+          "next_ids": [],
+          "audit_note": "Verified: 'DFF' is the dynamic form factor S(q,E) defined in Ch. 5, PDF p.218.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.684,
+            "method": "term-overlap audit"
+          }
+        }
+      ],
+      "comparison_rows": []
+    },
+    {
+      "id": "diag-6",
+      "title": "Analytical STEM Modalities Comparison",
+      "type": "comparison",
+      "subtitle": "Comprehensive breakdown of primary analytical modalities in modern aberration-corrected STEM.",
+      "chapters": [
+        4,
+        7,
+        8,
+        9,
+        16
+      ],
+      "steps": [],
+      "comparison_rows": [
+        {
+          "modality": "HAADF-STEM",
+          "signal_mechanism": "High-angle elastic Rutherford scattering",
+          "spatial_resolution": "Sub-ångström with aberration correction (Batson et al. 2002; Ch. 1, PDF p.56)",
+          "primary_information": "Atomic number (Z) contrast and direct atomic column positions",
+          "key_limitation": "Weak sensitivity to light elements adjacent to heavy columns",
+          "chapter_number": 1,
+          "pdf_page": 37,
+          "book_page": "26",
+          "audit_note": "Resolution now tied to the sub-ångström result reported in Ch. 1, PDF p.56.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.5,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "modality": "EELS (Core-Loss)",
+          "signal_mechanism": "Inelastic inner-shell electron excitation",
+          "spatial_resolution": "Specific figure not stated in the book; see the cited chapter.",
+          "primary_information": "Local elemental composition, chemical bonding, and oxidation states",
+          "key_limitation": "Delocalization effects and low signal-to-noise at high energy losses",
+          "chapter_number": 4,
+          "pdf_page": 178,
+          "book_page": "169",
+          "audit_note": "Removed '0.1 - 0.2 nm' (no such figure found in the book).",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.625,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "modality": "EDXS",
+          "signal_mechanism": "Characteristic X-ray emission following inner-shell ionization",
+          "spatial_resolution": "Dramatically improved by an aberration-corrected probe (Ch. 7, PDF p.297); value depends on specimen thickness.",
+          "primary_information": "Quantitative multi-elemental analysis across the periodic table",
+          "key_limitation": "Low solid-angle collection efficiency and X-ray absorption/fluorescence artifacts",
+          "chapter_number": 7,
+          "pdf_page": 297,
+          "book_page": "291",
+          "audit_note": "Removed '0.2 - 0.5 nm' (not stated in the book).",
+          "grounding": {
+            "page_supported": false,
+            "term_support": 0.25,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "modality": "STEM Tomography",
+          "signal_mechanism": "Series of HAADF projections acquired over a tilt range",
+          "spatial_resolution": "Specific figure not stated in the book; see the cited chapter.",
+          "primary_information": "3D nanoscale architecture, dislocation networks, and nanoparticle morphology",
+          "key_limitation": "The Missing Wedge artifact due to limited tilt series angles",
+          "chapter_number": 8,
+          "pdf_page": 360,
+          "book_page": "355",
+          "audit_note": "Removed '0.5 - 1.0 nm 3D voxel resolution' (not stated in the book).",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 0.7,
+            "method": "term-overlap audit"
+          }
+        },
+        {
+          "modality": "Electron Nanodiffraction",
+          "signal_mechanism": "Diffraction patterns recorded with a small probe at each scan position and mapped in real space (scanning electron nanodiffraction, SEND)",
+          "spatial_resolution": "Specific figure not stated in the book; see the cited chapter.",
+          "primary_information": "Local strain fields, crystal orientation, phase identification, and polar distortions",
+          "key_limitation": "Complex dynamical scattering interpretation and large data storage requirements",
+          "chapter_number": 9,
+          "pdf_page": 398,
+          "book_page": "393",
+          "audit_note": "Removed 'PED/4D-STEM' (terms not used in the book) and the unsupported '1 - 2 nm'; mechanism follows Ch. 9, PDF p.398.",
+          "grounding": {
+            "page_supported": true,
+            "term_support": 1.0,
+            "method": "term-overlap audit"
+          }
+        }
+      ]
+    }
+  ]
+}

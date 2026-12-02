@@ -1,0 +1,2967 @@
+{
+ "generated_at": "2026-11-24T22:12:01.303530+00:00",
+ "dataset": "data/eval/gold_eval_dataset.json",
+ "n_answerable": 34,
+ "n_unanswerable": 4,
+ "retrieval_summary": {
+  "hybrid": {
+   "recall@1_pct": 73.5,
+   "recall@3_pct": 94.1,
+   "recall@5_pct": 94.1,
+   "recall@10_pct": 100.0,
+   "precision@1_pct": 73.5,
+   "precision@3_pct": 66.7,
+   "precision@5_pct": 45.3,
+   "precision@10_pct": 32.4,
+   "mrr@10_pct": 82.7,
+   "chapter_hit@10_pct": 100.0,
+   "latency_ms_median": 9596.9,
+   "latency_ms_p95": 15495.6
+  },
+  "dense_only": {
+   "recall@1_pct": 52.9,
+   "recall@3_pct": 85.3,
+   "recall@5_pct": 88.2,
+   "recall@10_pct": 94.1,
+   "precision@1_pct": 52.9,
+   "precision@3_pct": 52.0,
+   "precision@5_pct": 44.1,
+   "precision@10_pct": 31.8,
+   "mrr@10_pct": 70.2,
+   "chapter_hit@10_pct": 97.1
+  },
+  "bm25_only": {
+   "recall@1_pct": 67.6,
+   "recall@3_pct": 85.3,
+   "recall@5_pct": 91.2,
+   "recall@10_pct": 94.1,
+   "precision@1_pct": 67.6,
+   "precision@3_pct": 61.8,
+   "precision@5_pct": 50.0,
+   "precision@10_pct": 38.8,
+   "mrr@10_pct": 76.8,
+   "chapter_hit@10_pct": 100.0
+  }
+ },
+ "retrieval_rows": [
+  {
+   "id": "q01",
+   "category": "basic_conceptual",
+   "question": "Who designed and built the first STEM, and where?",
+   "gold_pages": [
+    12
+   ],
+   "retrieved_pages": [
+    12,
+    12,
+    13,
+    620,
+    51,
+    620,
+    12,
+    619,
+    358,
+    49
+   ],
+   "latency_ms": 1550.6,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q02",
+   "category": "technical",
+   "question": "What resolution did von Ardenne's 1938 paper demonstrate, and on what specimen?",
+   "gold_pages": [
+    12
+   ],
+   "retrieved_pages": [
+    14,
+    12,
+    12,
+    14,
+    13,
+    619,
+    15,
+    12,
+    15,
+    16
+   ],
+   "latency_ms": 1987.3,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 0.5,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q03",
+   "category": "basic_conceptual",
+   "question": "What does the principle of reciprocity say about the relationship between STEM and conventional TEM imaging?",
+   "gold_pages": [
+    103,
+    104,
+    108,
+    109,
+    112
+   ],
+   "retrieved_pages": [
+    104,
+    104,
+    109,
+    145,
+    128,
+    742,
+    742,
+    741,
+    376,
+    22,
+    28,
+    18,
+    554
+   ],
+   "latency_ms": 3630.9,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q04",
+   "category": "formula",
+   "question": "How is electron source brightness defined, and why does it matter for probe current?",
+   "gold_pages": [
+    111
+   ],
+   "retrieved_pages": [
+    301,
+    623,
+    111,
+    624,
+    111,
+    302,
+    300,
+    310,
+    304,
+    301
+   ],
+   "latency_ms": 1658.6,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 0.3333333333333333,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q05",
+   "category": "technical",
+   "question": "Why does increasing the inner angle of an annular detector change the Z-dependence of the ADF signal?",
+   "gold_pages": [
+    31
+   ],
+   "retrieved_pages": [
+    31,
+    31,
+    375,
+    651,
+    42,
+    651,
+    113,
+    534,
+    116,
+    116,
+    534,
+    606,
+    602
+   ],
+   "latency_ms": 3255.6,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q06",
+   "category": "mathematical",
+   "question": "In the Ronchigram chapter, how is the local magnification related to the aberration function?",
+   "gold_pages": [
+    132,
+    133,
+    136,
+    137,
+    139,
+    140,
+    141,
+    145,
+    149,
+    150,
+    167
+   ],
+   "retrieved_pages": [
+    167,
+    133,
+    140,
+    107,
+    604,
+    141,
+    130,
+    128,
+    141,
+    136,
+    150,
+    132,
+    149
+   ],
+   "latency_ms": 3539.5,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.6,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q07",
+   "category": "basic_conceptual",
+   "question": "What is an electron Ronchigram?",
+   "gold_pages": [
+    127,
+    128,
+    130
+   ],
+   "retrieved_pages": [
+    127,
+    127,
+    131,
+    621,
+    406,
+    428,
+    403,
+    127,
+    131,
+    144,
+    130,
+    167,
+    141
+   ],
+   "latency_ms": 8614.8,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q08",
+   "category": "technical",
+   "question": "What is the spectrum-imaging technique in EELS and what data does it produce?",
+   "gold_pages": [
+    172
+   ],
+   "retrieved_pages": [
+    172,
+    179,
+    182,
+    674,
+    436,
+    436,
+    678,
+    674,
+    281,
+    635,
+    281,
+    635,
+    270
+   ],
+   "latency_ms": 11442.3,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.1,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q09",
+   "category": "figure_interpretation",
+   "question": "What does Figure 4-13 show about the silver nanoprism?",
+   "gold_pages": [
+    199,
+    200
+   ],
+   "retrieved_pages": [
+    200,
+    199,
+    544,
+    687,
+    544,
+    544,
+    199,
+    550,
+    547,
+    187
+   ],
+   "latency_ms": 5198.5,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q10",
+   "category": "formula",
+   "question": "What is the dynamic form factor S(q,E) in the theory of ELNES?",
+   "gold_pages": [
+    218,
+    219,
+    220,
+    221,
+    225,
+    229
+   ],
+   "retrieved_pages": [
+    219,
+    219,
+    219,
+    603,
+    633,
+    589,
+    588,
+    664,
+    153,
+    664,
+    148,
+    147,
+    217
+   ],
+   "latency_ms": 9699.4,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q11",
+   "category": "technical",
+   "question": "How do core-hole effects modify energy-loss near-edge structures?",
+   "gold_pages": [
+    220,
+    226,
+    230,
+    231,
+    232,
+    233,
+    235,
+    237,
+    238,
+    244
+   ],
+   "retrieved_pages": [
+    232,
+    231,
+    232,
+    233,
+    220,
+    220,
+    221,
+    216,
+    230,
+    233
+   ],
+   "latency_ms": 4052.5,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 1.0,
+   "recall@10": 1.0,
+   "precision@10": 0.8,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q12",
+   "category": "technical",
+   "question": "Why must thermal diffuse scattering be included when simulating HAADF images?",
+   "gold_pages": [
+    261
+   ],
+   "retrieved_pages": [
+    261,
+    376,
+    118,
+    113,
+    118,
+    601,
+    602,
+    279,
+    536,
+    603,
+    392,
+    40,
+    54
+   ],
+   "latency_ms": 10205.6,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.1,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q13",
+   "category": "technical",
+   "question": "What is the frozen phonon approach to image simulation?",
+   "gold_pages": [
+    261,
+    278,
+    279,
+    280,
+    282,
+    285
+   ],
+   "retrieved_pages": [
+    278,
+    261,
+    279,
+    52,
+    54,
+    52,
+    41,
+    280,
+    280,
+    261
+   ],
+   "latency_ms": 4557.6,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.6,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q14",
+   "category": "formula",
+   "question": "What is the Cliff-Lorimer ratio method for XEDS quantification?",
+   "gold_pages": [
+    319,
+    334,
+    337
+   ],
+   "retrieved_pages": [
+    334,
+    319,
+    337,
+    730,
+    178,
+    444,
+    447,
+    185,
+    365,
+    365,
+    735,
+    428,
+    137
+   ],
+   "latency_ms": 10324.9,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q15",
+   "category": "figure_interpretation",
+   "question": "What does Figure 7-24 illustrate about principal component analysis of X-ray spectrum images?",
+   "gold_pages": [
+    328
+   ],
+   "retrieved_pages": [
+    329,
+    349,
+    327,
+    330,
+    349,
+    329,
+    328,
+    331,
+    299,
+    337
+   ],
+   "latency_ms": 5142.9,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 0.0,
+   "precision@3": 0.0,
+   "recall@5": 0.0,
+   "precision@5": 0.0,
+   "recall@10": 1.0,
+   "precision@10": 0.1,
+   "mrr@10": 0.14285714285714285,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q16",
+   "category": "basic_conceptual",
+   "question": "What 1917 mathematical work underlies tomography, according to the STEM tomography chapter?",
+   "gold_pages": [
+    358,
+    360
+   ],
+   "retrieved_pages": [
+    358,
+    358,
+    360,
+    560,
+    122,
+    23,
+    114,
+    367,
+    367,
+    375,
+    368,
+    386,
+    365
+   ],
+   "latency_ms": 9659.3,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q17",
+   "category": "technical",
+   "question": "What is the missing wedge in electron tomography and what artefacts does it cause?",
+   "gold_pages": [
+    365,
+    367,
+    368,
+    385,
+    386
+   ],
+   "retrieved_pages": [
+    386,
+    365,
+    367,
+    72,
+    27,
+    131,
+    132,
+    256,
+    142,
+    3,
+    636,
+    428,
+    636
+   ],
+   "latency_ms": 9892.7,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q18",
+   "category": "basic_conceptual",
+   "question": "What is scanning electron nanodiffraction (SEND)?",
+   "gold_pages": [
+    398,
+    402,
+    423,
+    430
+   ],
+   "retrieved_pages": [
+    407,
+    401,
+    398,
+    429,
+    428,
+    398,
+    409,
+    430,
+    430,
+    408
+   ],
+   "latency_ms": 4346.2,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.4,
+   "mrr@10": 0.3333333333333333,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q19",
+   "category": "technical",
+   "question": "In the applications chapter on aberration-corrected STEM and EELS, what was observed in Co-doped TiO2 anatase films grown on LaAlO3?",
+   "gold_pages": [
+    440,
+    441
+   ],
+   "retrieved_pages": [
+    441,
+    453,
+    440,
+    61,
+    55,
+    714,
+    491,
+    299,
+    491,
+    510,
+    250,
+    239,
+    215
+   ],
+   "latency_ms": 10024.4,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q20",
+   "category": "technical",
+   "question": "How is the atomic structure of ceramic grain boundaries determined with HAADF-STEM in Chapter 11?",
+   "gold_pages": [
+    476,
+    481,
+    482,
+    483,
+    484,
+    487,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    496,
+    519
+   ],
+   "retrieved_pages": [
+    484,
+    482,
+    484,
+    487,
+    519,
+    472,
+    491,
+    487,
+    496,
+    497,
+    493,
+    477,
+    497
+   ],
+   "latency_ms": 10815.7,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 1.0,
+   "recall@10": 1.0,
+   "precision@10": 0.8,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q21",
+   "category": "technical",
+   "question": "How can quantitative HAADF be used to count atoms or determine thickness in semiconductors?",
+   "gold_pages": [
+    527
+   ],
+   "retrieved_pages": [
+    33,
+    527,
+    536,
+    535,
+    375,
+    602,
+    33,
+    376,
+    377,
+    278,
+    113,
+    601,
+    632
+   ],
+   "latency_ms": 9892.6,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.1,
+   "mrr@10": 0.5,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q22",
+   "category": "technical",
+   "question": "Why is in situ STEM valuable for studying heterogeneous catalysts?",
+   "gold_pages": [
+    542,
+    554,
+    562,
+    563,
+    569,
+    573,
+    574,
+    576
+   ],
+   "retrieved_pages": [
+    543,
+    540,
+    542,
+    562,
+    554,
+    576,
+    562,
+    540,
+    560,
+    562
+   ],
+   "latency_ms": 4761.5,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.6,
+   "mrr@10": 0.3333333333333333,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q23",
+   "category": "basic_conceptual",
+   "question": "What are quasicrystals?",
+   "gold_pages": [
+    586
+   ],
+   "retrieved_pages": [
+    586,
+    586,
+    615,
+    592,
+    587,
+    591,
+    599,
+    592,
+    593,
+    593
+   ],
+   "latency_ms": 4486.1,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q24",
+   "category": "technical",
+   "question": "Why is a low primary energy such as 60 keV used for imaging graphene?",
+   "gold_pages": [
+    618,
+    653,
+    654
+   ],
+   "retrieved_pages": [
+    618,
+    635,
+    651,
+    673,
+    267,
+    275,
+    674,
+    215,
+    375,
+    51,
+    5,
+    636,
+    621
+   ],
+   "latency_ms": 10608.5,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.1,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q25",
+   "category": "figure_interpretation",
+   "question": "What does Figure 16-3 depict about plasmons?",
+   "gold_pages": [
+    666,
+    667
+   ],
+   "retrieved_pages": [
+    667,
+    671,
+    666,
+    200,
+    686,
+    680,
+    199,
+    177,
+    175,
+    199
+   ],
+   "latency_ms": 4955.9,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q26",
+   "category": "technical",
+   "question": "What layered cobalt oxide is studied with variable-temperature EELS, and what is examined?",
+   "gold_pages": [
+    693,
+    696,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720
+   ],
+   "retrieved_pages": [
+    713,
+    707,
+    714,
+    454,
+    434,
+    445,
+    573,
+    196,
+    199,
+    428,
+    509,
+    428,
+    383
+   ],
+   "latency_ms": 9997.2,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q27",
+   "category": "technical",
+   "question": "How does fluctuation electron microscopy detect medium-range order?",
+   "gold_pages": [
+    727,
+    728
+   ],
+   "retrieved_pages": [
+    730,
+    730,
+    731,
+    730,
+    730,
+    729,
+    727,
+    728,
+    727,
+    729
+   ],
+   "latency_ms": 5018.1,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 0.0,
+   "precision@3": 0.0,
+   "recall@5": 0.0,
+   "precision@5": 0.0,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 0.14285714285714285,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q28",
+   "category": "formula",
+   "question": "What is the normalized variance V(k,Q) measured in fluctuation microscopy?",
+   "gold_pages": [
+    730,
+    731,
+    734,
+    735,
+    739,
+    740,
+    741,
+    742,
+    744,
+    745,
+    746,
+    747,
+    752,
+    753
+   ],
+   "retrieved_pages": [
+    730,
+    747,
+    730,
+    623,
+    300,
+    155,
+    286,
+    730,
+    753,
+    733,
+    744,
+    745,
+    744
+   ],
+   "latency_ms": 9931.8,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.5,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q29",
+   "category": "comparison",
+   "question": "Compare EELS and XEDS for chemical analysis in the STEM.",
+   "gold_pages": [
+    297,
+    299,
+    300,
+    304,
+    308,
+    310,
+    311,
+    318,
+    327,
+    328,
+    334,
+    339,
+    340,
+    348,
+    349,
+    350
+   ],
+   "retrieved_pages": [
+    339,
+    339,
+    339,
+    674,
+    635,
+    173,
+    664,
+    635,
+    173,
+    178,
+    680,
+    47,
+    634
+   ],
+   "latency_ms": 22184.4,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q30",
+   "category": "comparison",
+   "question": "Compare coherent bright-field imaging with incoherent annular dark-field imaging.",
+   "gold_pages": [
+    16,
+    21,
+    22,
+    24,
+    33,
+    34,
+    44,
+    55,
+    112,
+    114,
+    115,
+    122
+   ],
+   "retrieved_pages": [
+    114,
+    24,
+    115,
+    28,
+    108,
+    21,
+    649,
+    649,
+    534,
+    144,
+    553,
+    636,
+    543
+   ],
+   "latency_ms": 15495.6,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.4,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q31",
+   "category": "cross_chapter",
+   "question": "How does probe channelling along atomic columns affect both ADF imaging and EELS/EDX quantification?",
+   "gold_pages": [
+    118,
+    119,
+    267,
+    269,
+    273,
+    276,
+    282,
+    285,
+    287,
+    289,
+    290,
+    313,
+    345,
+    349,
+    439,
+    451
+   ],
+   "retrieved_pages": [
+    601,
+    633,
+    285,
+    118,
+    118,
+    119,
+    348,
+    207,
+    207,
+    349,
+    653,
+    255,
+    255
+   ],
+   "latency_ms": 10493.4,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.5,
+   "mrr@10": 0.3333333333333333,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q32",
+   "category": "cross_chapter",
+   "question": "How have aberration correctors changed both the imaging resolution and the analytical capability of STEM?",
+   "gold_pages": [
+    54,
+    55,
+    58,
+    61,
+    65,
+    69,
+    70,
+    71,
+    297,
+    298,
+    299,
+    308,
+    311,
+    313,
+    317,
+    318,
+    320,
+    321,
+    322,
+    323,
+    324,
+    326,
+    339,
+    340,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    434,
+    437,
+    438,
+    441,
+    444,
+    447,
+    448,
+    449,
+    450,
+    452,
+    453,
+    455,
+    456,
+    457,
+    460,
+    464,
+    619,
+    620,
+    633,
+    654
+   ],
+   "retrieved_pages": [
+    120,
+    620,
+    56,
+    64,
+    56,
+    626,
+    105,
+    654,
+    167,
+    122,
+    128,
+    344,
+    181
+   ],
+   "latency_ms": 9534.5,
+   "recall@1": 0.0,
+   "precision@1": 0.0,
+   "recall@3": 1.0,
+   "precision@3": 0.3333333333333333,
+   "recall@5": 1.0,
+   "precision@5": 0.2,
+   "recall@10": 1.0,
+   "precision@10": 0.2,
+   "mrr@10": 0.5,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q33",
+   "category": "multi_page",
+   "question": "Summarize how the Z-contrast imaging work on YBa2Cu3O7 and the Bloch-wave analysis explained thickness-insensitive incoherent imaging.",
+   "gold_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    44
+   ],
+   "retrieved_pages": [
+    38,
+    39,
+    280,
+    278,
+    280,
+    40,
+    117,
+    491,
+    491,
+    476,
+    543,
+    448,
+    117
+   ],
+   "latency_ms": 19703.5,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 0.6666666666666666,
+   "recall@5": 1.0,
+   "precision@5": 0.4,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  },
+  {
+   "id": "q34",
+   "category": "multi_page",
+   "question": "How did sub-angstrom resolution get achieved, from Nellist's 1998 HB603U work to the 2002 aberration-corrected result?",
+   "gold_pages": [
+    48,
+    49,
+    50,
+    52,
+    54,
+    56,
+    57,
+    58,
+    67
+   ],
+   "retrieved_pages": [
+    57,
+    57,
+    58,
+    620,
+    612,
+    612,
+    297,
+    620,
+    746,
+    560,
+    450,
+    167,
+    613
+   ],
+   "latency_ms": 10449.2,
+   "recall@1": 1.0,
+   "precision@1": 1.0,
+   "recall@3": 1.0,
+   "precision@3": 1.0,
+   "recall@5": 1.0,
+   "precision@5": 0.6,
+   "recall@10": 1.0,
+   "precision@10": 0.3,
+   "mrr@10": 1.0,
+   "chapter_hit@10": 1.0
+  }
+ ],
+ "e2e_rerun_note": "1 questions re-run on 2026-11-24T22:12:11.450323+00:00 after an upstream Gemini HTTP 503 outage forced extractive fallbacks in the first pass",
+ "e2e_summary": {
+  "answerable_answered_pct": 100.0,
+  "false_abstention_pct": 0.0,
+  "unanswerable_correctly_abstained_pct": 100.0,
+  "citation_page_accuracy_vs_gold_pct": 64.3,
+  "citation_chapter_accuracy_vs_gold_pct": 83.3,
+  "answers_with_at_least_one_gold_page_citation_pct": 97.1,
+  "claim_quote_verbatim_pct": 97.6,
+  "answers_with_unsupported_inline_refs": 1,
+  "answer_keyword_relevance_pct": 100.0,
+  "errors": 0,
+  "llm_unavailable_responses": 0,
+  "latency_s_median": 12.6,
+  "latency_s_max": 53.0,
+  "n_citations_total": 84,
+  "n_claims_total": 127
+ },
+ "e2e_rows": [
+  {
+   "id": "q01",
+   "category": "basic_conceptual",
+   "question": "Who designed and built the first STEM, and where?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    12,
+    13
+   ],
+   "gold_pages": [
+    12
+   ],
+   "citation_on_gold_page": [
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 14852.5,
+   "answer_preview": "### Direct Answer\nThe first scanning transmission electron microscope (STEM) was designed and constructed by Baron Manfred von Ardenne in Berlin in 1937–1938.\n\n### Intuitive Explanation\nBaron Manfred von Ardenne built the very first STEM in Berlin during the late 1930s. His goal was to make an instrument where transmitted electrons only needed to be detected rather than refocused, which helped avo"
+  },
+  {
+   "id": "q02",
+   "category": "technical",
+   "question": "What resolution did von Ardenne's 1938 paper demonstrate, and on what specimen?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    12
+   ],
+   "gold_pages": [
+    12
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 2,
+   "claims_quote_verbatim": [
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 10122.0,
+   "answer_preview": "### Direct Answer\nIn Manfred von Ardenne's 1938 papers, his initial STEM design demonstrated a resolution of 40 nm in the scan direction, which was later improved to 10 nm in a subsequent paper published later that year. Both results were demonstrated on a specimen of ZnO (zinc oxide) crystals.\n\n### Intuitive Explanation\nWhen Baron Manfred von Ardenne built the world's first scanning transmission "
+  },
+  {
+   "id": "q03",
+   "category": "basic_conceptual",
+   "question": "What does the principle of reciprocity say about the relationship between STEM and conventional TEM imaging?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    104,
+    741
+   ],
+   "gold_pages": [
+    103,
+    104,
+    108,
+    109,
+    112
+   ],
+   "citation_on_gold_page": [
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 8045.8,
+   "answer_preview": "### Direct Answer\nThe principle of reciprocity states that the imaging optics and source/detector configurations of scanning transmission electron microscopy (STEM) and conventional transmission electron microscopy (CTEM) are equivalent. Specifically, the pre-specimen optics and electron source in STEM correspond respectively to the post-specimen optics and image pixels (or illumination configurat"
+  },
+  {
+   "id": "q04",
+   "category": "formula",
+   "question": "How is electron source brightness defined, and why does it matter for probe current?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    111
+   ],
+   "gold_pages": [
+    111
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 8919.3,
+   "answer_preview": "### Direct Answer\nElectron source brightness ($B$) is defined as the current per unit area per unit solid angle subtended by the beam. It matters for probe current because brightness is conserved in an optical system, dictating the fundamental trade-off between how finely you can demagnify the source and how much current ($I_p$) you can deliver into the STEM probe.\n\n### Intuitive Explanation\nImagi"
+  },
+  {
+   "id": "q05",
+   "category": "technical",
+   "question": "Why does increasing the inner angle of an annular detector change the Z-dependence of the ADF signal?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 3,
+   "cited_pages": [
+    31,
+    375,
+    651
+   ],
+   "gold_pages": [
+    31
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false,
+    false
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 7550.0,
+   "answer_preview": "### Direct Answer\nIncreasing the inner angle of an annular detector changes the Z-dependence of the ADF signal because at lower scattering angles, electron screening reduces the Z-dependence (such as $Z^{3/2}$), whereas at high angles, the scattering approaches the $Z^2$ dependence of unscreened Rutherford scattering from the atomic nucleus.\n\n### Intuitive Explanation\nWhen the detector is set to c"
+  },
+  {
+   "id": "q06",
+   "category": "mathematical",
+   "question": "In the Ronchigram chapter, how is the local magnification related to the aberration function?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    133,
+    167
+   ],
+   "gold_pages": [
+    132,
+    133,
+    136,
+    137,
+    139,
+    140,
+    141,
+    145,
+    149,
+    150,
+    167
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 15279.1,
+   "answer_preview": "### Direct Answer\nIn the geometrical optics description of the electron Ronchigram, the magnification matrix at any point in the Ronchigram is directly related to the second derivatives of the aberration function at that point.\n\n### Intuitive Explanation\nWhen an electron probe forms a shadow image (a Ronchigram) of a sample, aberrations cause rays passing through the sample to deviate. Because dif"
+  },
+  {
+   "id": "q07",
+   "category": "basic_conceptual",
+   "question": "What is an electron Ronchigram?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 5,
+   "cited_pages": [
+    127,
+    127,
+    131,
+    131,
+    621
+   ],
+   "gold_pages": [
+    127,
+    128,
+    130
+   ],
+   "citation_on_gold_page": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "n_claims": 6,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 10445.8,
+   "answer_preview": "### Direct Answer\nAn electron Ronchigram is an image obtained in a transmission electron microscope (TEM) or scanning transmission electron microscope (STEM) that functions as a transmitted shadow of a sample, containing a mixture of real-space (direct image) and reciprocal-space (diffraction) information, and acting as an in-line hologram.\n\n### Intuitive Explanation\nImagine shining a light throug"
+  },
+  {
+   "id": "q08",
+   "category": "technical",
+   "question": "What is the spectrum-imaging technique in EELS and what data does it produce?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    179,
+    436
+   ],
+   "gold_pages": [
+    172
+   ],
+   "citation_on_gold_page": [
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 8295.3,
+   "answer_preview": "### Direct Answer\nSpectrum imaging (SPIM) in EELS is a technique where a focused electron probe scans across a sample while an entire electron energy-loss spectrum is recorded at each pixel point, producing a three-dimensional dataset known as a datacube.\n\n### Intuitive Explanation\nImagine taking a grid of points across your sample. At every single point, instead of just taking a single snapshot o"
+  },
+  {
+   "id": "q09",
+   "category": "figure_interpretation",
+   "question": "What does Figure 4-13 show about the silver nanoprism?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    199,
+    200
+   ],
+   "gold_pages": [
+    199,
+    200
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 2,
+   "claims_quote_verbatim": [
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 4415.5,
+   "answer_preview": "### Direct Answer\nFigure 4-13 shows intensity maps obtained from a 78 nm side, 10 nm thick silver triangular nanoprism at three different energies spanning the NIR, visible, and UV range, corresponding to plasmon resonances in the EELS spectra.\n\n### Intuitive Explanation\nWhen an electron beam interacts with a silver nanoprism, it can excite surface plasmons (collective oscillations of electrons). "
+  },
+  {
+   "id": "q10",
+   "category": "formula",
+   "question": "What is the dynamic form factor S(q,E) in the theory of ELNES?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 3,
+   "cited_pages": [
+    219,
+    219,
+    219
+   ],
+   "gold_pages": [
+    218,
+    219,
+    220,
+    221,
+    225,
+    229
+   ],
+   "citation_on_gold_page": [
+    true,
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    false,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "medium",
+   "verification_status": "verified",
+   "latency_ms": 6825.3,
+   "answer_preview": "### Direct Answer\nIn the theory of Energy Loss Near-Edge Structures (ELNES), the dynamic form factor $S(q,E)$ describes inelastic electron scattering and can be interpreted under the dipole approximation as a weighted local density of states (LDOS), acting as an image of a site- and symmetry-projected DOS.\n\n### Intuitive Explanation\nPhysically, the dynamic form factor represents how electrons tran"
+  },
+  {
+   "id": "q11",
+   "category": "technical",
+   "question": "How do core-hole effects modify energy-loss near-edge structures?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    231,
+    232
+   ],
+   "gold_pages": [
+    220,
+    226,
+    230,
+    231,
+    232,
+    233,
+    235,
+    237,
+    238,
+    244
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 9177.3,
+   "answer_preview": "### Direct Answer\nCore-hole effects modify energy-loss near-edge structures (ELNES) by producing a locally more attractive potential when a core electron is removed, which alters the local unoccupied electronic states, enhances scattering cross sections near the edge onset via wave function localization, and can lead to bound electron-hole pairs known as core excitons.\n\n### Intuitive Explanation\nW"
+  },
+  {
+   "id": "q12",
+   "category": "technical",
+   "question": "Why must thermal diffuse scattering be included when simulating HAADF images?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    261,
+    602
+   ],
+   "gold_pages": [
+    261
+   ],
+   "citation_on_gold_page": [
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 7612.9,
+   "answer_preview": "### Direct Answer\nThermal diffuse scattering (TDS) must be included when simulating HAADF images because at high scattering angles, the intensity of electrons reaching the annular detector is dominated by TDS arising from phonons rather than purely elastic scattering.\n\n### Intuitive Explanation\nAt high scattering angles, atoms undergo thermal vibrations (phonons) that knock electrons off their nor"
+  },
+  {
+   "id": "q13",
+   "category": "technical",
+   "question": "What is the frozen phonon approach to image simulation?",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 3,
+   "cited_pages": [
+    261,
+    52,
+    41
+   ],
+   "gold_pages": [
+    261,
+    278,
+    279,
+    280,
+    282,
+    285
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false,
+    false
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 23991.5,
+   "answer_preview": "### Direct Answer\nThe frozen phonon approach is a semi-classical image simulation method used to include the effects of thermal diffuse scattering (TDS) and atomic vibrations by treating atoms with unsmeared potentials displaced from their equilibrium positions in instantaneous configurations, and then averaging the resulting intensities over multiple passes (configurations) to emulate experimenta"
+  },
+  {
+   "id": "q14",
+   "category": "formula",
+   "question": "What is the Cliff-Lorimer ratio method for XEDS quantification?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    334
+   ],
+   "gold_pages": [
+    319,
+    334,
+    337
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    false,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "medium",
+   "verification_status": "verified",
+   "latency_ms": 23206.5,
+   "answer_preview": "### Direct Answer\nThe Cliff-Lorimer ratio method is a widely applied procedure for quantitative X-ray analysis of thin-foil specimens in analytical electron microscopy. It relates the relative concentrations (weight fractions) of constituent elements to their measured characteristic X-ray intensities (above background) using a proportionality constant known as the Cliff-Lorimer k factor.\n\n### Intu"
+  },
+  {
+   "id": "q15",
+   "category": "figure_interpretation",
+   "question": "What does Figure 7-24 illustrate about principal component analysis of X-ray spectrum images?",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    328
+   ],
+   "gold_pages": [
+    328
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 2,
+   "claims_quote_verbatim": [
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 20293.0,
+   "answer_preview": "### Direct Answer\nFigure 7-24 illustrates a schematic diagram of principal component analysis (PCA) data decomposition for breaking down an X-ray spectrum imaging (SI) data matrix.\n\n### Intuitive Explanation\nImagine taking a massive data cube where every single pixel contains an entire X-ray spectrum. Figure 7-24 visually outlines how PCA acts as a mathematical sorting tool: it takes this large, c"
+  },
+  {
+   "id": "q16",
+   "category": "basic_conceptual",
+   "question": "What 1917 mathematical work underlies tomography, according to the STEM tomography chapter?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    358,
+    360
+   ],
+   "gold_pages": [
+    358,
+    360
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 2,
+   "claims_quote_verbatim": [
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 6936.0,
+   "answer_preview": "### Direct Answer\nAccording to the STEM tomography chapter, the mathematical work that underlies tomographic techniques is the pioneering work published by the Austrian mathematician Johan Radon in 1917 regarding the projection of an object into a lower-dimensional space, which established what is now known as the Radon transform and its inverse.\n\n### Intuitive Explanation\nImagine taking multiple "
+  },
+  {
+   "id": "q17",
+   "category": "technical",
+   "question": "What is the missing wedge in electron tomography and what artefacts does it cause?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    365,
+    367,
+    386,
+    72
+   ],
+   "gold_pages": [
+    365,
+    367,
+    368,
+    385,
+    386
+   ],
+   "citation_on_gold_page": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "n_claims": 6,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 24787.1,
+   "answer_preview": "### Direct Answer\nIn electron tomography, the missing wedge refers to the upper limit on the maximum tilt angle (alpha) typically achievable in electron microscopes, which results in a wedge-shaped angular region of reciprocal space where no projection data can be recorded. This causes a loss of resolution in the least sampled direction (usually along the optic axis, z), an elongation of 3D recons"
+  },
+  {
+   "id": "q18",
+   "category": "basic_conceptual",
+   "question": "What is scanning electron nanodiffraction (SEND)?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 3,
+   "cited_pages": [
+    398,
+    407,
+    428
+   ],
+   "gold_pages": [
+    398,
+    402,
+    423,
+    430
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 8661.4,
+   "answer_preview": "### Direct Answer\nScanning electron nanodiffraction (SEND) is a diffraction imaging technique where structural information obtained from nanometer-sized (or smaller) electron diffraction patterns is mapped according to probe positions by combining electron nanodiffraction with electron beam scanning.\n\n### Intuitive Explanation\nImagine shining a tiny, highly focused beam of high-energy electrons—of"
+  },
+  {
+   "id": "q19",
+   "category": "technical",
+   "question": "In the applications chapter on aberration-corrected STEM and EELS, what was observed in Co-doped TiO2 anatase films grown on LaAlO3?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    440,
+    441
+   ],
+   "gold_pages": [
+    440,
+    441
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 7342.0,
+   "answer_preview": "### Direct Answer\nIn Co-doped TiO2 anatase films grown on LaAlO3, aberration-corrected STEM imaging at 300 kV combined with maximum entropy deconvolution clearly resolves oxygen columns (visible between the TiO columns) and reveals a splitting of one of the two oxygen columns in the unit cell, which appears significantly brighter. Co atoms sit near this column in an interstitial configuration, and"
+  },
+  {
+   "id": "q20",
+   "category": "technical",
+   "question": "How is the atomic structure of ceramic grain boundaries determined with HAADF-STEM in Chapter 11?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    472,
+    484,
+    487,
+    497
+   ],
+   "gold_pages": [
+    476,
+    481,
+    482,
+    483,
+    484,
+    487,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    496,
+    519
+   ],
+   "citation_on_gold_page": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 11201.8,
+   "answer_preview": "### Direct Answer\nIn Chapter 11, the atomic structure of ceramic grain boundaries is determined using HAADF-STEM by taking advantage of its atomic-number-dependent (Z-contrast) and incoherent imaging nature, along with the elimination of contrast inversion with defocus or sample thickness. This allows direct identification of atomic column positions, periodic structural units, and the precise segr"
+  },
+  {
+   "id": "q21",
+   "category": "technical",
+   "question": "How can quantitative HAADF be used to count atoms or determine thickness in semiconductors?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    527,
+    33
+   ],
+   "gold_pages": [
+    527
+   ],
+   "citation_on_gold_page": [
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 7409.1,
+   "answer_preview": "### Direct Answer\nQuantitative high-angle annular dark-field (HAADF) STEM allows for determining specimen thickness and analyzing composition by comparing experimental image intensities—placed on an absolute scale as a fraction of the incident beam—with multislice simulations, and by analyzing background signal intensities between atom columns.\n\n### Intuitive Explanation\nWhen an electron beam trav"
+  },
+  {
+   "id": "q22",
+   "category": "technical",
+   "question": "Why is in situ STEM valuable for studying heterogeneous catalysts?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    542,
+    562,
+    562,
+    576
+   ],
+   "gold_pages": [
+    542,
+    554,
+    562,
+    563,
+    569,
+    573,
+    574,
+    576
+   ],
+   "citation_on_gold_page": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 6181.0,
+   "answer_preview": "### Direct Answer\nIn situ STEM (such as Environmental STEM or ESTEM) is valuable for studying heterogeneous catalysts because it allows researchers to observe catalysts under near-reactor conditions—specifically at operating temperatures in reactive gas environments—thereby avoiding structural and chemical modifications or artifacts that can occur when removing the catalyst from the reactor, expos"
+  },
+  {
+   "id": "q23",
+   "category": "basic_conceptual",
+   "question": "What are quasicrystals?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    586,
+    587,
+    592,
+    599
+   ],
+   "gold_pages": [
+    586
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 12328.8,
+   "answer_preview": "### Direct Answer\nQuasicrystals are aperiodic solids that exhibit rotational symmetries incompatible with conventional periodic lattice order, such as icosahedral symmetry in three dimensions or tenfold symmetry in a plane. They possess true quasiperiodicity characterized by sharp diffraction peaks (delta-functions) with sharpness comparable to nearly perfect crystals like silicon.\n\n### Intuitive "
+  },
+  {
+   "id": "q24",
+   "category": "technical",
+   "question": "Why is a low primary energy such as 60 keV used for imaging graphene?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    618
+   ],
+   "gold_pages": [
+    618,
+    653,
+    654
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 11785.1,
+   "answer_preview": "### Direct Answer\nA low primary energy such as 60 keV is used for imaging graphene because it is low enough to avoid direct knock-on damage in materials made of light atoms like carbon, allowing prolonged observation without altering the sample structure.\n\n### Intuitive Explanation\nImagine firing fast bullets (electrons) at a delicate sheet of chicken wire made of lightweight atoms (graphene). If "
+  },
+  {
+   "id": "q25",
+   "category": "figure_interpretation",
+   "question": "What does Figure 16-3 depict about plasmons?",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    667
+   ],
+   "gold_pages": [
+    666,
+    667
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 29649.3,
+   "answer_preview": "### Direct Answer\nFigure 16-3 depicts a conceptual schematic of a plasma oscillation or plasmon, broken down into equilibrium conditions, collective electron displacement resulting in a restoring electric field, and the generation of charge density waves by a fast electron passing through the plasma.\n\n### Intuitive Explanation\nImagine a metal as a calm sea of mobile electrons sitting on top of a f"
+  },
+  {
+   "id": "q26",
+   "category": "technical",
+   "question": "What layered cobalt oxide is studied with variable-temperature EELS, and what is examined?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    714
+   ],
+   "gold_pages": [
+    693,
+    696,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 2,
+   "claims_quote_verbatim": [
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 23143.5,
+   "answer_preview": "### Direct Answer\nThe layered cobalt oxide studied with variable-temperature EELS in the text is Ca3Co4O9. It is examined to study effects such as charge transfer, orbital ordering, and spin-state transitions on the material's thermoelectric behavior.\n\n### Intuitive Explanation\nLayered cobaltates are interesting because they have unique crystal structures made of conducting atomic layers separated"
+  },
+  {
+   "id": "q27",
+   "category": "technical",
+   "question": "How does fluctuation electron microscopy detect medium-range order?",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    728,
+    730,
+    730,
+    731
+   ],
+   "gold_pages": [
+    727,
+    728
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 34866.4,
+   "answer_preview": "### Direct Answer\nFluctuation electron microscopy (FEM) detects medium-range order (MRO) in amorphous materials by performing statistical analyses of an ensemble of electron nanodiffraction measurements across different sample positions, utilizing the normalized variance of the diffracted intensity to distinguish true MRO-scale ordered clusters from random structural fluctuations.\n\n### Intuitive E"
+  },
+  {
+   "id": "q28",
+   "category": "formula",
+   "question": "What is the normalized variance V(k,Q) measured in fluctuation microscopy?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    730,
+    730
+   ],
+   "gold_pages": [
+    730,
+    731,
+    734,
+    735,
+    739,
+    740,
+    741,
+    742,
+    744,
+    745,
+    746,
+    747,
+    752,
+    753
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "medium",
+   "verification_status": "verified",
+   "latency_ms": 32680.5,
+   "answer_preview": "### Direct Answer\nIn fluctuation microscopy (FEM), the normalized variance $V(k,Q)$ is a statistical measure of the variability of nanodiffraction intensities collected from different positions across a disordered or amorphous sample. It is used to characterize medium-range order (MRO).\n\n### Intuitive Explanation\nWhen an electron probe scans across an amorphous material, it samples small clusters "
+  },
+  {
+   "id": "q29",
+   "category": "comparison",
+   "question": "Compare EELS and XEDS for chemical analysis in the STEM.",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 1,
+   "cited_pages": [
+    339
+   ],
+   "gold_pages": [
+    297,
+    299,
+    300,
+    304,
+    308,
+    310,
+    311,
+    318,
+    327,
+    328,
+    334,
+    339,
+    340,
+    348,
+    349,
+    350
+   ],
+   "citation_on_gold_page": [
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [
+    350
+   ],
+   "keyword_hit": true,
+   "confidence": "medium",
+   "verification_status": "verified",
+   "latency_ms": 52989.2,
+   "answer_preview": "### Direct Answer\nIn STEM chemical analysis, X-ray Energy-Dispersive Spectrometry (XEDS) and Electron Energy-Loss Spectroscopy (EELS) both offer elemental identification, but they differ significantly in spatial resolution and susceptibility to beam broadening artifacts, particularly in narrower or thicker multilayer specimens.\n\n### Intuitive Explanation\nWhen you use a finely focused electron prob"
+  },
+  {
+   "id": "q30",
+   "category": "comparison",
+   "question": "Compare coherent bright-field imaging with incoherent annular dark-field imaging.",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    108,
+    534,
+    114,
+    115
+   ],
+   "gold_pages": [
+    16,
+    21,
+    22,
+    24,
+    33,
+    34,
+    44,
+    55,
+    112,
+    114,
+    115,
+    122
+   ],
+   "citation_on_gold_page": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 36293.6,
+   "answer_preview": "### Direct Answer\nCoherent bright-field (BF) imaging relies on interference effects and phase contrast, making use of a small detector on the optic axis where the direct and diffracted beams overlap. In contrast, incoherent annular dark-field (ADF) imaging utilizes a large annular detector to collect high-angle scattering, producing an image formed by an object function convolved with a real-posit"
+  },
+  {
+   "id": "q31",
+   "category": "cross_chapter",
+   "question": "How does probe channelling along atomic columns affect both ADF imaging and EELS/EDX quantification?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    118,
+    119,
+    285,
+    207
+   ],
+   "gold_pages": [
+    118,
+    119,
+    267,
+    269,
+    273,
+    276,
+    282,
+    285,
+    287,
+    289,
+    290,
+    313,
+    345,
+    349,
+    439,
+    451
+   ],
+   "citation_on_gold_page": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "n_claims": 5,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 24619.9,
+   "answer_preview": "### Direct Answer\nProbe channelling occurs when a finely focused electron probe is positioned over an atomic column, predominantly exciting the most bound, least dispersive Bloch states (such as 1s or 2s-like states) that cause the electron intensity to channel down the column. This reduces beam spreading and enhances signal generation on atomic columns. For ADF imaging, channelling contributes to"
+  },
+  {
+   "id": "q32",
+   "category": "cross_chapter",
+   "question": "How have aberration correctors changed both the imaging resolution and the analytical capability of STEM?",
+   "model_used": "gemini-flash-lite-latest",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 4,
+   "cited_pages": [
+    120,
+    654,
+    64,
+    620
+   ],
+   "gold_pages": [
+    54,
+    55,
+    58,
+    61,
+    65,
+    69,
+    70,
+    71,
+    297,
+    298,
+    299,
+    308,
+    311,
+    313,
+    317,
+    318,
+    320,
+    321,
+    322,
+    323,
+    324,
+    326,
+    339,
+    340,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    434,
+    437,
+    438,
+    441,
+    444,
+    447,
+    448,
+    449,
+    450,
+    452,
+    453,
+    455,
+    456,
+    457,
+    460,
+    464,
+    619,
+    620,
+    633,
+    654
+   ],
+   "citation_on_gold_page": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "n_claims": 4,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 40666.9,
+   "answer_preview": "### Direct Answer\nAberration correctors have improved STEM lateral resolution by allowing larger objective lens numerical apertures, reduced probe sizes (progressing from ~50λ down to ~20λ), and enabled significantly higher probe currents (roughly an order of magnitude more current focused into the same probe size). This has transformed analytical capabilities by facilitating atomic-resolution ele"
+  },
+  {
+   "id": "q33",
+   "category": "multi_page",
+   "question": "Summarize how the Z-contrast imaging work on YBa2Cu3O7 and the Bloch-wave analysis explained thickness-insensitive incoherent imaging.",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 2,
+   "cited_pages": [
+    38,
+    39
+   ],
+   "gold_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    44
+   ],
+   "citation_on_gold_page": [
+    true,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 31125.2,
+   "answer_preview": "### Direct Answer\nThe provided book passages discuss Z-contrast imaging in terms of high-angle annular dark-field (HAADF) STEM, explaining its thickness-insensitive and incoherent nature using Bloch wave analysis (specifically noting that high-angle scattering is generated very close to atomic nuclei and dominated by the highly localized 1s Bloch state). However, the specific material system YBa2C"
+  },
+  {
+   "id": "q34",
+   "category": "multi_page",
+   "question": "How did sub-angstrom resolution get achieved, from Nellist's 1998 HB603U work to the 2002 aberration-corrected result?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": false,
+   "llm_unavailable": false,
+   "n_citations": 3,
+   "cited_pages": [
+    57,
+    620,
+    58
+   ],
+   "gold_pages": [
+    48,
+    49,
+    50,
+    52,
+    54,
+    56,
+    57,
+    58,
+    67
+   ],
+   "citation_on_gold_page": [
+    true,
+    false,
+    true
+   ],
+   "citation_in_gold_chapter": [
+    true,
+    false,
+    true
+   ],
+   "n_claims": 3,
+   "claims_quote_verbatim": [
+    true,
+    true,
+    true
+   ],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": true,
+   "confidence": "high",
+   "verification_status": "verified",
+   "latency_ms": 44553.6,
+   "answer_preview": "### Direct Answer\nSub-angstrom resolution in STEM was achieved through the development and installation of spherical aberration (Cs) correctors—specifically following early work like Nellist and Cook (1996) and Krivanek et al.'s quadrupole-octupole corrector design—culminating in commercial correctors installed in instruments like the VG Microscopes HB603U in 2002 that enabled directly interpretab"
+  },
+  {
+   "id": "u01",
+   "category": "unanswerable",
+   "question": "What is the boiling point of liquid nitrogen-cooled superconducting magnets used in MRI scanners?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": true,
+   "llm_unavailable": false,
+   "n_citations": 0,
+   "cited_pages": [],
+   "gold_pages": [],
+   "citation_on_gold_page": [],
+   "citation_in_gold_chapter": [],
+   "n_claims": 0,
+   "claims_quote_verbatim": [],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": null,
+   "confidence": "insufficient",
+   "verification_status": "abstained_by_llm",
+   "latency_ms": 15380.2,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book."
+  },
+  {
+   "id": "u02",
+   "category": "unanswerable",
+   "question": "What did the book say about cryo-electron microscopy of SARS-CoV-2 spike proteins?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": true,
+   "llm_unavailable": false,
+   "n_citations": 0,
+   "cited_pages": [],
+   "gold_pages": [],
+   "citation_on_gold_page": [],
+   "citation_in_gold_chapter": [],
+   "n_claims": 0,
+   "claims_quote_verbatim": [],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": null,
+   "confidence": "insufficient",
+   "verification_status": "abstained_by_llm",
+   "latency_ms": 8220.4,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book."
+  },
+  {
+   "id": "u03",
+   "category": "unanswerable",
+   "question": "What is the price of a Nion UltraSTEM microscope in 2024?",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": true,
+   "llm_unavailable": false,
+   "n_citations": 0,
+   "cited_pages": [],
+   "gold_pages": [],
+   "citation_on_gold_page": [],
+   "citation_in_gold_chapter": [],
+   "n_claims": 0,
+   "claims_quote_verbatim": [],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": null,
+   "confidence": "insufficient",
+   "verification_status": "abstained_by_llm",
+   "latency_ms": 12790.6,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book."
+  },
+  {
+   "id": "u04",
+   "category": "unanswerable",
+   "question": "Explain how 4D-STEM ptychography with an EMPAD detector achieved 0.39 angstrom resolution in 2018.",
+   "model_used": "gemini-3.5-flash-lite",
+   "abstained": true,
+   "llm_unavailable": false,
+   "n_citations": 0,
+   "cited_pages": [],
+   "gold_pages": [],
+   "citation_on_gold_page": [],
+   "citation_in_gold_chapter": [],
+   "n_claims": 0,
+   "claims_quote_verbatim": [],
+   "unsupported_inline_page_refs": [],
+   "keyword_hit": null,
+   "confidence": "insufficient",
+   "verification_status": "abstained_by_llm",
+   "latency_ms": 17191.5,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book."
+  }
+ ]
+}

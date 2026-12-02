@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #fcfbf7;
+    --bg-surface: #f7f4ec;
+    --bg-card: rgba(255, 255, 255, 0.85);
+    --text-primary: #141923;
+    --text-secondary: #4a5568;
+    --border-subtle: rgba(166, 122, 35, 0.22);
+    --accent-gold: #a67a23;
+  }
+
+  .dark {
+    --bg-canvas: #070b14;
+    --bg-surface: #0c1220;
+    --bg-card: rgba(17, 26, 46, 0.72);
+    --text-primary: #f7f4ec;
+    --text-secondary: #9aa7bd;
+    --border-subtle: rgba(223, 182, 95, 0.16);
+    --accent-gold: #dfb65f;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+}
+
+.editorial-prose {
+  font-family: 'Newsreader', Georgia, serif;
+  line-height: 1.82;
+  letter-spacing: 0.005em;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(223, 182, 95, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(223, 182, 95, 0.45);
+}
+
+.react-flow__attribution {
+  display: none;
+}

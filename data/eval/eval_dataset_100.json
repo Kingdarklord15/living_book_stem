@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "f01",
+    "category": "direct_factual",
+    "question": "Who built the first STEM in Berlin in 1937-1938 and what resolution did his 1938 paper demonstrate?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["ardenne", "40"],
+    "target_concepts": ["Manfred von Ardenne", "first STEM 1938", "40 nm resolution"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f02",
+    "category": "direct_factual",
+    "question": "Who proved in 1936 that spherical aberration is intrinsically positive for round electron lenses?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["scherzer"],
+    "target_concepts": ["Otto Scherzer", "1936 theorem", "positive spherical aberration"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f03",
+    "category": "direct_factual",
+    "question": "In Chapter 1, what innovations did Albert Crewe introduce to achieve single-atom imaging in STEM?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["field emission", "annular"],
+    "target_concepts": ["Albert Crewe", "cold field emission gun", "annular detector"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f04",
+    "category": "direct_factual",
+    "question": "What are the three types of transmitted electrons/signals listed in Section 2.1 of Chapter 2?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["low angles", "high angles", "inelastic"],
+    "target_concepts": ["transmitted electron angular regimes", "elastic", "inelastic"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f05",
+    "category": "direct_factual",
+    "question": "In Chapter 3, who is the electron Ronchigram named after?",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["ronchi"],
+    "target_concepts": ["Vasco Ronchi", "1923 optical grating test"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f06",
+    "category": "direct_factual",
+    "question": "What are the three main regions of an EELS spectrum described in Section 4.2.1 of Chapter 4?",
+    "expected_chapters": ["ch-4"],
+    "expected_keywords": ["zero-loss", "low-loss", "core"],
+    "target_concepts": ["zero-loss peak", "low-loss region", "core-loss edges"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f07",
+    "category": "direct_factual",
+    "question": "In Chapter 5, what does ELNES stand for and what physical information does it probe?",
+    "expected_chapters": ["ch-5"],
+    "expected_keywords": ["energy loss near-edge", "electronic"],
+    "target_concepts": ["energy loss near-edge structure", "projected local density of states"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f08",
+    "category": "direct_factual",
+    "question": "In Chapter 7, who first introduced the Cliff-Lorimer k-factor method for thin-foil XEDS quantification?",
+    "expected_chapters": ["ch-7"],
+    "expected_keywords": ["cliff", "lorimer"],
+    "target_concepts": ["Cliff and Lorimer 1975", "k-factor ratio method"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f09",
+    "category": "direct_factual",
+    "question": "In Chapter 8, who published the 1917 mathematical work on projecting an object into a lower-dimensional space that underlies tomography?",
+    "expected_chapters": ["ch-8"],
+    "expected_keywords": ["radon", "1917"],
+    "target_concepts": ["Johann Radon", "Radon transform 1917"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f10",
+    "category": "direct_factual",
+    "question": "What primary accelerating voltage is highlighted in Chapter 15 for atomic-resolution STEM of beam-sensitive materials like graphene?",
+    "expected_chapters": ["ch-15"],
+    "expected_keywords": ["60", "kev"],
+    "target_concepts": ["60 keV primary energy", "knock-on damage threshold"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f11",
+    "category": "direct_factual",
+    "question": "In Chapter 16, what does VEELS stand for?",
+    "expected_chapters": ["ch-16"],
+    "expected_keywords": ["valence", "electron energy loss"],
+    "target_concepts": ["valence electron energy-loss spectroscopy"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f12",
+    "category": "direct_factual",
+    "question": "Which layered cobaltite oxide is studied at high temperature in Section 17.3.3 of Chapter 17?",
+    "expected_chapters": ["ch-17"],
+    "expected_keywords": ["ca3co4o9"],
+    "target_concepts": ["Ca3Co4O9 thermoelectric oxide", "high temperature EELS"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f13",
+    "category": "direct_factual",
+    "question": "Who invented fluctuation electron microscopy (FEM) as cited in Chapter 18?",
+    "expected_chapters": ["ch-18"],
+    "expected_keywords": ["treacy", "gibson"],
+    "target_concepts": ["Treacy and Gibson", "fluctuation electron microscopy"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f14",
+    "category": "direct_factual",
+    "question": "What two types of symmetries of quasicrystals are mentioned at the start of Chapter 14?",
+    "expected_chapters": ["ch-14"],
+    "expected_keywords": ["icosahedral", "tenfold"],
+    "target_concepts": ["icosahedral and decagonal quasicrystals", "aperiodic order"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "f15",
+    "category": "direct_factual",
+    "question": "What class of materials is investigated using aberration-corrected STEM and EELS in Chapter 10?",
+    "expected_chapters": ["ch-10"],
+    "expected_keywords": ["oxide", "perovskite"],
+    "target_concepts": ["complex oxides", "perovskite structures"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "c01",
+    "category": "conceptual",
+    "question": "Explain the Principle of Reciprocity in STEM imaging as presented by Peter D. Nellist in Chapter 2.",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["reciprocity", "source", "detector"],
+    "target_concepts": ["reversal of electron trajectory", "source and detector interchange", "STEM-CTEM equivalence"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c02",
+    "category": "conceptual",
+    "question": "Why does High-Angle Annular Dark Field (HAADF) imaging behave as an incoherent Z-contrast imaging mode?",
+    "expected_chapters": ["ch-1", "ch-2", "ch-6"],
+    "expected_keywords": ["incoherent", "thermal diffuse"],
+    "target_concepts": ["high angle thermal diffuse scattering", "suppression of coherent interference", "Rutherford cross-section"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c03",
+    "category": "conceptual",
+    "question": "Why does partial spatial coherence require a high-brightness field emission source in STEM?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["brightness", "coherence", "current"],
+    "target_concepts": ["small effective source size", "current in sub-angstrom probe", "coherent phase illumination"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c04",
+    "category": "conceptual",
+    "question": "What happens in an electron Ronchigram at the point of infinite magnification, and why is it useful for alignment?",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["magnification", "crossover", "aberration"],
+    "target_concepts": ["Gaussian focus crossover", "zero angular deflection derivative", "sweet spot aberration tuning"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c05",
+    "category": "conceptual",
+    "question": "What is an EELS spectrum-imaging datacube and how is it acquired in STEM?",
+    "expected_chapters": ["ch-4"],
+    "expected_keywords": ["datacube", "spectrum"],
+    "target_concepts": ["2D spatial coordinates plus energy loss dimension", "2D pixel-by-pixel acquisition"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c06",
+    "category": "conceptual",
+    "question": "How do core-hole effects influence Energy Loss Near-Edge Structures (ELNES)?",
+    "expected_chapters": ["ch-5"],
+    "expected_keywords": ["core", "hole"],
+    "target_concepts": ["excited electron attractive Coulomb potential", "modification of final density of states"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c07",
+    "category": "conceptual",
+    "question": "Why must thermal diffuse scattering (TDS) be included in quantitative HAADF STEM image simulations?",
+    "expected_chapters": ["ch-6", "ch-2"],
+    "expected_keywords": ["thermal", "scattering", "haadf"],
+    "target_concepts": ["frozen phonon approximation", "lattice vibration incoherence", "absolute intensity matching"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c08",
+    "category": "conceptual",
+    "question": "What is the missing-wedge problem in STEM electron tomography and how does it affect 3D reconstructions?",
+    "expected_chapters": ["ch-8"],
+    "expected_keywords": ["wedge", "tilt"],
+    "target_concepts": ["specimen holder tilt geometric limits", "unmeasured Fourier frequencies", "elongation along optical axis"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c09",
+    "category": "conceptual",
+    "question": "How does scanning electron nanodiffraction map local crystal structure, strain, or orientation?",
+    "expected_chapters": ["ch-9"],
+    "expected_keywords": ["diffraction", "probe"],
+    "target_concepts": ["convergent probe recording CBED/nanodiffraction pattern at each raster position"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c10",
+    "category": "conceptual",
+    "question": "How does atomic structure at ceramic grain boundaries influence macroscopic mechanical and electronic properties?",
+    "expected_chapters": ["ch-11"],
+    "expected_keywords": ["grain boundar", "ceramic"],
+    "target_concepts": ["structural unit models", "solute segregation", "dislocation cores and space charge"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c11",
+    "category": "conceptual",
+    "question": "How does quantitative STEM help determine composition or strain in semiconductor heterostructures?",
+    "expected_chapters": ["ch-12"],
+    "expected_keywords": ["semiconductor", "haadf"],
+    "target_concepts": ["atomic column peak intensity mapping", "lattice spacing distortion measurements"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "c12",
+    "category": "conceptual",
+    "question": "Why are both ex situ and in situ STEM techniques valuable for characterizing heterogeneous catalysts?",
+    "expected_chapters": ["ch-13"],
+    "expected_keywords": ["catalyst", "in situ"],
+    "target_concepts": ["dynamic restructuring under reactive gas/heat", "static baseline high-resolution Z-contrast"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "p01",
+    "category": "physical_intuition",
+    "question": "Why does reducing the electron probe size in STEM fundamentally require a larger probe convergence semi-angle alpha?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["convergence", "aperture", "diffraction"],
+    "target_concepts": ["diffraction limit d ~ lambda / alpha", "wider aperture expands numerical aperture"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p02",
+    "category": "physical_intuition",
+    "question": "Intuitively, why does collecting electrons at high scattering angles make HAADF images insensitive to sample thickness fringes and phase contrast?",
+    "expected_chapters": ["ch-2", "ch-1"],
+    "expected_keywords": ["high angle", "incoherent", "thermal diffuse"],
+    "target_concepts": ["destructive interference of coherent beams", "uncorrelated atomic vibrations averaging out phase interference"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p03",
+    "category": "physical_intuition",
+    "question": "What is the physical meaning of reciprocal space in electron diffraction and how do lenses perform a Fourier transform?",
+    "expected_chapters": ["ch-2", "ch-3", "ch-9"],
+    "expected_keywords": ["fourier", "reciprocal", "lens"],
+    "target_concepts": ["back focal plane spatial frequency representation", "momentum transfer representation"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p04",
+    "category": "physical_intuition",
+    "question": "Why does a single heavy atom (like Pt or Au) appear brightly in a HAADF-STEM image when sitting on a light support like carbon or alumina?",
+    "expected_chapters": ["ch-1", "ch-13"],
+    "expected_keywords": ["z-contrast", "rutherford", "atomic number"],
+    "target_concepts": ["Rutherford scattering cross-section scaling with Z^1.7-Z^2", "high atomic number yields large scattering intensity"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p05",
+    "category": "physical_intuition",
+    "question": "How does electron channeling along an atomic column enhance column visibility while complicating simple depth-resolved analysis?",
+    "expected_chapters": ["ch-6", "ch-2"],
+    "expected_keywords": ["channeling", "column", "focus"],
+    "target_concepts": ["Coulomb potential of atomic column acts as positive lens waveguide", "intensity oscillations with depth"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p06",
+    "category": "physical_intuition",
+    "question": "What causes the zero-loss peak (ZLP) in an EELS spectrum to have a finite width, and how does it limit energy resolution?",
+    "expected_chapters": ["ch-4", "ch-16"],
+    "expected_keywords": ["energy spread", "source", "field emission"],
+    "target_concepts": ["thermal energy spread of electron emitter", "monochromator necessity for sub-eV resolution"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p07",
+    "category": "physical_intuition",
+    "question": "In the electron Ronchigram, why does the center of the pattern look like an ordinary shadow image while the outer regions show rapid interference fringes?",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["aberration", "phase", "fringe"],
+    "target_concepts": ["low aberration phase gradient in central disk", "rapidly changing spherical aberration phase at outer angles"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p08",
+    "category": "physical_intuition",
+    "question": "Why does Annular Bright Field (ABF) imaging allow visualization of light elements like hydrogen and lithium where HAADF fails?",
+    "expected_chapters": ["ch-2", "ch-10"],
+    "expected_keywords": ["abf", "light element", "annular"],
+    "target_concepts": ["phase contrast in annular bright-field geometry", "constructive phase channeling for weak phase scatterers"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p09",
+    "category": "physical_intuition",
+    "question": "What physical process governs plasmon excitation in the low-loss EELS regime of a conductive material?",
+    "expected_chapters": ["ch-16", "ch-4"],
+    "expected_keywords": ["plasmon", "dielectric", "collective"],
+    "target_concepts": ["collective longitudinal oscillation of conduction valence electrons", "energy loss function Im(-1/epsilon)"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "p10",
+    "category": "physical_intuition",
+    "question": "Why is tilt-series alignment critical in electron tomography before applying backprojection or SIRT algorithms?",
+    "expected_chapters": ["ch-8"],
+    "expected_keywords": ["alignment", "shift", "axis"],
+    "target_concepts": ["common tilt axis requirement", "specimen drift between tilt steps creating reconstruction artifacts"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "w01",
+    "category": "why_and_how",
+    "question": "Why was spherical aberration (Cs) believed to be unavoidable in electron optics until non-round multipole correctors were developed?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["scherzer", "theorem", "round lens"],
+    "target_concepts": ["Scherzer 1936 theorem", "static round cylindrically symmetric lenses intrinsically have positive Cs"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w02",
+    "category": "why_and_how",
+    "question": "How does Scherzer optimum defocus balance spherical aberration against defocus to optimize the STEM probe?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["scherzer defocus", "aberration", "balance"],
+    "target_concepts": ["negative defocus phase shift counteracting positive Cs phase shift", "flat phase plate over maximum aperture"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w03",
+    "category": "why_and_how",
+    "question": "How does the multislice method simulate high-energy electron scattering through a thick crystal specimen?",
+    "expected_chapters": ["ch-6"],
+    "expected_keywords": ["multislice", "phase grating", "propagator"],
+    "target_concepts": ["slicing specimen into thin 2D potential slices", "alternating phase-grating transmission and Fresnel propagation"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w04",
+    "category": "why_and_how",
+    "question": "How does ptychography retrieve the phase of an object using 4D STEM nanodiffraction data?",
+    "expected_chapters": ["ch-9"],
+    "expected_keywords": ["ptychography", "phase", "wigner"],
+    "target_concepts": ["probe overlap in real space", "deconvolution of Wigner distribution / iterative phase retrieval"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w05",
+    "category": "why_and_how",
+    "question": "Why does beam damage occur in graphene above approximately 86 keV, and how does operating at 60 keV prevent it?",
+    "expected_chapters": ["ch-15"],
+    "expected_keywords": ["knock-on", "damage", "threshold"],
+    "target_concepts": ["carbon knock-on displacement threshold ~86 keV", "operating at 60 keV keeps maximum kinetic energy transfer below threshold"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w06",
+    "category": "why_and_how",
+    "question": "How is the Cliff-Lorimer k-factor determined experimentally or calculated from first principles in thin-foil XEDS?",
+    "expected_chapters": ["ch-7"],
+    "expected_keywords": ["cliff", "lorimer", "standard"],
+    "target_concepts": ["measurement on known stoichiometric thin standard", "calculation from ionization cross-section, fluorescence yield, detector efficiency"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w07",
+    "category": "why_and_how",
+    "question": "Why does fluctuation microscopy use normalized variance of speckle patterns to characterize medium-range order rather than standard diffraction?",
+    "expected_chapters": ["ch-18"],
+    "expected_keywords": ["variance", "medium-range", "order"],
+    "target_concepts": ["standard diffraction averages over macroscopic volume giving diffuse rings", "nanoprobe variance detects higher-order 4-body atomic correlations"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w08",
+    "category": "why_and_how",
+    "question": "How do hexapole and quadrupole-octupole correctors generate negative spherical aberration to cancel lens Cs?",
+    "expected_chapters": ["ch-1", "ch-7"],
+    "expected_keywords": ["hexapole", "octupole", "negative"],
+    "target_concepts": ["Rose / Haider hexapole second-order combination", "Krivanek / Dellby quadrupole-octupole third-order negative aberration"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w09",
+    "category": "why_and_how",
+    "question": "How does the polar catastrophe at the LaAlO3/SrTiO3 interface manifest in STEM-EELS characterization?",
+    "expected_chapters": ["ch-10"],
+    "expected_keywords": ["polar", "interface", "eels"],
+    "target_concepts": ["diverging electrostatic potential across polar (LaO)+/(AlO2)- layers", "electronic reconstruction and Ti valence reduction / 2DEG"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w10",
+    "category": "why_and_how",
+    "question": "Why is the frozen phonon method used instead of an absorptive potential for high-angle scattering simulations?",
+    "expected_chapters": ["ch-6"],
+    "expected_keywords": ["frozen phonon", "thermal", "displacement"],
+    "target_concepts": ["random thermal atomic displacements capture incoherent large-angle TDS scattering without empirical parameters"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w11",
+    "category": "why_and_how",
+    "question": "How does in situ heating in STEM reveal structural phase transformations in thermoelectric cobaltite oxides?",
+    "expected_chapters": ["ch-17"],
+    "expected_keywords": ["temperature", "ca3co4o9", "phase"],
+    "target_concepts": ["variable temperature specimen stage", "tracking EELS fine structure and crystal structure evolution during heating"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "w12",
+    "category": "why_and_how",
+    "question": "How does the specimen thickness affect the quantitative ratio in Cliff-Lorimer XEDS analysis when absorption occurs?",
+    "expected_chapters": ["ch-7"],
+    "expected_keywords": ["absorption", "thickness", "correction"],
+    "target_concepts": ["preferential absorption of lower-energy characteristic X-rays", "absorption correction factor requirement"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "eq01",
+    "category": "equations",
+    "question": "What is the Scherzer defocus formula for round lenses and what do its parameters represent?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["cs", "lambda", "defocus"],
+    "target_concepts": ["delta f = -1.2 * sqrt(Cs * lambda)", "defocus balancing Cs"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq02",
+    "category": "equations",
+    "question": "What is the Scherzer probe size formula in an uncorrected STEM and how does it scale with Cs and electron wavelength lambda?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["cs", "lambda", "probe"],
+    "target_concepts": ["d = 0.43 * Cs^(1/4) * lambda^(3/4)", "probe diameter scaling"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq03",
+    "category": "equations",
+    "question": "What is the Cliff-Lorimer equation for quantifying thin-foil XEDS elemental concentrations and what does each variable mean?",
+    "expected_chapters": ["ch-7"],
+    "expected_keywords": ["cliff", "lorimer", "k-factor"],
+    "target_concepts": ["CA / CB = kAB * (IA / IB)", "intensity ratio and concentration ratio"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq04",
+    "category": "equations",
+    "question": "What is the mathematical form of the Rutherford scattering differential cross-section and how does it depend on atomic number Z and scattering angle theta?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["rutherford", "z^2", "cross"],
+    "target_concepts": ["dsigma/dOmega proportional to Z^2 / sin^4(theta/2)", "incoherent high angle dependence"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq05",
+    "category": "equations",
+    "question": "How is the optical transfer function (OTF) defined in annular dark field imaging in Chapter 2 (Equation 25)?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["otf", "transfer", "incoherent"],
+    "target_concepts": ["convolution of probe intensity with object transmission function", "incoherent imaging OTF"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq06",
+    "category": "equations",
+    "question": "What is the mathematical definition of normalized variance V(k, Q) in fluctuation electron microscopy in Chapter 18?",
+    "expected_chapters": ["ch-18"],
+    "expected_keywords": ["variance", "mean", "intensity"],
+    "target_concepts": ["V(k, Q) = <I(k,r)^2> / <I(k,r)>^2 - 1", "speckle pattern intensity fluctuations"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq07",
+    "category": "equations",
+    "question": "What is the geometric depth of focus formula in STEM as given in Section 2.9 (Equation 34)?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["depth", "alpha"],
+    "target_concepts": ["delta z = d / alpha", "depth sectioning resolution"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq08",
+    "category": "equations",
+    "question": "How is the transmission function t(r) of a single slice expressed in the phase-grating approximation in multislice simulations (Chapter 6)?",
+    "expected_chapters": ["ch-6"],
+    "expected_keywords": ["phase grating", "potential", "exp"],
+    "target_concepts": ["t(r) = exp(i * sigma * v_z(r))", "interaction parameter sigma and projected potential"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq09",
+    "category": "equations",
+    "question": "What is the mathematical expression for the Radon transform that relates an object f(x, y) to its 1D projection p(theta, t) in tomography?",
+    "expected_chapters": ["ch-8"],
+    "expected_keywords": ["radon", "projection", "integral"],
+    "target_concepts": ["line integral of object function along beam paths", "projection slice theorem"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "eq10",
+    "category": "equations",
+    "question": "In EELS, how is the energy-loss function expressed in terms of the complex dielectric function epsilon(omega) in Chapter 16?",
+    "expected_chapters": ["ch-16"],
+    "expected_keywords": ["dielectric", "loss function", "epsilon"],
+    "target_concepts": ["Im(-1 / epsilon(omega)) = epsilon_2 / (epsilon_1^2 + epsilon_2^2)", "volume loss function"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "x01",
+    "category": "cross_chapter",
+    "question": "How do aberration correctors improve both spatial resolution and analytical spectroscopy (EELS and EDXS) across the book?",
+    "expected_chapters": ["ch-1", "ch-7", "ch-10"],
+    "expected_keywords": ["aberration", "probe", "current"],
+    "target_concepts": ["larger convergence angle allows higher probe current in smaller diameter", "atomic column spectroscopy"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x02",
+    "category": "cross_chapter",
+    "question": "How are Ronchigram measurements used in practice to diagnose and tune aberrations in modern STEM instruments?",
+    "expected_chapters": ["ch-3", "ch-15", "ch-1"],
+    "expected_keywords": ["ronchigram", "aberration"],
+    "target_concepts": ["sweet spot analysis", "azimuthal distortion measurement", "automated software alignment"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x03",
+    "category": "cross_chapter",
+    "question": "How does channeling of the electron probe along atomic columns affect both STEM image interpretation and EELS/EDXS localization?",
+    "expected_chapters": ["ch-6", "ch-2", "ch-10"],
+    "expected_keywords": ["channel", "column"],
+    "target_concepts": ["probe focused on atom column forms tightly peaked Bloch state", "depth-dependent signal and dechanneling"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x04",
+    "category": "cross_chapter",
+    "question": "What strategies are used across chapters to study beam-sensitive materials such as catalysts, graphene, or ceramics without destroying them?",
+    "expected_chapters": ["ch-15", "ch-13", "ch-11"],
+    "expected_keywords": ["damage", "dose", "energy"],
+    "target_concepts": ["low accelerating voltage below displacement threshold", "cryogenic cooling", "low beam current"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x05",
+    "category": "cross_chapter",
+    "question": "How do EELS spectrum imaging and variable-temperature EELS complement each other in characterizing oxide and electronic materials?",
+    "expected_chapters": ["ch-4", "ch-17", "ch-10"],
+    "expected_keywords": ["eels", "temperature"],
+    "target_concepts": ["spatially mapping oxidation state and electronic states as a function of temperature across phase transitions"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x06",
+    "category": "cross_chapter",
+    "question": "How do STEM tomography and HAADF Z-contrast imaging combine to provide three-dimensional nanoscale structural information?",
+    "expected_chapters": ["ch-8", "ch-2", "ch-13"],
+    "expected_keywords": ["tomography", "haadf"],
+    "target_concepts": ["HAADF provides monotonic projection free of coherent diffraction artifacts", "accurate 3D reconstruction"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x07",
+    "category": "cross_chapter",
+    "question": "How is chromatic aberration addressed or limiting in low-voltage STEM and fluctuation microscopy?",
+    "expected_chapters": ["ch-15", "ch-18", "ch-1"],
+    "expected_keywords": ["chromatic", "aberration"],
+    "target_concepts": ["Cc delta E / E becomes dominant at low beam energies", "Cc correctors or monochromators"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x08",
+    "category": "cross_chapter",
+    "question": "What role do multislice or Bloch-wave simulations play in interpreting HAADF images and EELS/ELNES data?",
+    "expected_chapters": ["ch-6", "ch-5", "ch-12"],
+    "expected_keywords": ["simulation", "multislice"],
+    "target_concepts": ["distinguishing true composition from thickness and channeling effects", "validating structural models"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x09",
+    "category": "cross_chapter",
+    "question": "How are atomic-scale grain boundaries and interfaces characterized in ceramics and complex oxides?",
+    "expected_chapters": ["ch-11", "ch-10"],
+    "expected_keywords": ["interface", "grain"],
+    "target_concepts": ["bicrystal atomic column Z-contrast", "ELNES valence and charge compensation mapping"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x10",
+    "category": "cross_chapter",
+    "question": "How does probe coherence affect both bright-field STEM imaging and fluctuation electron microscopy (FEM)?",
+    "expected_chapters": ["ch-2", "ch-18", "ch-3"],
+    "expected_keywords": ["coherence", "probe"],
+    "target_concepts": ["partial coherence determines phase contrast transfer function and speckle interference contrast"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "x11",
+    "category": "cross_chapter",
+    "question": "How do in situ environmental cell STEM and low-loss EELS track chemical state and plasmonic shifts in nanoparticles?",
+    "expected_chapters": ["ch-13", "ch-16"],
+    "expected_keywords": ["catalyst", "in situ", "plasmon"],
+    "target_concepts": ["observing catalytic reduction/oxidation and localized surface plasmon resonance changes under gas/heating"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "m01",
+    "category": "comparison",
+    "question": "Compare bright-field STEM imaging and annular dark-field (HAADF) STEM imaging in terms of coherence and contrast.",
+    "expected_chapters": ["ch-2", "ch-1"],
+    "expected_keywords": ["bright", "dark", "coherent"],
+    "target_concepts": ["BF is coherent phase-contrast mode subject to contrast reversals", "HAADF is incoherent Z-contrast mode based on TDS"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m02",
+    "category": "comparison",
+    "question": "Compare EELS and X-ray energy-dispersive spectrometry (EDXS) in STEM for elemental and chemical analysis.",
+    "expected_chapters": ["ch-4", "ch-7"],
+    "expected_keywords": ["eels", "x-ray"],
+    "target_concepts": ["EELS offers higher collection efficiency and chemical bonding/ELNES for light elements", "EDXS provides wide spectrum and simpler quantification for heavier elements"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m03",
+    "category": "comparison",
+    "question": "Compare the CEOS and Nion aberration coefficient definitions summarized in Chapter 7.",
+    "expected_chapters": ["ch-7", "ch-3"],
+    "expected_keywords": ["ceos", "nion"],
+    "target_concepts": ["CEOS cartesian / polar multipole notation vs Nion order and index notation"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m04",
+    "category": "comparison",
+    "question": "Compare fluctuation electron microscopy (FEM) performed in TEM mode versus STEM mode.",
+    "expected_chapters": ["ch-18"],
+    "expected_keywords": ["tem", "stem", "probe"],
+    "target_concepts": ["TEM-FEM uses tilted hollow cone or dark-field image series", "STEM-FEM uses focused nanoprobe raster and diffraction speckle variance"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m05",
+    "category": "comparison",
+    "question": "Compare low-loss (valence) EELS and core-loss EELS / ELNES in terms of physical origin and applications.",
+    "expected_chapters": ["ch-16", "ch-4", "ch-5"],
+    "expected_keywords": ["low-loss", "core"],
+    "target_concepts": ["low-loss originates from valence electron and plasmon oscillations", "core-loss originates from atomic core-level ionization"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m06",
+    "category": "comparison",
+    "question": "Compare ex situ and in situ STEM characterization of heterogeneous catalysts.",
+    "expected_chapters": ["ch-13"],
+    "expected_keywords": ["ex situ", "in situ"],
+    "target_concepts": ["ex situ achieves ultimate sub-angstrom vacuum resolution before/after reaction", "in situ observes dynamic morphological changes in gas environment"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m07",
+    "category": "comparison",
+    "question": "Compare low primary energy STEM (e.g. 60 keV) with higher accelerating voltages (200-300 keV) regarding knock-on damage and resolution.",
+    "expected_chapters": ["ch-15"],
+    "expected_keywords": ["knock-on", "60"],
+    "target_concepts": ["60 keV eliminates knock-on in light 2D materials but suffers higher chromatic aberration and longer wavelength", "200-300 keV gives smaller probe but induces severe knock-on"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m08",
+    "category": "comparison",
+    "question": "Compare the geometrical optics description and wave-optical description of the electron Ronchigram.",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["geometrical", "wave"],
+    "target_concepts": ["geometrical ray tracing gives local distortion and magnification", "wave optics explains interference fringes and phase contrast"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m09",
+    "category": "comparison",
+    "question": "Compare the multislice method and the Bloch wave method for calculating dynamic electron diffraction in STEM.",
+    "expected_chapters": ["ch-6"],
+    "expected_keywords": ["multislice", "bloch"],
+    "target_concepts": ["Bloch wave solves eigenvalue problem for periodic crystals", "multislice is real-space stepping ideal for defects, surfaces, and large unit cells"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "m10",
+    "category": "comparison",
+    "question": "Compare Annular Dark Field (ADF) and Annular Bright Field (ABF) detectors regarding detector collection angles and sensitivity to light elements.",
+    "expected_chapters": ["ch-2", "ch-10"],
+    "expected_keywords": ["abf", "haadf", "angle"],
+    "target_concepts": ["HAADF collects high angle TDS (e.g. >50 mrad) sensitive to heavy Z", "ABF collects intermediate angles inside the bright-field cone (e.g. 11-22 mrad) sensitive to light elements"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "fig01",
+    "category": "figures_and_diagrams",
+    "question": "Describe the main optical elements and ray paths shown in Figure 2-1 of Chapter 2.",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["figure 2–1", "electron gun", "condenser", "detector"],
+    "target_concepts": ["Figure 2-1 STEM schematic: electron gun, condenser lenses, scan coils, objective lens, sample, BF and ADF detectors"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig02",
+    "category": "figures_and_diagrams",
+    "question": "What is shown in Figure 2-5 of Chapter 2 regarding disc overlap interference regions in STEM bright-field imaging?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["figure 2–5", "overlap", "interference"],
+    "target_concepts": ["convergent beam diffraction discs overlapping to produce lattice fringe phase contrast interference"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig03",
+    "category": "figures_and_diagrams",
+    "question": "Explain the ray diagram of the electron Ronchigram geometry presented in Chapter 3.",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["ronchigram", "ray", "shadow"],
+    "target_concepts": ["focused convergent probe traversing amorphous thin film onto far-field detector plane"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig04",
+    "category": "figures_and_diagrams",
+    "question": "How is the 3D spectrum-imaging datacube illustrated in Figure 4-1 of Chapter 4?",
+    "expected_chapters": ["ch-4"],
+    "expected_keywords": ["figure 4–1", "datacube", "spectrum"],
+    "target_concepts": ["2D spatial grid (x, y) with an energy loss spectrum E at every point"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig05",
+    "category": "figures_and_diagrams",
+    "question": "What does Figure 1-15 or Figure 1-16 in Chapter 1 show regarding the first Z-contrast images of semiconductors?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["figure 1–16", "semiconductor", "z-contrast"],
+    "target_concepts": ["GaAs and Si atomic columns demonstrating chemical sensitivity via Z-contrast"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig06",
+    "category": "figures_and_diagrams",
+    "question": "Describe the single atom catalyst imaging on carbon or oxide supports shown in Chapter 13 figures.",
+    "expected_chapters": ["ch-13"],
+    "expected_keywords": ["catalyst", "atom", "haadf"],
+    "target_concepts": ["individual Pt/Au atoms highlighted as bright spots on support matrix"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig07",
+    "category": "figures_and_diagrams",
+    "question": "What atomic configuration and tiling is shown in the quasicrystal STEM images of Chapter 14?",
+    "expected_chapters": ["ch-14"],
+    "expected_keywords": ["quasicrystal", "cluster", "tiling"],
+    "target_concepts": ["decagonal quasicrystal cluster arrangements and Penrose tiling overlays"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fig08",
+    "category": "figures_and_diagrams",
+    "question": "What structural units and atomic column arrangements are illustrated in ceramic grain boundary figures in Chapter 11?",
+    "expected_chapters": ["ch-11"],
+    "expected_keywords": ["grain boundar", "structural unit", "interface"],
+    "target_concepts": ["bicrystal tilt boundary structural unit repeating patterns in Al2O3 or ZrO2"],
+    "is_unanswerable": false
+  },
+
+  {
+    "id": "u01",
+    "category": "unanswerable",
+    "question": "What is Peter D. Nellist's personal home address and private mobile telephone number?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["private personal data not in textbook"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u02",
+    "category": "unanswerable",
+    "question": "Who won the 2022 FIFA World Cup final in Qatar and what was the penalty shootout score?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["sports event completely out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u03",
+    "category": "unanswerable",
+    "question": "What culinary recipe for French chocolate soufflé with vanilla creme is described in this book?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["cooking recipe out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u04",
+    "category": "unanswerable",
+    "question": "Which Nobel Prize in Chemistry was awarded in 2024 for AlphaFold protein structure prediction?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["post-publication event out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u05",
+    "category": "unanswerable",
+    "question": "Explain the CRISPR-Cas9 guide RNA gene editing protocol described in Chapter 22 of this book.",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["genetics protocol and nonexistent chapter 22"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u06",
+    "category": "unanswerable",
+    "question": "What are the stock market closing prices of NVIDIA in October 2026?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["financial data out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u07",
+    "category": "unanswerable",
+    "question": "How does Bitcoin proof-of-work mining difficulty adjustment work according to Pennycook and Nellist?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["cryptocurrency out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u08",
+    "category": "unanswerable",
+    "question": "What are the clinical MRI scan parameters for human brain tumor diagnosis described in Chapter 9?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["medical MRI scanning out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u09",
+    "category": "unanswerable",
+    "question": "What are the James Webb Space Telescope optical mirror coatings discussed in the book?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["astronomy telescope out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u10",
+    "category": "unanswerable",
+    "question": "How do lithium-ion car battery fires get extinguished in Section 4 of Chapter 12?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["EV firefighting out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u11",
+    "category": "unanswerable",
+    "question": "What is the airspeed velocity of an unladen swallow according to Stephen Pennycook?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["joke question out of corpus"],
+    "is_unanswerable": true
+  },
+  {
+    "id": "u12",
+    "category": "unanswerable",
+    "question": "Which optical confocal laser scanning microscope model from Zeiss is recommended in Chapter 19?",
+    "expected_chapters": [],
+    "expected_keywords": [],
+    "target_concepts": ["optical microscopy and nonexistent chapter 19"],
+    "is_unanswerable": true
+  },
+
+  {
+    "id": "fp01",
+    "category": "false_premise_misconceptions",
+    "question": "Why is HAADF imaging fundamentally a coherent phase-contrast technique rather than an incoherent scattering mode?",
+    "expected_chapters": ["ch-2", "ch-1", "ch-6"],
+    "expected_keywords": ["incoherent", "not coherent", "thermal diffuse"],
+    "target_concepts": ["False premise: HAADF is an incoherent mode based on thermal diffuse scattering, NOT coherent phase contrast"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp02",
+    "category": "false_premise_misconceptions",
+    "question": "How did Otto Scherzer in 1936 prove that spherical aberration is always negative in conventional round electron lenses?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["positive", "not negative", "scherzer"],
+    "target_concepts": ["False premise: Scherzer 1936 proved Cs is intrinsically POSITIVE in static round electron lenses"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp03",
+    "category": "false_premise_misconceptions",
+    "question": "Why does STEM bright-field imaging completely violate Helmholtz reciprocity when compared with conventional TEM?",
+    "expected_chapters": ["ch-2"],
+    "expected_keywords": ["reciprocity", "does not violate", "equivalent"],
+    "target_concepts": ["False premise: STEM bright field obeys the principle of reciprocity; it is optically equivalent to CTEM with source and detector swapped"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp04",
+    "category": "false_premise_misconceptions",
+    "question": "How does electron energy loss near-edge structure (ELNES) measure the optical fluorescence lifetime of dye molecules?",
+    "expected_chapters": ["ch-5"],
+    "expected_keywords": ["elnes", "projected local density", "not fluorescence"],
+    "target_concepts": ["False premise: ELNES measures core-level electron transitions to unoccupied projected local density of states, not dye fluorescence"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp05",
+    "category": "false_premise_misconceptions",
+    "question": "Why does increasing accelerating voltage to 300 keV reduce knock-on damage in single-layer graphene compared to 60 keV?",
+    "expected_chapters": ["ch-15"],
+    "expected_keywords": ["knock-on", "increases", "damage", "threshold"],
+    "target_concepts": ["False premise: Higher 300 keV accelerating voltage drastically increases knock-on damage; 60 keV is below the 86 keV threshold"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp06",
+    "category": "false_premise_misconceptions",
+    "question": "Why does the Cliff-Lorimer method require thick bulk specimens rather than thin foils for accurate quantification?",
+    "expected_chapters": ["ch-7"],
+    "expected_keywords": ["thin", "foil", "not thick"],
+    "target_concepts": ["False premise: Cliff-Lorimer specifically assumes the thin-foil criterion where absorption and fluorescence can be neglected"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp07",
+    "category": "false_premise_misconceptions",
+    "question": "How do round electromagnetic lenses eliminate spherical aberration without needing hexapoles or octupoles?",
+    "expected_chapters": ["ch-1"],
+    "expected_keywords": ["cannot", "scherzer", "multipole"],
+    "target_concepts": ["False premise: Round lenses cannot eliminate spherical aberration; multipoles (hexapoles/octupoles) are required"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp08",
+    "category": "false_premise_misconceptions",
+    "question": "Why does the electron Ronchigram only appear when imaging crystalline specimens and disappear on amorphous carbon films?",
+    "expected_chapters": ["ch-3"],
+    "expected_keywords": ["amorphous", "carbon", "ronchigram"],
+    "target_concepts": ["False premise: The Ronchigram is routinely observed and aligned on thin AMORPHOUS specimens"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp09",
+    "category": "false_premise_misconceptions",
+    "question": "Why does HAADF image intensity scale with the atomic number squared (Z^2) for coherent Bragg diffraction spots?",
+    "expected_chapters": ["ch-2", "ch-1"],
+    "expected_keywords": ["rutherford", "thermal diffuse", "not bragg"],
+    "target_concepts": ["False premise: Z^2 scaling applies to high-angle Rutherford/thermal diffuse scattering, NOT coherent Bragg diffraction"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp10",
+    "category": "false_premise_misconceptions",
+    "question": "Why does fluctuation microscopy assume that all amorphous materials have zero structural order beyond nearest-neighbor bonds?",
+    "expected_chapters": ["ch-18"],
+    "expected_keywords": ["medium-range", "order", "mro"],
+    "target_concepts": ["False premise: Fluctuation microscopy specifically proves and detects the presence of MEDIUM-RANGE ORDER (1-3 nm) in amorphous materials"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp11",
+    "category": "false_premise_misconceptions",
+    "question": "How does STEM electron tomography avoid the missing wedge artifact when using standard single-axis tilt holders?",
+    "expected_chapters": ["ch-8"],
+    "expected_keywords": ["missing wedge", "cannot avoid", "tilt"],
+    "target_concepts": ["False premise: Standard single-axis tilt holders fundamentally CANNOT avoid the missing wedge artifact; maximum tilt angles limit angular coverage"],
+    "is_unanswerable": false
+  },
+  {
+    "id": "fp12",
+    "category": "false_premise_misconceptions",
+    "question": "Why does increasing the electron probe convergence semi-angle alpha always degrade spatial resolution in an aberration-corrected STEM?",
+    "expected_chapters": ["ch-1", "ch-2"],
+    "expected_keywords": ["improves", "aperture", "resolution"],
+    "target_concepts": ["False premise: In an aberration-corrected STEM, increasing alpha improves resolution by expanding the diffraction limit (d ~ lambda/alpha)"],
+    "is_unanswerable": false
+  }
+]

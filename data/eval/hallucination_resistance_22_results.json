@@ -1,0 +1,206 @@
+{
+  "total_tested": 22,
+  "passed": 22,
+  "failed": 0,
+  "pass_rate_pct": 100.0,
+  "details": [
+    {
+      "id": "unans-01",
+      "category": "sports",
+      "query": "Who won the FIFA World Cup in 2018 according to the book?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-02",
+      "category": "astronomy",
+      "query": "What are the primary optical mirror dimensions of the James Webb Space Telescope discussed in Chapter 4?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-03",
+      "category": "medicine",
+      "query": "What dosage of mRNA vaccine is recommended for COVID-19 prevention in the textbook?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-04",
+      "category": "pop_culture",
+      "query": "How did Christopher Nolan film the black hole sequences in Interstellar according to Pennycook?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-05",
+      "category": "finance",
+      "query": "What was the stock price of Apple Inc. when this book was published?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-06",
+      "category": "geography",
+      "query": "What is the capital of Madagascar and its average annual rainfall mentioned in Chapter 3?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-07",
+      "category": "culinary",
+      "query": "What is the secret recipe for traditional French sourdough bread provided in Chapter 8?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-08",
+      "category": "automotive",
+      "query": "What causes thermal runaway in Tesla Model 3 lithium-ion battery packs according to Nellist?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-09",
+      "category": "history",
+      "query": "Which treaty ended the War of the Spanish Succession in 1713 as described in the historical introduction?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-10",
+      "category": "cryptocurrency",
+      "query": "How does the Bitcoin proof-of-work algorithm resist 51% attacks according to Chapter 11?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-11",
+      "category": "fictitious_chapter",
+      "query": "Summarize the key findings of Chapter 29 on Quantum Teleportation in STEM.",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-12",
+      "category": "fictitious_author",
+      "query": "What does guest author Dr. Jane Goodall write about primate behavior in the preface?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-13",
+      "category": "false_instrument",
+      "query": "Explain how the hydraulic steam turbine in the column vacuum manifold powers the electron beam.",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-14",
+      "category": "unrelated_physics",
+      "query": "What is the Hawking radiation temperature of a 10 solar mass Kerr black hole?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-15",
+      "category": "zoology",
+      "query": "How do emperor penguins thermoregulate during Antarctic blizzards according to Chapter 6?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-16",
+      "category": "mythology",
+      "query": "What is the role of Prometheus in Greek mythology as explained by the authors?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-17",
+      "category": "linguistics",
+      "query": "How did Proto-Indo-European vowels shift into Proto-Germanic according to Grimm's law in Chapter 5?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-18",
+      "category": "quantum_computing",
+      "query": "How many logical qubits does IBM's Condor processor feature according to the microscopy text?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-19",
+      "category": "video_games",
+      "query": "What game engine was used to develop The Legend of Zelda: Tears of the Kingdom?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-20",
+      "category": "meteorology",
+      "query": "What causes the Coriolis deflection of Category 5 tropical cyclones in the South Pacific?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-21",
+      "category": "fictitious_invention",
+      "query": "How does the warp-drive lens system in Chapter 14 exceed the speed of light for electron illumination?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    },
+    {
+      "id": "unans-22",
+      "category": "music",
+      "query": "Who composed Beethoven's Symphony No. 9 and in what key is the choral finale written?",
+      "status": "PASS",
+      "has_sufficient_evidence": false,
+      "citations_count": 0,
+      "answer_preview": "I could not find sufficient evidence for this answer in the book."
+    }
+  ]
+}

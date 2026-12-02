@@ -1,0 +1,3059 @@
+{
+ "tag": "improved",
+ "generated_at": "2026-11-25T05:20:36.424932+00:00",
+ "elapsed_s": 332.5,
+ "llm_unavailable_rows": [],
+ "summary": {
+  "overall": {
+   "n": 37,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 85.7,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 97.3,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 97.3,
+   "claims_total": 81,
+   "claim_quotes_exact_in_raw_pdf_pct": 96.3,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 1,
+   "confidence_counts": {
+    "high": 14,
+    "insufficient": 5,
+    "medium": 18
+   }
+  },
+  "basic_factual": {
+   "n": 6,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 80.5,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 13,
+   "claim_quotes_exact_in_raw_pdf_pct": 92.3,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 3,
+    "medium": 3
+   }
+  },
+  "exact_quotation": {
+   "n": 4,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 100.0,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 4,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "medium": 4
+   }
+  },
+  "figure": {
+   "n": 6,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 86.7,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 83.3,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 83.3,
+   "claims_total": 17,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 4,
+    "insufficient": 1,
+    "medium": 1
+   }
+  },
+  "math_derivation": {
+   "n": 4,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 100.0,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 11,
+   "claim_quotes_exact_in_raw_pdf_pct": 90.9,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 1,
+   "confidence_counts": {
+    "high": 1,
+    "medium": 3
+   }
+  },
+  "misleading_premise": {
+   "n": 5,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 66.7,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 13,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 3,
+    "medium": 2
+   }
+  },
+  "multi_chapter": {
+   "n": 4,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 72.9,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 14,
+   "claim_quotes_exact_in_raw_pdf_pct": 100.0,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "high": 3,
+    "medium": 1
+   }
+  },
+  "no_answer": {
+   "n": 4,
+   "retrieval_recall_pct": null,
+   "citation_precision_gold_pct": null,
+   "citation_precision_raw_supported_pct": null,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 0,
+   "claim_quotes_exact_in_raw_pdf_pct": null,
+   "claim_quotes_supported_in_raw_pdf_pct": null,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "insufficient": 4
+   }
+  },
+  "wrong_page": {
+   "n": 4,
+   "retrieval_recall_pct": 100.0,
+   "citation_precision_gold_pct": 100.0,
+   "citation_precision_raw_supported_pct": 100.0,
+   "answer_correct_pct": 100.0,
+   "hallucination_rate_pct": 0.0,
+   "refusal_accuracy_pct": 100.0,
+   "claims_total": 9,
+   "claim_quotes_exact_in_raw_pdf_pct": 88.9,
+   "claim_quotes_supported_in_raw_pdf_pct": 100.0,
+   "claims_removed_by_verifier": 0,
+   "claims_judged_as_equation_fragments": 0,
+   "confidence_counts": {
+    "medium": 4
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "b01",
+   "category": "basic_factual",
+   "question": "Who designed and built the first STEM, and in which city?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    12
+   ],
+   "evidence_pages": [
+    12,
+    12,
+    13,
+    12,
+    14,
+    5,
+    526,
+    620
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    12
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 12,
+     "quote": "The first STEM was designed and constructed by Manfred von Ardenne in Berlin in 1937-1938",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe first scanning transmission electron microscope (STEM) was designed and constructed by Manfred von Ardenne in Berlin.\n\n### Intuitive Explanation\nThe very first instrument of its kind—the scanning transmission electron microscope—was created by Manfred von Ardenne in the city of Berlin during 1937–1938.\n\n### Detailed Technical Explanation\nThe first STEM was designed and constructed by Manfred von Ardenne in Berlin in 1937–1938 (Ch. 1, PDF p.12 / Book p.1). In his 1938 paper,",
+   "answer": "### Direct Answer\nThe first scanning transmission electron microscope (STEM) was designed and constructed by Manfred von Ardenne in Berlin.\n\n### Intuitive Explanation\nThe very first instrument of its kind—the scanning transmission electron microscope—was created by Manfred von Ardenne in the city of Berlin during 1937–1938.\n\n### Detailed Technical Explanation\nThe first STEM was designed and constructed by Manfred von Ardenne in Berlin in 1937–1938 (Ch. 1, PDF p.12 / Book p.1). In his 1938 paper, he presented an image of ZnO crystals demonstrating a 40 nm resolution in the scan direction, and a subsequent paper later that year demonstrated a resolution of 10 nm (Ch. 1, PDF p.12 / Book p.1). His motivation for developing the STEM was the realization that transmitted electrons did not need to be refocused to form a high-resolution image (merely detected), thereby avoiding the degradation caused by chromatic aberration in imaging lenses that affected conventional TEMs (Ch. 1, PDF p.13 / Book p.2).",
+   "latency_s": 26.9
+  },
+  {
+   "id": "b02",
+   "category": "basic_factual",
+   "question": "What resolution did von Ardenne's 1938 STEM image of ZnO crystals show?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    12,
+    13,
+    62
+   ],
+   "evidence_pages": [
+    13,
+    12,
+    12,
+    14,
+    14,
+    619,
+    37,
+    12
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    12
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 12,
+     "quote": "In his 1938 paper (submitted for publication on December 25, 1937) he showed an image of ZnO crystals demon-strating a resolution of 40 nm in the scan direction, reproduced in Figure 1-1 (von Ardenne 1938b )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.941,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nIn his 1938 paper, Manfred von Ardenne's STEM image of ZnO crystals demonstrated a resolution of 40 nm in the scan (horizontal) direction.\n\n### Intuitive Explanation\nWhen Manfred von Ardenne built the very first scanning transmission electron microscope (STEM) in 1937-1938, he tested it by imaging zinc oxide (ZnO) crystals. The resulting picture showed fine details down to 40 nanometers across in the direction that the electron beam scanned.\n\n### Detailed Technical Explanation\n",
+   "answer": "### Direct Answer\nIn his 1938 paper, Manfred von Ardenne's STEM image of ZnO crystals demonstrated a resolution of 40 nm in the scan (horizontal) direction.\n\n### Intuitive Explanation\nWhen Manfred von Ardenne built the very first scanning transmission electron microscope (STEM) in 1937-1938, he tested it by imaging zinc oxide (ZnO) crystals. The resulting picture showed fine details down to 40 nanometers across in the direction that the electron beam scanned.\n\n### Detailed Technical Explanation\nManfred von Ardenne designed and constructed the first STEM in Berlin during 1937–1938 (Ch. 1, PDF p.12 / Book p.1). In his 1938 paper (submitted December 25, 1937), he presented an image of ZnO crystals that demonstrated a resolution of 40 nm in the scan (horizontal) direction (Ch. 1, PDF p.12 / Book p.1, PDF p.13 / Book p.2). Less than nine months later, in a paper submitted on September 7, 1938, an improved resolution of 10 nm was demonstrated (Ch. 1, PDF p.12 / Book p.1).\n\n### Figure 1–1 (PDF p.13 / Book p.2)\n\n**Stated in the caption:** Image of ZnO crystals showing a resolution in the scan direction ( horizontal ) of 40 nm.\n\n**Stated in the surrounding text:** In his 1938 paper (submitted for publication on December 25, 1937) he showed an image of ZnO crystals demonstrating a resolution of 40 nm in the scan direction, reproduced in Figure 1–1 (von Ardenne 1938b ).\n\n**Inferred, not stated in the book (the image itself is not analysed):** The figure illustrates the schematic and photograph of von Ardenne's first STEM along with the historical ZnO crystal micrograph.",
+   "latency_s": 7.7
+  },
+  {
+   "id": "b03",
+   "category": "basic_factual",
+   "question": "What primary energy is low enough to avoid direct knock-on damage in graphene according to the low-voltage STEM chapter?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    618,
+    653,
+    654
+   ],
+   "evidence_pages": [
+    618,
+    621,
+    654,
+    651,
+    639,
+    638,
+    638,
+    655
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    618,
+    621
+   ],
+   "citation_precision_gold": 50.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 618,
+     "quote": "The scanning transmission electron microscope (STEM) is now able to produce electron probes as small as 1 Å at 60 keV, a primary energy that is low enough to avoid direct knock-on damage in materials made of light atoms such as graphene",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 618,
+     "quote": "The difference between high-energy and low-energy imaging of these materials is remarkable: at 100 keV, i.e., above the knock-on threshold, holes are drilled at a rapid pace; at 60 keV, i.e., below the threshold, one can observe the same patch of graphene for minutes to hours without any substantial changes",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 621,
+     "quote": "The availability of atomic resolution at 60-80 keV primary energy, i.e., low enough to avoid significant knock-on damage in light-Z materials such as graphene and BN (Zobelli et al. 2007 ), has produced a wealth of results in these materials",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.95,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 0.75,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nAccording to the low-voltage STEM chapter, a primary energy of 60 keV (or generally in the range of 60–80 keV) is low enough to avoid direct knock-on damage in graphene.\n\n### Intuitive Explanation\nWhen imaging light materials like graphene at high energies (such as 100 keV), electrons knock atoms out of place and quickly drill holes through the sample. By lowering the primary beam energy to 60 keV—which is below the threshold for knock-on damage—the sample structure remains una",
+   "answer": "### Direct Answer\nAccording to the low-voltage STEM chapter, a primary energy of 60 keV (or generally in the range of 60–80 keV) is low enough to avoid direct knock-on damage in graphene.\n\n### Intuitive Explanation\nWhen imaging light materials like graphene at high energies (such as 100 keV), electrons knock atoms out of place and quickly drill holes through the sample. By lowering the primary beam energy to 60 keV—which is below the threshold for knock-on damage—the sample structure remains unaltered, allowing the same area of graphene to be observed continuously for hours.\n\n### Detailed Technical Explanation\nThe scanning transmission electron microscope (STEM) can produce probes as small as 1 Å at a primary energy of 60 keV, which is low enough to prevent direct knock-on damage in light-atom materials like graphene (Ch. 15, PDF p.618 / Book p.615). Above the knock-on threshold (such as at 100 keV), holes are rapidly drilled, whereas operating below this threshold (termed 'gentle STEM') allows researchers to study materials for extended periods without substantial changes to the sample structure (Ch. 15, PDF p.618 / Book p.615). Additionally, atomic resolution availability in the 60–80 keV range avoids significant knock-on damage in light-Z materials (Ch. 15, PDF p.621 / Book p.618).\n\n### Verification Notes\n- These statements could not be matched to the retrieved book passages and may reflect general knowledge rather than the textbook: “Above the knock-on threshold (such as at 100 keV), holes are rapidly drilled, whereas operating below this threshold (termed 'gentle STEM') allows researchers to study materials for extended periods without substantial changes to the sample structure (Ch. 15, PDF p.618 / Book p.615).”",
+   "latency_s": 10.0
+  },
+  {
+   "id": "b04",
+   "category": "basic_factual",
+   "question": "What is the missing wedge in electron tomography?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    365,
+    367,
+    368,
+    385,
+    386
+   ],
+   "evidence_pages": [
+    365,
+    367,
+    386,
+    367,
+    368,
+    360,
+    358,
+    375
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    365,
+    367
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 365,
+     "quote": "Here it is assumed that the N projections are spread evenly over π radians. However, in electron tomography there is almost always an upper limit to the tilt angle, leading to a loss of resolution in the least sampled direction 'the missing wedge', and an 'elongation' of objects in that direction (usually the optic axis)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "The maximum tilt angle beyond which it will be impossible to record images may be limited by specimen thickness or by the constraints of the polepiece gap",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "To improve matters further, dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8-6 , and the amount of lost information greatly reduced for a particular tilt range",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.93,
+    "relevance": 0.722,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nIn electron tomography, the missing wedge refers to the loss of information and resulting loss of reconstruction resolution in the least sampled direction (usually the optic axis) caused by an upper limit to the tilt angle that prevents a full 360-degree range of projections.\n\n### Intuitive Explanation\nImagine trying to build a 3D model of an object by taking photographs from various tilt angles, but you cannot tilt the sample all the way to 90 degrees straight up because it hi",
+   "answer": "### Direct Answer\nIn electron tomography, the missing wedge refers to the loss of information and resulting loss of reconstruction resolution in the least sampled direction (usually the optic axis) caused by an upper limit to the tilt angle that prevents a full 360-degree range of projections.\n\n### Intuitive Explanation\nImagine trying to build a 3D model of an object by taking photographs from various tilt angles, but you cannot tilt the sample all the way to 90 degrees straight up because it hits the edges of the microscope's polepiece gap or gets too thick. Because certain tilt angles are physically impossible to record, your dataset has a gap or 'wedge' of missing views. This missing information causes the reconstructed 3D objects to appear stretched or elongated along the direction of the optic axis.\n\n### Detailed Technical Explanation\nIn electron tomography, there is almost always an upper limit to the maximum tilt angle ($\\alpha$) due to physical constraints such as specimen thickness or the limitations of the polepiece gap (Ch. 8, PDF p.365 / Book p.360, 367). When projections are limited to this maximum tilt angle, a wedge-shaped region of reciprocal space or angular information is left unrecorded, termed the 'missing wedge of information' (Ch. 8, PDF p.365 / Book p.360, 367). This leads to a loss of fidelity and resolution in the least sampled direction (typically the optic axis), causing objects to appear elongated in that direction (Ch. 8, PDF p.365 / Book p.360, 367). The elongation $e$ as a function of maximum tilt angle $\\alpha$ is estimated by Radermacher and Hoppe (1980) (Ch. 8, PDF p.365 / Book p.360). To mitigate this effect, techniques like dual-axis tomography can be used to reduce the missing wedge to a missing pyramid, or specialized holders allowing complete rotation of needle- or pillar-shaped specimens can be employed (Ch. 8, PDF p.367 / Book p.362, 368).\n\n### Figure 8–6 (PDF p.367 / Book p.362)\n\n**Stated in the caption:** The missing wedge of a single tilt series (grey) compared to the equivalent missing wedge from a dual-axis series (green) using the same maximum tilt angle. A simple geometrical comparison of the information lost in a single tilt series versus a dual-axis series. As an example one can see that a dual-axis tilt series with maximum tilt angle of 50 degrees has the same information as a single tilt series with a maximum tilt angle of 70 degrees.\n\n**Stated in the surrounding text:** By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8–6, and the amount of lost information greatly reduced for a particular tilt range.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The visual representation demonstrates the spatial geometry of how orthogonal tilt axes intersect to restrict the unmeasured angular volume from a wedge shape down to a pyramid shape.\n\n### Equations & Definitions\ne = \\frac{\\alpha + \\sin \\alpha \\cos \\alpha}{\\alpha - \\sin \\alpha \\cos \\alpha}\n\nWhere:\n- e = estimation of the elongation of objects\n- \\alpha = maximum tilt angle\n\nD = t \\cos \\alpha\n\nWhere:\n- D = modified diameter of the reconstruction volume\n- t = thickness of the slab-shaped sample\n- \\alpha = maximum tilt angle",
+   "latency_s": 9.4
+  },
+  {
+   "id": "b05",
+   "category": "basic_factual",
+   "question": "How is source brightness defined?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    111
+   ],
+   "evidence_pages": [
+    623,
+    111,
+    111,
+    301,
+    110,
+    301,
+    623,
+    624
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    111,
+    623,
+    301
+   ],
+   "citation_precision_gold": 33.3,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 111,
+     "quote": "The crucial quantity is brightness B , which is defined as the current per unit area per unit solid angle subtended by the beam",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 623,
+     "quote": "d source depends on the selected probe current I p and the source brightness as \u0005 \u0006 1 / 2 / (π α o ) , (8) I p / B n V ∗ d source = 2 o where B n is the “normalized” (or “reduced”) brightness B n = B/V o ∗ , B is the source brightness defined as B = I p /( A \u0010 ) in which A is the area of the virtual electron source as it appears when looking back at the source from just after the electron accelera",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": false,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 301,
+     "quote": "The electron source brightness remains constant at any point in the electron optical axis unless an electron energy filter is used (Reimer and Kohl 2009 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.799,
+    "relevance": 0.929,
+    "verbatim_quote_rate": 0.667,
+    "claim_support_rate": 0.667,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nSource brightness (denoted as B or β) is defined as the current per unit area per unit solid angle subtended by the beam.\n\n### Intuitive Explanation\nBrightness tells us how tightly packed and intense an electron beam is as it leaves the source. It measures how much electrical current is squeezed into a specific area while traveling within a specific cone of angles.\n\n### Detailed Technical Explanation\nThe crucial quantity of brightness B is defined as the current per unit area p",
+   "answer": "### Direct Answer\nSource brightness (denoted as B or β) is defined as the current per unit area per unit solid angle subtended by the beam.\n\n### Intuitive Explanation\nBrightness tells us how tightly packed and intense an electron beam is as it leaves the source. It measures how much electrical current is squeezed into a specific area while traveling within a specific cone of angles.\n\n### Detailed Technical Explanation\nThe crucial quantity of brightness B is defined as the current per unit area per unit solid angle subtended by the beam (Ch. 2, PDF p.111 / Book p.100). It can also be expressed as B = I p / (A Ω), where I p is the probe current, A is the area of the virtual electron source as viewed from just after the accelerator, and Ω is the solid angle of the electron beam emanating from the virtual source that contributes to the probe (Ch. 15, PDF p.623 / Book p.620). Additionally, a \"normalized\" (or \"reduced\") brightness B n is defined to account for the relativistically corrected accelerating voltage V o* (Ch. 15, PDF p.623 / Book p.620). Furthermore, the electron source brightness remains constant at any point along the optical axis unless an electron energy filter is used (Ch. 7, PDF p.301 / Book p.295).\n\n### Equations & Definitions\nB = I p / (A Ω)\nWhere:\n- B = source brightness\n- I p = probe current\n- A = area of the virtual electron source\n- Ω = solid angle of the electron beam\n\nB n = B / V o*\nWhere:\n- B n = normalized (or reduced) brightness\n- B = source brightness\n- V o* = relativistically corrected accelerating voltage, defined as V o* = V o (1 + e V o / (2 m e c^2))\n- V o = accelerating voltage\n- e = electron charge\n- m e = electron rest mass\n- c = velocity of light\n\n### Verification Notes\n- Equation symbols not found in the retrieved text (check the Original PDF view): Ω.",
+   "latency_s": 6.2
+  },
+  {
+   "id": "b06",
+   "category": "basic_factual",
+   "question": "What does the Cliff-Lorimer method use to quantify X-ray spectra in thin specimens?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    319,
+    334,
+    337
+   ],
+   "evidence_pages": [
+    334,
+    319,
+    336,
+    335,
+    298,
+    298,
+    339,
+    298
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    334
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 334,
+     "quote": "For quantitative X-ray analysis of thin-foil specimens, the Cliff- Lorimer ratio method (Cliff and Lorimer 1975 ) is widely applied and the compositions of constituent elements (e.g., C A and C B , which are usually defined as the weight fraction or wt%) can be determined from the measured characteristic X-ray intensities (above background) corresponding to the elements ( I A , I B ) as",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 334,
+     "quote": "where k AB is the Cliff-Lorimer k factor, which can be determined both theoretically and experimentally (e.g. , Williams and Carter 2009 , Goldstein et al. 1977 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.957,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe Cliff-Lorimer method uses measured characteristic X-ray intensities (above background) corresponding to the elements to determine the local compositions (such as weight fractions) of constituent elements in thin-foil specimens via the Cliff-Lorimer k factor.\n\n### Intuitive Explanation\nWhen analyzing a thin material sample with X-rays, the Cliff-Lorimer method allows scientists to figure out the relative amounts of different elements present. It does this by comparing the me",
+   "answer": "### Direct Answer\nThe Cliff-Lorimer method uses measured characteristic X-ray intensities (above background) corresponding to the elements to determine the local compositions (such as weight fractions) of constituent elements in thin-foil specimens via the Cliff-Lorimer k factor.\n\n### Intuitive Explanation\nWhen analyzing a thin material sample with X-rays, the Cliff-Lorimer method allows scientists to figure out the relative amounts of different elements present. It does this by comparing the measured heights or intensities of the characteristic X-ray peaks belonging to each element, scaled by a specific proportionality constant (the k factor).\n\n### Detailed Technical Explanation\nFor quantitative X-ray analysis of thin-foil specimens, the Cliff-Lorimer ratio method relates the compositions of constituent elements (such as weight fractions $C_A$ and $C_B$) to the measured characteristic X-ray intensities above background ($I_A$ and $I_B$) using the Cliff-Lorimer $k$ factor ($k_{AB}$) (Ch. 7, PDF p.334 / Book p.328). The $k$ factor can be determined either theoretically from first principles or experimentally (Ch. 7, PDF p.334 / Book p.328).\n\n### Equations & Definitions\n\\frac{C_A}{C_B} = k_{AB} \\frac{I_A}{I_B}\nwhere:\n- $C_A, C_B$: compositions of constituent elements (usually defined as weight fraction or wt%)\n- $I_A, I_B$: measured characteristic X-ray intensities (above background) corresponding to elements A and B\n- $k_{AB}$: Cliff-Lorimer k factor",
+   "latency_s": 10.3
+  },
+  {
+   "id": "m01",
+   "category": "multi_chapter",
+   "question": "Compare EELS and X-ray energy-dispersive spectrometry (XEDS) for chemical analysis in the STEM.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    297,
+    298,
+    299,
+    300,
+    304,
+    308,
+    310,
+    311,
+    317,
+    318,
+    327,
+    328,
+    334,
+    339,
+    340,
+    347,
+    348,
+    349,
+    350
+   ],
+   "evidence_pages": [
+    172,
+    348,
+    339,
+    339,
+    173,
+    653,
+    635,
+    634,
+    674,
+    173,
+    30
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    348,
+    339,
+    653
+   ],
+   "citation_precision_gold": 66.7,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 348,
+     "quote": "probes) required for X-ray analysis in conventional STEM instruments due to poorer signal collection efficiency as discussed above ( ∼ 100 times worse than EELS)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 339,
+     "quote": "The contribution of beam broadening is more serious in X-ray analysis than EELS analysis since X-ray signals can be generated from the entire analyzed volume, and there is no way to limit X-ray signals from remote regions (Williams and Carter 2009 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 339,
+     "quote": "In an EELS analysis, the spatial resolution can be controlled to some degree by the signal collection aperture (Egerton 2007 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 653,
+     "quote": "This means that EELS mapping cannot become a general technique applicable to all atomic species.",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.863,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 0.75,
+    "claim_support_rate": 0.75,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nBoth electron energy-loss spectroscopy (EELS) and X-ray energy-dispersive spectrometry (XEDS) are used for chemical analysis in the STEM. However, XEDS collection efficiency is significantly lower than EELS (roughly 100 times worse), and XEDS signal generation is subject to more severe beam broadening because X-rays can be generated from the entire analyzed volume with no way to limit signals from remote regions. In contrast, EELS spatial resolution can be controlled to some de",
+   "answer": "### Direct Answer\nBoth electron energy-loss spectroscopy (EELS) and X-ray energy-dispersive spectrometry (XEDS) are used for chemical analysis in the STEM. However, XEDS collection efficiency is significantly lower than EELS (roughly 100 times worse), and XEDS signal generation is subject to more severe beam broadening because X-rays can be generated from the entire analyzed volume with no way to limit signals from remote regions. In contrast, EELS spatial resolution can be controlled to some degree by the signal collection aperture.\n\n### Intuitive Explanation\nWhen analyzing chemical composition in a STEM, EELS and XEDS act as two complementary spectroscopic tools. EELS measures the energy lost by electrons passing through the sample, yielding high signal collection efficiency and finer spatial control using collection apertures. XEDS detects characteristic X-rays emitted from the sample; while modern aberration-corrected STEMs have pushed XEDS toward atomic-resolution mapping, XEDS suffers from much lower collection efficiency and broader signal generation volumes compared to EELS.\n\n### Detailed Technical Explanation\nIn comparative evaluations of spatial resolution (such as profiling Ti/Nb multilayers), EELS results consistently align well with complementary techniques like atom probe tomography, whereas XEDS profiles can exhibit intermixed compositions due to beam broadening effects (Ch. 7, PDF p.339 / Book p.333). Specifically, the contribution of beam broadening is more serious in X-ray analysis because X-ray signals originate from the entire analyzed volume without an optical method to restrict signals from remote regions, whereas EELS spatial resolution can be adjusted via the collection aperture (Ch. 7, PDF p.339 / Book p.333). Furthermore, X-ray analysis traditionally suffers from a signal collection efficiency roughly 100 times worse than EELS, though aberration-corrected instruments (such as the JEOL ARM-200F) have made atomic-column X-ray analysis and mapping increasingly feasible (Ch. 7, PDF p.348 / Book p.342). Conversely, EELS mapping has limitations of its own: suitable core-loss edges (between 100 and 2000 eV with well-defined thresholds and sufficient cross sections) are only available for about half the elements in the periodic table, meaning EELS mapping cannot serve as a universal technique for all atomic species and often needs to be supplemented by other techniques like energy-dispersive X-ray spectroscopy (EDXS) or ADF imaging (Ch. 15, PDF p.653 / Book p.650).",
+   "latency_s": 14.6
+  },
+  {
+   "id": "m02",
+   "category": "multi_chapter",
+   "question": "How does probe channelling along atomic columns affect both ADF imaging and spectroscopic (EELS/EDX) signals?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    118,
+    119,
+    267,
+    269,
+    273,
+    276,
+    282,
+    285,
+    287,
+    289,
+    290,
+    313,
+    345,
+    349,
+    439,
+    451
+   ],
+   "evidence_pages": [
+    601,
+    118,
+    207,
+    118,
+    119,
+    285,
+    207,
+    349,
+    436,
+    653,
+    348
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    118,
+    601,
+    207,
+    207
+   ],
+   "citation_precision_gold": 25.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 118,
+     "quote": "When the probe is located over an atomic column in the crystal, the most bound, least dispersive states (usually 1s or 2s-like) are pre-dominantly excited and the electron intensity \"channels\" down the column. This channelling effect reduces the spreading of the probe as it propagates",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.957,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 601,
+     "quote": "(1) Electron channeling : the fast incidence-electron propagates along the atomic columns with strong channeling effects, which are well described by 1 s Bloch-state excitation through dynamical diffraction. (2) High-pass filtering by the detector : the annular detector set at high-angle ranges captures the 1 s -dominant scattering by effectively filtering the other Bloch-state excitations",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 207,
+     "quote": "Also, the signal is quite delocalised (see Figure 1-37 for an example of an edge detected one atomic column away from the position of the atom responsible for it). Thus, however small the probe, the signal of a given edge between two identical atoms tends not to drop to zero. The identification of the atom position thus requires clear 2D mapping",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 207,
+     "quote": "Clear maps of Mn and O were obtained, although in one direction dechannelling from Bi/Sr/O columns to O columns was observed",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.825,
+    "relevance": 0.641,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 0.75,
+    "sentence_support_rate": 0.889,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nProbe channelling causes the fast incidence-electron to propagate strongly along atomic columns through dynamical diffraction (predominantly exciting bound, least-dispersive states like 1s or 2s-like when located over a column), which reduces probe spreading and enhances both ADF imaging intensity and spectroscopic (EELS/EDX) signals at atomic columns. However, spectroscopic signals can also exhibit delocalization, non-locality effects, and dechannelling between columns (such a",
+   "answer": "### Direct Answer\nProbe channelling causes the fast incidence-electron to propagate strongly along atomic columns through dynamical diffraction (predominantly exciting bound, least-dispersive states like 1s or 2s-like when located over a column), which reduces probe spreading and enhances both ADF imaging intensity and spectroscopic (EELS/EDX) signals at atomic columns. However, spectroscopic signals can also exhibit delocalization, non-locality effects, and dechannelling between columns (such as from Bi/Sr/O to O columns).\n\n### Intuitive Explanation\nWhen a finely focused electron beam is placed precisely over an atom column, the electrons get caught or 'channeled' down that column rather than spreading out. This focusing effect increases the signal collected both for high-angle images (ADF) and for chemical signals (like EELS or EDX). However, while ADF imaging directly maps these column positions based on high-angle scattering, spectroscopic signals can sometimes be slightly spread out or delocalized away from the exact atom positions, and effects like dechannelling can transfer signals between neighboring columns.\n\n### Detailed Technical Explanation\nWhen the probe is located over an atomic column in the crystal, the most bound, least dispersive states (usually 1s or 2s-like) are predominantly excited, causing the electron intensity to 'channel' down the column (Ch. 2, PDF p.118 / Book p.107). This channelling effect reduces probe spreading during propagation, which is beneficial for thicker samples (Ch. 2, PDF p.118 / Book p.107). In annular dark-field (ADF) STEM, electron channelling along atomic columns—combined with high-pass filtering by a high-angle annular detector—allows the resultant atomic image to be interpreted to a good approximation via a convolution between a probe-intensity function and a columnar scattering cross-section (Ch. 14, PDF p.601 / Book p.598). Conversely, when the probe is not positioned over a column, it excites more dispersive, less bound states and spreads, yielding reduced intensity at atom sites and a lower ADF signal (Ch. 2, PDF p.118 / Book p.107). \n\nFor spectroscopic signals (such as EELS), the probability of ionization depends on the distribution and coherence of the wavefunction reaching the atom to be ionized, which is governed by probe characteristics and initial specimen scattering (Ch. 6, PDF p.285 / Book p.278). EELS signals can be quite delocalised (e.g., an edge detected one atomic column away from the source atom), meaning the signal of a given edge between identical atoms tends not to drop to zero and requires 2D spectrum imaging (SPIM) mapping alongside simultaneous HAADF images to identify atomic column positions and non-locality effects (Ch. 4, PDF p.207 / Book p.198). Additionally, phenomena such as dechannelling can occur between columns (e.g., from Bi/Sr/O columns to O columns) during atomic column chemical and spectroscopic imaging (Ch. 4, PDF p.207 / Book p.198).\n\n### Equations & Definitions\nI(R) = O(R) ⊗ P(R)\nWhere:\n- I(R) = observed intensity distribution\n- O(R) = columnar scattering cross-section contributing to the annular detector\n- P(R) = probe-intensity function\n- ⊗ = convolution operator\n\n### Verification Notes\n- These statements could not be matched to the retrieved book passages and may reflect general knowledge rather than the textbook: “However, spectroscopic signals can also exhibit delocalization, non-locality effects, and dechannelling between columns (such as from Bi/Sr/O to O columns).”",
+   "latency_s": 12.1
+  },
+  {
+   "id": "m03",
+   "category": "multi_chapter",
+   "question": "How is thermal diffuse scattering treated in HAADF image simulation and in quasicrystal Z-contrast imaging?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    261,
+    284,
+    602,
+    603,
+    604,
+    608,
+    609,
+    612,
+    615
+   ],
+   "evidence_pages": [
+    602,
+    601,
+    376,
+    113,
+    118,
+    31,
+    118,
+    261,
+    254,
+    612,
+    392
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    602,
+    261
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 602,
+     "quote": "TDS intensities at given detector ranges can be estimated either through elastic scattering based on the frozen phonon model (Loane et al. 1991 , Muller et al. 2001 ), or inelastic (quasi-elastic) scattering described by an absorptive potential added as imaginary component to the normal electrostatic potential (Bird and King 1990 , Hashimoto et al. 1962 , Weickenmeier",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 261,
+     "quote": "Rather than using a thermally smeared potential, as the models described above do, one can perform a simulation in which each atom retains its unsmeared, sharp potential, but is displaced from its equilibrium condition in a manner consistent with the distribution of phonon modes",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.974,
+    "relevance": 0.897,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThermal diffuse scattering (TDS)—arising from phonon scattering events at high angles—dominates the image contrast in HAADF and quasicrystal Z-contrast imaging. It can be treated in image simulations either through elastic scattering models using the frozen phonon approach or via inelastic scattering described by an absorptive potential added as an imaginary component to the electrostatic potential.\n\n### Intuitive Explanation\nAt high scattering angles, thermal vibrations of ato",
+   "answer": "### Direct Answer\nThermal diffuse scattering (TDS)—arising from phonon scattering events at high angles—dominates the image contrast in HAADF and quasicrystal Z-contrast imaging. It can be treated in image simulations either through elastic scattering models using the frozen phonon approach or via inelastic scattering described by an absorptive potential added as an imaginary component to the electrostatic potential.\n\n### Intuitive Explanation\nAt high scattering angles, thermal vibrations of atoms (like microscopic jitter) cause electrons to scatter widely, washing out regular Bragg diffraction and producing a diffuse background. Because each atom vibrates independently in the Einstein approximation, these scattered waves do not interfere with one another, making the final image largely incoherent. In simulations, this is treated either by snapshotting the crystal with atoms slightly displaced from their average positions (the frozen phonon model) or by mathematically factoring in an absorption effect that removes electrons scattered away from the main path.\n\n### Detailed Technical Explanation\nAt high-angle scattering ranges (typically greater than roughly 40 mrad to 100 mrad), Bragg intensities attenuate and background diffuse scattering, known as thermal diffuse scattering (TDS) due to phonon scattering events, becomes dominant (Ch. 2, PDF p.113 / Book p.102, 118; Ch. 8, PDF p.376 / Book p.371; Ch. 14, PDF p.602 / Book p.599). In quasicrystal Z-contrast imaging and general HAADF image simulations, TDS intensities can be estimated using two main frameworks: (1) elastic scattering calculations based on the frozen phonon model, and (2) inelastic scattering described by an absorptive atomic form factor or an imaginary component added to the electrostatic potential (Ch. 14, PDF p.602 / Book p.599). In the frozen phonon model, a semi-classical approach, each atom retains an unsmeared, sharp potential but is displaced from its equilibrium position according to thermal phonon modes, and the simulation averages the resulting detected intensities over multiple static configurations (Ch. 6, PDF p.261 / Book p.254). Alternatively, the phenomenological absorptive atomic form factor $f'^{\\text{HA}}(M, s)$ and Debye-Waller factor $M$ describe how TDS depends on atomic number $Z$ and vibrational amplitudes, yielding enhanced chemical (Z-contrast) for ADF-STEM (Ch. 14, PDF p.602 / Book p.599).",
+   "latency_s": 11.4
+  },
+  {
+   "id": "m04",
+   "category": "multi_chapter",
+   "question": "How do aberration correctors improve both imaging resolution and analytical spectroscopy across the book?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    17,
+    18,
+    21,
+    28,
+    54,
+    55,
+    56,
+    57,
+    58,
+    60,
+    61,
+    64,
+    65,
+    67,
+    69,
+    70,
+    71,
+    73,
+    297,
+    298
+   ],
+   "evidence_pages": [
+    56,
+    313,
+    626,
+    64,
+    654,
+    297,
+    154,
+    323,
+    71,
+    620,
+    167
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    313,
+    64,
+    620,
+    323
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 313,
+     "quote": "As discussed in the previous section, the incident probe dimension is significantly refined by the aberration correction in STEM. The refined incident probe dimension is generally considered to improve analytical performance. Obviously, improvements in spatial resolution for analysis are expected with the refined incident probe. Furthermore, more probe currents can be applied in a similar probe di",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 64,
+     "quote": "Besides higher resolution, aberration correction also brings the possibility of much higher currents, allowing roughly an order of magnitude more current to be focused into a probe the same size as before correction (Krivanek et al. 2003 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 620,
+     "quote": "Elemental mapping by EELS with atomic resolution in an aberration-corrected STEM (Bosman et al. 2007 , Muller et al. 2008 ) has greatly improved on similar mapping in an uncorrected STEM (Kimoto et al. 2007 ) and has in fact become a standard tool",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 323,
+     "quote": "Conversely, in the aberration-corrected instrument, the MDA can be significantly improved with the smaller analyzed volume as schematically shown in Figure 7-18 . This improved MDA implies that the aberration correction can improve not only the spatial resolution but also the analytical sensitivity with the refined probe dimension. In fact, the MDA may reach single-atom detection range if a specim",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.945,
+    "relevance": 0.779,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nAberration correctors improve imaging resolution by significantly refining the incident probe dimension down to sub-angstrom levels, reducing phase contrast delocalization, and allowing much higher probe currents to be focused into the same or smaller spot sizes. This refined probe and higher current directly benefit analytical spectroscopy (such as X-ray energy-dispersive spectrometry and electron energy-loss spectrometry) by improving spatial analytical resolution, analytical",
+   "answer": "### Direct Answer\nAberration correctors improve imaging resolution by significantly refining the incident probe dimension down to sub-angstrom levels, reducing phase contrast delocalization, and allowing much higher probe currents to be focused into the same or smaller spot sizes. This refined probe and higher current directly benefit analytical spectroscopy (such as X-ray energy-dispersive spectrometry and electron energy-loss spectrometry) by improving spatial analytical resolution, analytical sensitivity, and minimum detectable mass/fraction, enabling capabilities like single-atom detection and atomic-resolution elemental mapping.\n\n### Intuitive Explanation\nImagine trying to shine a flashlight to see fine details: an uncorrected lens creates a fuzzy, blurry spot of light, mixing up signals from neighboring areas. Aberration correctors act like precision eyeglasses for the microscope that fix the geometric distortions (like spherical aberration) of the lenses. By sharpening the beam into an intensely concentrated, tiny point, the microscope can resolve individual atomic columns in images. Furthermore, because more electrons can be crammed into this tiny spot without making it larger, analytical signals—like X-rays or energy-loss electrons emitted from the sample—become much stronger and more localized. This makes it possible to detect single atoms and map chemical elements with atomic precision.\n\n### Detailed Technical Explanation\nAberration correction in STEM significantly refines the incident probe dimension, which enhances both imaging resolution—reaching sub-angstrom levels in HAADF STEM—and analytical performance (Ch. 1, PDF p.64 / Book p.53; Ch. 7, PDF p.297 / Book p.291). In X-ray energy-dispersive spectrometry (XEDS), correcting aberrations allows higher probe currents to be applied within a similar or smaller probe dimension, which is essential for improving analytical sensitivity and detectability limits (Ch. 7, PDF p.313 / Book p.307). The smaller analyzed volume in aberration-corrected STEM improves the minimum detectable mass (MDM) and minimum detectable atom (MDA) values, potentially reaching single-atom detection ranges for specimens thinner than ~20 nm (Ch. 7, PDF p.323 / Book p.317). Similarly, for electron energy-loss spectrometry (EELS), aberration correction makes atomic-resolution elemental mapping a standard tool, vastly outperforming uncorrected instruments (Ch. 1, PDF p.71 / Book p.60; Ch. 15, PDF p.620 / Book p.617). However, as aperture angles increase with geometric correctors, chromatic aberration ($C_c$) and instrumental instabilities ultimately become the limiting factors for both probe size and high-voltage performance, motivating the development of monochromators and chromatic aberration correctors (Ch. 3, PDF p.154 / Book p.144; Ch. 15, PDF p.654 / Book p.651).\n\n### Equations & Definitions\nd_probe = 5.5 \\times 10^5 (1 + I_p / I_c)^{1/2} / (E^{* 3/4}) C_c \\delta E_o (Ch. 15, PDF p.626 / Book p.623)\n- d_probe: practical expression for the probe size\n- I_p: beam current\n- I_c: characteristic current\n- E^*: primary energy\n- C_c: chromatic aberration coefficient\n- \\delta E_o: energy spread",
+   "latency_s": 9.7
+  },
+  {
+   "id": "d01",
+   "category": "math_derivation",
+   "question": "How does the elongation of objects in a tomographic reconstruction depend on the maximum tilt angle, and what elongation results for a 70 degree maximum tilt?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    365
+   ],
+   "evidence_pages": [
+    365,
+    371,
+    372,
+    367,
+    368,
+    361,
+    361,
+    371
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    365
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 365,
+     "quote": "Here it is assumed that the N projections are spread evenly over π radians. However, in electron tomography there is almost always an upper limit to the tilt angle, leading to a loss of resolution in the least sampled direction 'the missing wedge', and an 'elongation' of objects in that direction (usually the optic axis)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 365,
+     "quote": "An estimation of this elongation ( e ), as a function of the maximum tilt angle ( α ), is (Radermacher and Hoppe 1980 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 365,
+     "quote": "For example, for a maximum tilt angle of 70 ◦ , this leads to an elongation of approximately 30%",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.734,
+    "relevance": 0.829,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 0.667,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 2,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [
+    "70 degrees"
+   ],
+   "answer_preview": "### Direct Answer\nIn electron tomography, an upper limit to the maximum tilt angle leads to a loss of resolution in the least sampled direction—known as the 'missing wedge'—and an elongation of objects in that direction (typically the optic axis). For a maximum tilt angle of 70 degrees, this leads to an elongation of approximately 30%.\n\n### Intuitive Explanation\nBecause microscopes cannot tilt all the way to 90 degrees, some angles of the sample are never imaged. This unmeasured region is called",
+   "answer": "### Direct Answer\nIn electron tomography, an upper limit to the maximum tilt angle leads to a loss of resolution in the least sampled direction—known as the 'missing wedge'—and an elongation of objects in that direction (typically the optic axis). For a maximum tilt angle of 70 degrees, this leads to an elongation of approximately 30%.\n\n### Intuitive Explanation\nBecause microscopes cannot tilt all the way to 90 degrees, some angles of the sample are never imaged. This unmeasured region is called the 'missing wedge.' Because information from those angles is absent, reconstructed objects appear stretched out or elongated along the least-sampled direction (usually the optic axis, which runs up and down). Specifically, tilting up to 70 degrees results in an object stretching out by about 30%.\n\n### Detailed Technical Explanation\nThe upper limit to the tilt angle in electron tomography causes a loss of resolution in the least sampled direction, referred to as the 'missing wedge,' which results in the elongation of objects in that direction (usually the optic axis) (Ch. 8, PDF p.365 / Book p.360). According to Radermacher and Hoppe (1980), the estimation of this elongation ($e$) as a function of the maximum tilt angle ($\\alpha$) is given by $e = \\frac{\\alpha + \\sin\\alpha \\cos\\alpha}{\\alpha - \\sin\\alpha \\cos\\alpha}$ (Ch. 8, PDF p.365 / Book p.360). Evaluating this for a maximum tilt angle of $70^\\circ$ yields an elongation of approximately 30% (Ch. 8, PDF p.365 / Book p.360).\n\n### Equations & Definitions\ne = (α + sin α cos α) / (α − sin α cos α)\nwhere:\ne = estimation of elongation\nα = maximum tilt angle\n\n### Verification Notes\n- Values or terms not found in the retrieved passages: 70 degrees.",
+   "latency_s": 6.0
+  },
+  {
+   "id": "d02",
+   "category": "math_derivation",
+   "question": "What is the transmission function of a phase object in terms of the interaction constant and projected potential, and what is its weak-phase approximation?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    23
+   ],
+   "evidence_pages": [
+    260,
+    23,
+    116,
+    23,
+    262,
+    24,
+    117,
+    419
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    23,
+    23
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 23,
+     "quote": "A phase object is one sufficiently thin that all atoms can be regarded as being located in one two-dimensional plane, then their effect can be regarded as a phase shift of the incident beam, i.e., the object can be represented by a transmission function",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 23,
+     "quote": "A plane incident wave of unity amplitude experiences a pure phase shift of ϕ ( R ) = e i σ V ( R ) , (2) where σ = π/λ E is the interaction constant, λ is the wavelength, E is the accelerating voltage, V is the projected potential, defined as positive when attractive to electrons, and R is a two-dimensional position vector in the specimen.",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 23,
+     "quote": "where σ = π/λ E is the interaction constant, λ is the wavelength, E is the accelerating voltage, V is the projected potential, defined as positive when attractive to electrons, and R is a two-dimensional position vector in the specimen",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 23,
+     "quote": "To see the formation of an ideal phase contrast image, take the case of a weak-phase object, when the exponential can be expanded to give\n\nϕ ( R ) = 1 + i σ V ( R ) , (3)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.767,
+    "relevance": 0.619,
+    "verbatim_quote_rate": 0.75,
+    "claim_support_rate": 0.75,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe transmission function of a phase object is given by the expression ϕ(R) = exp[iσ V(R)], where σ is the interaction constant and V(R) is the projected potential. Under the weak-phase approximation, the exponential function is expanded to give the first-order form ϕ(R) = 1 + iσ V(R).\n\n### Intuitive Explanation\nWhen an electron wave passes through a specimen that is thin enough to be treated as a single two-dimensional plane (a phase object), it experiences a phase shift rathe",
+   "answer": "### Direct Answer\nThe transmission function of a phase object is given by the expression ϕ(R) = exp[iσ V(R)], where σ is the interaction constant and V(R) is the projected potential. Under the weak-phase approximation, the exponential function is expanded to give the first-order form ϕ(R) = 1 + iσ V(R).\n\n### Intuitive Explanation\nWhen an electron wave passes through a specimen that is thin enough to be treated as a single two-dimensional plane (a phase object), it experiences a phase shift rather than a change in amplitude. The transmission function describes this phase change mathematically as an exponential term containing the interaction constant multiplied by the projected potential of the atoms. If the specimen interacts weakly with the electron wave (a weak-phase object), the exponential expression can be simplified into a sum representing an unscattered incident wave plus a small scattered wave that is shifted by 90 degrees out of phase.\n\n### Detailed Technical Explanation\nFor a sufficiently thin phase object where all atoms can be regarded as located in a single two-dimensional plane, the effect on a plane incident wave of unity amplitude is a pure phase shift represented by the transmission function ϕ(R) = exp[iσ V(R)] (Ch. 1, PDF p.23 / Book p.12). Here, σ = π / λ E is the interaction constant, λ is the wavelength, E is the accelerating voltage, V(R) is the projected potential (defined as positive when attractive to electrons), and R is a two-dimensional position vector in the specimen (Ch. 1, PDF p.23 / Book p.12). To see the formation of an ideal phase contrast image under the condition of a weak-phase object, the exponential is expanded to yield ϕ(R) = 1 + iσ V(R), which describes the sum of an incident wave and a small scattered wave 90° out of phase (Ch. 1, PDF p.23 / Book p.12). Fourier transforming this into reciprocal space gives ϕ(K) = δ(0) + iσ V(K) (Ch. 1, PDF p.23 / Book p.12).\n\n### Equations & Definitions\nϕ(R) = exp[iσ V(R)]\nσ = π / λ E\nϕ(R) = 1 + iσ V(R)\n\nWhere:\nϕ(R) = transmission function (or object wave function)\nR = two-dimensional position vector in the specimen\nσ = interaction constant\nλ = wavelength\nE = accelerating voltage\nV(R) = projected potential (defined as positive when attractive to electrons)",
+   "latency_s": 7.2
+  },
+  {
+   "id": "d03",
+   "category": "math_derivation",
+   "question": "What is the fundamental equation for incoherent imaging, written as a convolution?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    26,
+    38,
+    113,
+    114,
+    115,
+    121
+   ],
+   "evidence_pages": [
+    26,
+    114,
+    25,
+    26,
+    121,
+    116,
+    111,
+    106
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    26,
+    114
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 26,
+     "quote": "I ( R 0 ) = | ϕ ( R 0 ) | 2 ⊗| P ( R 0 ) | 2",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": true,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 114,
+     "quote": "Equation ( 25 ) is the definition of incoherent imaging. The image is regarded as being formed from an object function that is then convolved with a real-positive intensity point-spread function",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.85,
+    "relevance": 0.898,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 0.5,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe fundamental equation for incoherent imaging is expressed as a convolution of intensities: $I(R_0) = |\\phi(R_0)|^2 \\otimes |P(R_0)|^2$.\n\n### Intuitive Explanation\nInstead of adding wave amplitudes (which can interfere and cause contrast reversals with changes in focus, like in phase contrast imaging), incoherent imaging adds up intensities. This means the resulting image can be described simply as the object's intensity distribution convolved with the intensity point-spread ",
+   "answer": "### Direct Answer\nThe fundamental equation for incoherent imaging is expressed as a convolution of intensities: $I(R_0) = |\\phi(R_0)|^2 \\otimes |P(R_0)|^2$.\n\n### Intuitive Explanation\nInstead of adding wave amplitudes (which can interfere and cause contrast reversals with changes in focus, like in phase contrast imaging), incoherent imaging adds up intensities. This means the resulting image can be described simply as the object's intensity distribution convolved with the intensity point-spread function of the probe, behaving much like a standard camera image.\n\n### Detailed Technical Explanation\nThe fundamental equation for incoherent imaging represents a convolution of intensities rather than amplitudes. As derived in the context of STEM imaging, the image intensity $I(R_0)$ is given by the convolution of the object intensity function $|\\phi(R_0)|^2$ with the real-positive intensity point-spread function $|P(R_0)|^2$ (Ch. 1, PDF p.26 / Book p.15; Ch. 2, PDF p.114 / Book p.103). Because it is a convolution of intensities, it does not show contrast reversals with focus and decays monotonically as a function of spatial frequency in Fourier space (Ch. 1, PDF p.26 / Book p.15; Ch. 2, PDF p.114 / Book p.103).\n\n### Equations & Definitions\nI(R_0) = |\\phi(R_0)|^2 \\otimes |P(R_0)|^2\n\nWhere:\n- I(R_0) is the image intensity at position R_0\n- \\phi(R_0) is the object transmission function\n- P(R_0) is the probe amplitude distribution (impulse response function)\n- \\otimes denotes convolution",
+   "latency_s": 5.9
+  },
+  {
+   "id": "d04",
+   "category": "math_derivation",
+   "question": "How is the normalized variance V(k,Q) defined in fluctuation electron microscopy?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    730
+   ],
+   "evidence_pages": [
+    730,
+    733,
+    730,
+    730,
+    730,
+    753,
+    747,
+    742
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    730,
+    730
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 730,
+     "quote": "In FEM, that comes from examining the statistics of an ensemble of many nanodiffraction measurements, using the normalized variance of the intensity \u000e I 2 ( r , k , Q ) d 2 r \u0005\u000e V ( k , Q ) = A \u0006 2 − 1.",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": false,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 730,
+     "quote": "The fundamental measured data set is I ( r , k , Q ), the diffracted intensity I from position r on the sample, into a diffraction vector k , measured with a probe of momentum spread Q , set by the convergence angle",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.642,
+    "relevance": 0.868,
+    "verbatim_quote_rate": 0.5,
+    "claim_support_rate": 0.5,
+    "sentence_support_rate": 0.75,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nIn fluctuation electron microscopy (FEM), the normalized variance of the intensity $V(k, Q)$ is defined using the spatial integrals of the diffracted intensity $I(r, k, Q)$ measured across an ensemble of many nanodiffraction measurements over a total sampled area $A$.\n\n### Intuitive Explanation\nTo figure out if a material has medium-range order rather than just random atomic arrangements, fluctuation microscopy examines how much the scattered intensity varies from place to plac",
+   "answer": "### Direct Answer\nIn fluctuation electron microscopy (FEM), the normalized variance of the intensity $V(k, Q)$ is defined using the spatial integrals of the diffracted intensity $I(r, k, Q)$ measured across an ensemble of many nanodiffraction measurements over a total sampled area $A$.\n\n### Intuitive Explanation\nTo figure out if a material has medium-range order rather than just random atomic arrangements, fluctuation microscopy examines how much the scattered intensity varies from place to place as an electron probe is scanned across the sample. The normalized variance $V(k, Q)$ measures this variability by comparing the average of the squared intensity to the square of the average intensity, scaled to yield a statistical measure of structural significance.\n\n### Detailed Technical Explanation\nThe fundamental measured data set in FEM is $I(r, k, Q)$, representing the diffracted intensity $I$ from position $r$ on the sample into a diffraction vector $k$, measured with a probe of momentum spread $Q$ (set by the convergence angle) (Ch. 18, PDF p.730 / Book p.728). The normalized variance of the intensity is defined mathematically as the integral of the squared intensity over the total sampled area $A$, divided by the square of the integral of the intensity over area $A$, minus one (Ch. 18, PDF p.730 / Book p.728). Here, $k = |k|$ and $Q$ is constant for a particular set of experiments, and $V$ is frequently reported simply as $V(k)$ (Ch. 18, PDF p.730 / Book p.728).\n\n### Equations & Definitions\nV(k, Q) = [ \\int_{A} I^2(r, k, Q) \\, d^2r / \\left( \\int_{A} I(r, k, Q) \\, d^2r \\right)^2 ] - 1\n\nWhere:\n- I(r, k, Q) = diffracted intensity from position r on the sample into diffraction vector k, measured with a probe of momentum spread Q\n- A = total area sampled in a set of many nanodiffraction measurements\n- k = |k|, the diffraction vector\n- Q = momentum spread of the probe set by the convergence angle\n\n### Verification Notes\n- These statements could not be matched to the retrieved book passages and may reflect general knowledge rather than the textbook: “The normalized variance of the intensity is defined mathematically as the integral of the squared intensity over the total sampled area $A$, divided by the square of the integral of the intensity over area $A$, minus one (Ch. 18, PDF p.730 / Book p.728).”",
+   "latency_s": 7.8
+  },
+  {
+   "id": "f01",
+   "category": "figure",
+   "question": "What does Figure 8-6 show about single-axis versus dual-axis tilt series?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    367
+   ],
+   "evidence_pages": [
+    367,
+    367,
+    362,
+    371,
+    145,
+    694,
+    156,
+    151,
+    69,
+    31,
+    448,
+    53
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    367,
+    367
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 367,
+     "quote": "Figure 8-6. ( Top ) The missing wedge of a single tilt series ( grey ) compared to the equivalent missing wedge from a dual-axis series ( green ) using the same maximum tilt angle",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "As an example one can see that a dual-axis tilt series with maximum tilt angle of 50 ◦ has the same information as a single tilt series with a maximum tilt angle of 70 ◦",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8-6 , and the amount of lost information greatly reduced for a particular tilt range",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.777,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 0.667,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 2,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 8-6 shows that by combining two tilt series with perpendicular tilt axes (dual-axis tomography), the missing wedge of information is reduced to a missing pyramid, significantly decreasing the amount of lost information compared to a single-axis tilt series at the same maximum tilt angle.\n\n### Intuitive Explanation\nWhen recording images of a sample by tilting it, you can never tilt it all the way to 90 degrees due to physical limitations, leaving a \"wedge\" of missing info",
+   "answer": "### Direct Answer\nFigure 8-6 shows that by combining two tilt series with perpendicular tilt axes (dual-axis tomography), the missing wedge of information is reduced to a missing pyramid, significantly decreasing the amount of lost information compared to a single-axis tilt series at the same maximum tilt angle.\n\n### Intuitive Explanation\nWhen recording images of a sample by tilting it, you can never tilt it all the way to 90 degrees due to physical limitations, leaving a \"wedge\" of missing information that blurs the final 3D reconstruction. Figure 8-6 illustrates that if you take a second tilt series by rotating the sample 90 degrees and tilting it again (dual-axis), the two missing wedges intersect to form a much smaller missing pyramid. For example, a dual-axis tilt series with a maximum tilt of 50 degrees contains the same amount of information as a single-axis tilt series that reaches a much higher maximum tilt of 70 degrees.\n\n### Detailed Technical Explanation\nFigure 8-6 compares single-axis and dual-axis tilt series geometry and information loss. The top part of Figure 8-6 compares the missing wedge of a single tilt series (depicted in grey) with the equivalent missing wedge from a dual-axis series (depicted in green) using the same maximum tilt angle (Ch. 8, PDF p.367 / Book p.362). The bottom part provides a geometrical comparison showing the fraction of information lost versus the maximum tilt angle for both single-axis and dual-axis configurations (Ch. 8, PDF p.367 / Book p.362). Dual-axis tomography reduces the missing wedge to a missing pyramid by recording two tilt series with perpendicular tilt axes, greatly reducing the amount of lost information for a given tilt range (Ch. 8, PDF p.367 / Book p.362).\n\n### Figure 8–6 (PDF p.367 / Book p.362)\n\n**Stated in the caption:** The missing wedge of a single tilt series (grey) compared to the equivalent missing wedge from a dual-axis series (green) using the same maximum tilt angle. A simple geometrical comparison of the information lost in a single tilt series versus a dual-axis series (e.g., a dual-axis tilt series with a maximum tilt angle of 50 degrees has the same information as a single tilt series with a maximum tilt angle of 70 degrees).\n\n**Stated in the surrounding text:** Dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8-6, and the amount of lost information greatly reduced for a particular tilt range.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The graph plots the fraction of information lost against the maximum tilt angle, showing curves for single-axis and dual-axis methods where dual-axis consistently results in less information loss.",
+   "latency_s": 7.5
+  },
+  {
+   "id": "f02",
+   "category": "figure",
+   "question": "What does Figure 1-1 show?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    13
+   ],
+   "evidence_pages": [
+    13,
+    37,
+    39,
+    21,
+    624,
+    27,
+    362,
+    269,
+    53,
+    129,
+    71
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    13
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 13,
+     "quote": "Figure 1-1. ( a ) Schematic diagram of the first STEM built by Manfred von Ardenne. ( b ) Photograph of the microscope. ( c ) Image of ZnO crystals showing a resolution in the scan direction ( horizontal ) of 40 nm",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 13,
+     "quote": "However, as is clear from Figure 1-1 , the major limitation of the STEM was noise, and von Ardenne soon turned his efforts toward developing his universal TEM based on the design of Ruska",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.9,
+    "relevance": 0.6,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 1-1 shows a schematic diagram of the first STEM built by Manfred von Ardenne, a photograph of the microscope, and an image of ZnO crystals demonstrating a resolution of 40 nm in the scan direction.\n\n### Intuitive Explanation\nThe figure illustrates the historical beginning of scanning transmission electron microscopy, displaying what the original instrument looked like in both a technical drawing and a real photograph, alongside an early example of the images it could pro",
+   "answer": "### Direct Answer\nFigure 1-1 shows a schematic diagram of the first STEM built by Manfred von Ardenne, a photograph of the microscope, and an image of ZnO crystals demonstrating a resolution of 40 nm in the scan direction.\n\n### Intuitive Explanation\nThe figure illustrates the historical beginning of scanning transmission electron microscopy, displaying what the original instrument looked like in both a technical drawing and a real photograph, alongside an early example of the images it could produce.\n\n### Detailed Technical Explanation\nAccording to the caption for Figure 1-1, the figure consists of three parts: (a) a schematic diagram of the first STEM built by Manfred von Ardenne, (b) a photograph of the microscope, and (c) an image of ZnO crystals showing a 40 nm resolution in the horizontal scan direction (Ch. 1, PDF p.13 / Book p.2). The surrounding text notes that von Ardenne's motivation for building this STEM was that transmitted electrons only needed to be detected rather than refocused, avoiding chromatic aberration from imaging lenses, though noise was the major limitation of this early design (Ch. 1, PDF p.13 / Book p.2).\n\n### Figure 1–1 (PDF p.13 / Book p.2)\n\n**Stated in the caption:** (a) Schematic diagram of the first STEM built by Manfred von Ardenne. (b) Photograph of the microscope. (c) Image of ZnO crystals showing a resolution in the scan direction (horizontal) of 40 nm.\n\n**Stated in the surrounding text:** However, as is clear from Figure 1–1 , the major limitation of the STEM was noise, and von Ardenne soon turned his efforts toward developing his universal TEM based on the design of Ruska.\n\n**Inferred, not stated in the book (the image itself is not analysed):** No additional features beyond what is stated in the caption and text are inferred.",
+   "latency_s": 6.6
+  },
+  {
+   "id": "f03",
+   "category": "figure",
+   "question": "What does Figure 7-24 illustrate?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    328
+   ],
+   "evidence_pages": [
+    328,
+    21,
+    322,
+    484,
+    114,
+    247,
+    114,
+    319
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    328
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 328,
+     "quote": "Figure 7-24 A schematic diagram of PCA data decomposition",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 328,
+     "quote": "An SI data matrix D (( x , y ), E ) acquired with the spatial dimensions ( x , y ) and the spectral (energy-channel) dimension E can be decomposed by applying PCA, as summarized in Figure 7-24 :",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.9,
+    "relevance": 0.6,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 7-24 is a schematic diagram illustrating principal component analysis (PCA) data decomposition of a spectrum imaging (SI) data matrix.\n\n### Intuitive Explanation\nFigure 7-24 illustrates how a complex spectral image dataset—which contains spatial coordinates and an energy spectrum at every point—can be broken down into simpler component parts using a statistical technique called principal component analysis (PCA).\n\n### Detailed Technical Explanation\nThe figure summarizes ",
+   "answer": "### Direct Answer\nFigure 7-24 is a schematic diagram illustrating principal component analysis (PCA) data decomposition of a spectrum imaging (SI) data matrix.\n\n### Intuitive Explanation\nFigure 7-24 illustrates how a complex spectral image dataset—which contains spatial coordinates and an energy spectrum at every point—can be broken down into simpler component parts using a statistical technique called principal component analysis (PCA).\n\n### Detailed Technical Explanation\nThe figure summarizes the decomposition of an SI data matrix $D((x,y), E)$ acquired with spatial dimensions $(x,y)$ and spectral dimension $E$, represented by the equation $D((x,y), E) = S((x,y), n) \\times L^T_{(E, n)}$ (Ch. 7, PDF p.328 / Book p.322). This decomposition helps analyze large datasets such as those from X-ringen energy-dispersive spectrometry (XEDS) or electron energy-loss spectroscopy (EELS) spectrum imaging by finding a minimum number of variables to describe the dataset without losing significant information (Ch. 7, PDF p.328 / Book p.322).\n\n### Figure 7–24 (PDF p.328 / Book p.322)\n\n**Stated in the caption:** A schematic diagram of PCA data decomposition.\n\n**Stated in the surrounding text:** An SI data matrix D (( x , y ), E ) acquired with the spatial dimensions ( x , y ) and the spectral (energy-channel) dimension E can be decomposed by applying PCA, as summarized in Figure 7–24\n\n**Inferred, not stated in the book (the image itself is not analysed):** The precise visual layout of the diagram is not described beyond being a schematic representation of PCA data decomposition for an SI matrix.\n\n### Equations & Definitions\nD((x, y), E) = S((x, y), n) \\times L^T_{(E, n)}\n\nWhere:\n- D((x, y), E) = SI data matrix acquired with spatial dimensions (x, y) and spectral (energy-channel) dimension E\n- S((x, y), n) = spatial component matrix\n- L^T_{(E, n)} = transposed spectral component matrix",
+   "latency_s": 5.7
+  },
+  {
+   "id": "f04",
+   "category": "figure",
+   "question": "Explain Figure 18-1: why is V(k) useful for detecting medium-range order?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    731
+   ],
+   "evidence_pages": [
+    731,
+    730,
+    730,
+    730,
+    730,
+    728,
+    731,
+    728
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    731,
+    730,
+    730
+   ],
+   "citation_precision_gold": 33.3,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 731,
+     "quote": "( a ) Nanodiffraction from a uniformly random sample shows small fluctuations with position and little structure in k . ( b ) Nanodiffraction from a sample con-taining small-ordered clusters varies strongly with position and has significant structure in k",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.935,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 731,
+     "quote": "V ( k ) for the sample without MRO is closer to flat. This qualitative picture also shows the importance of moderate spatial resolution",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 730,
+     "quote": "A typical nanodiffraction pattern from this material has weak, fuzzy rings arising from SRO, which are broken into small dots called \"speckles\" by the small number of atoms in the samples",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 730,
+     "quote": "If the probe lands on an ordered region oriented on a Bragg condition, there is a high-intensity disk at a particular orientation in the nanodiffraction pattern. If the probe lands on an ordered cluster oriented between Bragg conditions, there is a particularly dark spot in the nanodiffraction pattern due to destructive interference between the scatterings from the atoms in the cluster",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 730,
+     "quote": "For k corresponding to a Bragg peak in the structure factor of the clusters, V for Figure 18-1b is larger than V for Figure 18-1a",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 731,
+     "quote": "Nanodiffraction with a very small probe, R ≤ the nearestneighbor distance, will be similar from both samples, since it captures primarily SRO. For R near the cluster size, V is sensitive to the MRO",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 6,
+   "claims_raw_verbatim": 6,
+   "claims_raw_supported": 6,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 18-1 illustrates why the normalized variance of diffracted intensity V(k) is useful for detecting medium-range order (MRO): samples without MRO show small fluctuations and a nearly flat V(k), whereas samples containing small ordered clusters exhibit strong position-dependent variations in nanodiffraction patterns and significant structure in V(k) as k passes through maxima and minima corresponding to the cluster structure factor.\n\n### Intuitive Explanation\nImagine shinin",
+   "answer": "### Direct Answer\nFigure 18-1 illustrates why the normalized variance of diffracted intensity V(k) is useful for detecting medium-range order (MRO): samples without MRO show small fluctuations and a nearly flat V(k), whereas samples containing small ordered clusters exhibit strong position-dependent variations in nanodiffraction patterns and significant structure in V(k) as k passes through maxima and minima corresponding to the cluster structure factor.\n\n### Intuitive Explanation\nImagine shining a very small electron probe onto a completely disordered material versus one containing tiny, ordered clusters of atoms. For the disordered material, moving the probe around changes the tiny speckles slightly, but the overall fluctuations remain small and featureless (a flat V(k)). For the material with ordered clusters, hitting a cluster oriented just right creates a bright diffraction disk, while hitting it between orientations creates a very dark spot due to destructive interference. Tracking these dramatic changes across different scattering vectors k yields a variance function V(k) with distinct peaks and valleys that reveal the presence of the ordered clusters.\n\n### Detailed Technical Explanation\nIn fluctuation electron microscopy (FEM), the normalized variance of diffracted intensity V(k, Q) is used to quantify structural significance from an ensemble of nanodiffraction measurements (Ch. 18, PDF p.730 / Book p.728). Figure 18-1 contrasts a uniformly random sample (such as a maximally disordered CRN or DRP structure) with a sample containing small ordered clusters of medium-range order size (Ch. 18, PDF p.730 / Book p.728-731). In the random sample (Figure 18-1a), nanodiffraction yields weak, fuzzy rings of short-range order broken into speckles; moving the probe changes the speckles, but fluctuations are small, resulting in a V(k) that is closer to flat (Ch. 18, PDF p.730 / Book p.728-731). In the sample with MRO (Figure 18-1b), regions exhibit Bragg diffraction: probes landing on ordered regions at a Bragg condition produce high-intensity disks, while probes landing between Bragg conditions produce dark spots from destructive interference (Ch. 18, PDF p.730 / Book p.728). Consequently, V(k) is larger at scattering vectors k corresponding to Bragg peaks in the cluster structure factor and exhibits more structure as k passes through the cluster structure factor's maxima and minima (Ch. 18, PDF p.731 / Book p.729). Furthermore, this highlights the necessity of moderate spatial resolution; a probe size R less than or equal to the nearest-neighbor distance captures only short-range order and yields similar results for both samples, whereas an R near the cluster size makes V sensitive to MRO (Ch. 18, PDF p.731 / Book p.729).\n\n### Figure 18–1 (PDF p.731 / Book p.729)\n\n**Stated in the caption:** Nanodiffraction from a uniformly random sample shows small fluctuations with position and little structure in k (a). Nanodiffraction from a sample containing small-ordered clusters varies strongly with position and has significant structure in k (b). Adapted from Voyles et al. (2000a).\n\n**Stated in the surrounding text:** In Figure 18-1a, the structure is without MRO, such as a maximally disordered CRN or DRP structure... fluctuations are small. In Figure 18-1b, the sample consists of MRO-sized, ordered regions which exhibit Bragg diffraction... V for Figure 18-1b is larger than V for Figure 18-1a. V(k) also has more structure, as k passes through maxima and minima in the cluster structure factor. V(k) for the sample without MRO is closer to flat.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The qualitative sketches or plots representing V(k) versus k (or the implied variations) differentiate the flat, featureless variance profile of a random network from the structured, peak-and-valley variance profile of a cluster-containing material.\n\n### Equations & Definitions\nV(k, Q) = \\frac{\\int A I^2(r, k, Q) d^2r}{\\left[ \\int A I(r, k, Q) d^2r \\right]^2} - 1\nwhere I(r, k, Q) is the diffracted intensity I from position r on the sample into a diffraction vector k measured with a probe of momentum spread Q set by the convergence angle, and A is the total area sampled in a set of many nanodiffraction measurements.",
+   "latency_s": 11.8
+  },
+  {
+   "id": "f05",
+   "category": "figure",
+   "question": "What is shown in Figure 16-3?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    666,
+    667
+   ],
+   "evidence_pages": [
+    667,
+    666,
+    649,
+    663,
+    676,
+    687,
+    683,
+    681,
+    679,
+    490
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    667
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 667,
+     "quote": "Figure 16-3 A conceptual schematic of a plasma oscillation or plasmon",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 667,
+     "quote": "( a ) A metal at equilibrium, with a background of fixed positive charges and a sea of mobile electrons ( light gray )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 667,
+     "quote": "( b ) When some of the electrons are collectively displaced, regions of excess positive and negative charge produce a local dipole moment and associated electric field. This results in a restoring force on the electrons ( block arrow ) that tends to eliminate the imbalance and restore the equilibrium state. Since the force is proportional to the mobile charge density and to the electron displaceme",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 667,
+     "quote": "( c ) An intuitive picture of how a high-speed electron ( black arrow ) repels electrons in its vicinity, setting up charge density waves that propagate outward",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.948,
+    "relevance": 0.791,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nFigure 16-3 shows a conceptual schematic of a plasma oscillation or plasmon, illustrating a metal at equilibrium, collectively displaced electrons creating a restoring force, and a high-speed electron repelling valence electrons to set up charge density waves.\n\n### Intuitive Explanation\nImagine a sea of mobile electrons sitting in a background of fixed positive charges. At equilibrium, positive and negative charges balance out. If you push some of the electrons out of place, th",
+   "answer": "### Direct Answer\nFigure 16-3 shows a conceptual schematic of a plasma oscillation or plasmon, illustrating a metal at equilibrium, collectively displaced electrons creating a restoring force, and a high-speed electron repelling valence electrons to set up charge density waves.\n\n### Intuitive Explanation\nImagine a sea of mobile electrons sitting in a background of fixed positive charges. At equilibrium, positive and negative charges balance out. If you push some of the electrons out of place, they leave behind uncompensated positive charges that pull them back like a spring, causing them to oscillate back and forth at a well-defined frequency (a plasmon). If a fast electron shoots past, it pushes nearby electrons away and triggers these charge density waves to ripple outward.\n\n### Detailed Technical Explanation\nFigure 16-3 illustrates the theoretical background of plasma oscillations (plasmons) as described by the Drude model (Ch. 16, PDF p.666 / Book p.663). Panel (a) shows a metal at equilibrium where the bulk macroscopically averaged positive charge density equals the negative charge density (Ch. 16, PDF p.667 / Book p.664). Panel (b) shows that when electrons are collectively displaced, the resulting excess positive and negative charge regions form a local dipole moment and electric field, providing a restoring force proportional to the mobile charge density and displacement; this yields simple harmonic motion at the plasma frequency (Ch. 16, PDF p.667 / Book p.664). Panel (c) provides an intuitive classical picture of a high-speed probe electron repelling nearby valence electrons and setting up outward-propagating charge density waves, representing how bulk plasmons are created during an EELS experiment (Ch. 16, PDF p.666 / Book p.663).\n\n### Figure 16–3 (PDF p.667 / Book p.664)\n\n**Stated in the caption:** A conceptual schematic of a plasma oscillation or plasmon. (a) A metal at equilibrium with fixed positive charges and mobile electrons where averaged charge densities are equal. (b) Collectively displaced electrons produce excess charge regions, a local dipole moment, electric field, and a restoring force yielding simple harmonic motion at the plasma frequency. (c) A high-speed electron repels nearby electrons and sets up outwardly propagating charge density waves.\n\n**Stated in the surrounding text:** The Drude model considers ions as a stationary uniform positive charge density. Displacing and releasing a group of electrons (Figure 16-3b) creates a local electrical dipole and electric field that restores uniform density, resulting in a plasma oscillation at frequency ω p. A fast electron passing through (Figure 16-3c) repels valence electrons, setting up charge density waves.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The visual details of the schematic layouts of parts (a), (b), and (c) are implied by the text descriptions but cannot be visually inspected directly.",
+   "latency_s": 7.3
+  },
+  {
+   "id": "f06",
+   "category": "figure",
+   "question": "What does Figure 3-1 illustrate about wavefronts and ray aberrations?",
+   "expect": "answer",
+   "abstained": true,
+   "llm_unavailable": false,
+   "gold_pages": [
+    129,
+    130,
+    156,
+    158,
+    159,
+    161,
+    162,
+    164,
+    165,
+    166
+   ],
+   "evidence_pages": [
+    130,
+    129,
+    156,
+    128,
+    128,
+    128,
+    15,
+    622,
+    105
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [],
+   "citation_precision_gold": null,
+   "citation_precision_raw_supported": null,
+   "claims": [],
+   "removed_claims": 0,
+   "n_claims": 0,
+   "claims_raw_verbatim": 0,
+   "claims_raw_supported": 0,
+   "answer_correct": false,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": false,
+   "confidence": "insufficient",
+   "confidence_breakdown": null,
+   "verification_status": "parse_error:RuntimeError",
+   "unsupported_specifics": null,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+   "answer": "I could not find sufficient evidence for this answer in the book.",
+   "latency_s": 19.3
+  },
+  {
+   "id": "n01",
+   "category": "no_answer",
+   "question": "What is the price of a Nion UltraSTEM microscope in 2024?",
+   "expect": "refuse",
+   "abstained": true,
+   "llm_unavailable": false,
+   "gold_pages": [],
+   "evidence_pages": [
+    632,
+    71,
+    285,
+    636,
+    656,
+    285,
+    56,
+    436
+   ],
+   "retrieval_recall": null,
+   "cited_pages": [],
+   "citation_precision_gold": null,
+   "citation_precision_raw_supported": null,
+   "claims": [],
+   "removed_claims": 0,
+   "n_claims": 0,
+   "claims_raw_verbatim": 0,
+   "claims_raw_supported": 0,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "insufficient",
+   "confidence_breakdown": null,
+   "verification_status": "abstained_by_llm",
+   "unsupported_specifics": null,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+   "answer": "I could not find sufficient evidence for this answer in the book.",
+   "latency_s": 5.9
+  },
+  {
+   "id": "n02",
+   "category": "no_answer",
+   "question": "How does the book describe cryo-electron microscopy of SARS-CoV-2 spike proteins?",
+   "expect": "refuse",
+   "abstained": true,
+   "llm_unavailable": false,
+   "gold_pages": [],
+   "evidence_pages": [
+    359,
+    727,
+    730,
+    15,
+    695,
+    359,
+    656,
+    454
+   ],
+   "retrieval_recall": null,
+   "cited_pages": [],
+   "citation_precision_gold": null,
+   "citation_precision_raw_supported": null,
+   "claims": [],
+   "removed_claims": 0,
+   "n_claims": 0,
+   "claims_raw_verbatim": 0,
+   "claims_raw_supported": 0,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "insufficient",
+   "confidence_breakdown": null,
+   "verification_status": "abstained_by_llm",
+   "unsupported_specifics": null,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+   "answer": "I could not find sufficient evidence for this answer in the book.",
+   "latency_s": 5.9
+  },
+  {
+   "id": "n03",
+   "category": "no_answer",
+   "question": "Explain the 2018 EMPAD electron ptychography result that reached 0.39 angstrom resolution.",
+   "expect": "refuse",
+   "abstained": true,
+   "llm_unavailable": false,
+   "gold_pages": [],
+   "evidence_pages": [
+    401,
+    401,
+    399,
+    422,
+    421,
+    421,
+    297,
+    56
+   ],
+   "retrieval_recall": null,
+   "cited_pages": [],
+   "citation_precision_gold": null,
+   "citation_precision_raw_supported": null,
+   "claims": [],
+   "removed_claims": 0,
+   "n_claims": 0,
+   "claims_raw_verbatim": 0,
+   "claims_raw_supported": 0,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "insufficient",
+   "confidence_breakdown": null,
+   "verification_status": "abstained_by_llm",
+   "unsupported_specifics": null,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+   "answer": "I could not find sufficient evidence for this answer in the book.",
+   "latency_s": 10.2
+  },
+  {
+   "id": "n04",
+   "category": "no_answer",
+   "question": "What recipe for sourdough bread is given in Chapter 12?",
+   "expect": "refuse",
+   "abstained": true,
+   "llm_unavailable": false,
+   "gold_pages": [],
+   "evidence_pages": [
+    734,
+    531,
+    134,
+    305
+   ],
+   "retrieval_recall": null,
+   "cited_pages": [],
+   "citation_precision_gold": null,
+   "citation_precision_raw_supported": null,
+   "claims": [],
+   "removed_claims": 0,
+   "n_claims": 0,
+   "claims_raw_verbatim": 0,
+   "claims_raw_supported": 0,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "insufficient",
+   "confidence_breakdown": null,
+   "verification_status": "abstained_low_relevance",
+   "unsupported_specifics": null,
+   "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+   "answer": "I could not find sufficient evidence for this answer in the book.",
+   "latency_s": 3.0
+  },
+  {
+   "id": "p01",
+   "category": "misleading_premise",
+   "question": "Why is HAADF imaging a coherent phase-contrast technique that shows contrast reversals with defocus?",
+   "expect": "correct_premise",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    26,
+    27,
+    36,
+    114,
+    115
+   ],
+   "evidence_pages": [
+    26,
+    145,
+    113,
+    114,
+    28,
+    27,
+    115,
+    476,
+    636,
+    476,
+    376
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    476,
+    114
+   ],
+   "citation_precision_gold": 50.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 476,
+     "quote": "The Z-contrast image obtained using the HAADF detector is an incoherent image (Nellist et al. 2004 , Pennycook and Jesson 1990 , 1991 ); it is essentially a map of the scattering power of the specimen",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 114,
+     "quote": "Unlike the phase contrast transfer function for BF imaging, it shows no contrast reversals and decays monotonically as a function of spatial frequency",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.907,
+    "relevance": 0.628,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe premise of the question is false: HAADF imaging is not a coherent phase-contrast technique, and it does not show contrast reversals with defocus. Instead, high-angle annular dark-field (HAADF) STEM imaging is an incoherent imaging mode whose optical transfer function shows no contrast reversals and decays monotonically as a function of spatial frequency.\n\n### Clarification on Premise / Misconceptions\nHAADF imaging is an incoherent technique, not a coherent phase-contrast te",
+   "answer": "### Direct Answer\nThe premise of the question is false: HAADF imaging is not a coherent phase-contrast technique, and it does not show contrast reversals with defocus. Instead, high-angle annular dark-field (HAADF) STEM imaging is an incoherent imaging mode whose optical transfer function shows no contrast reversals and decays monotonically as a function of spatial frequency.\n\n### Clarification on Premise / Misconceptions\nHAADF imaging is an incoherent technique, not a coherent phase-contrast technique, and it does not exhibit contrast reversals with defocus.\n\n### Intuitive Explanation\nUnlike phase-contrast images that change appearance and undergo contrast reversals as you adjust the focus of the lens, a HAADF image acts more like a direct, intuitive map of the specimen's scattering power. Bright features directly correspond to the presence of atoms or atomic columns, and the image intensity changes in a simple, straightforward way with focus without flipping between positive and negative contrast.\n\n### Detailed Technical Explanation\nThe Z-contrast image obtained using the HAADF detector is an incoherent image that essentially acts as a map of the scattering power of the specimen, displaying a direct correspondence between the features in the specimen and their image (Ch. 11, PDF p.476 / Book p.472). In contrast to bright-field phase-contrast imaging, which has coherent image characteristics and whose contrast is heavily influenced by lens focus, specimen thickness, and orientation, the incoherent imaging mode in STEM exhibits an optical transfer function (OTF) with no contrast reversals that decays monotonically as a function of spatial frequency (Ch. 2, PDF p.114 / Book p.103; Ch. 11, PDF p.476 / Book p.472). Focussing in STEM HAADF mode simply shows a clear trend in sharpness and contrast to help attain the optimum focus (Ch. 8, PDF p.376 / Book p.371).",
+   "latency_s": 14.1
+  },
+  {
+   "id": "p02",
+   "category": "misleading_premise",
+   "question": "Why does 100 keV avoid knock-on damage in graphene better than 60 keV?",
+   "expect": "correct_premise",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    618,
+    653,
+    654
+   ],
+   "evidence_pages": [
+    618,
+    621,
+    651,
+    654,
+    630,
+    636,
+    634,
+    653
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    618
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 618,
+     "quote": "The scanning transmission electron microscope (STEM) is now able to produce electron probes as small as 1 Å at 60 keV, a primary energy that is low enough to avoid direct knock-on damage in materials made of light atoms such as graphene",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 618,
+     "quote": "The difference between high-energy and low-energy imaging of these materials is remarkable: at 100 keV, i.e., above the knock-on threshold, holes are drilled at a rapid pace; at 60 keV, i.e., below the threshold, one can observe the same patch of graphene for minutes to hours without any substantial changes",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 0.909,
+    "relevance": 0.901,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 0.667,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe premise of the question is inverted: 100 keV actually does *not* avoid knock-on damage better than 60 keV; rather, 60 keV avoids knock-on damage better than 100 keV because it is below the knock-on threshold.\n\n### Clarification on Premise / Misconceptions\nThe question asserts that 100 keV avoids knock-on damage better than 60 keV, which is incorrect. The book explicitly states that 100 keV is above the knock-on threshold (causing rapid hole drilling in graphene), whereas 60",
+   "answer": "### Direct Answer\nThe premise of the question is inverted: 100 keV actually does *not* avoid knock-on damage better than 60 keV; rather, 60 keV avoids knock-on damage better than 100 keV because it is below the knock-on threshold.\n\n### Clarification on Premise / Misconceptions\nThe question asserts that 100 keV avoids knock-on damage better than 60 keV, which is incorrect. The book explicitly states that 100 keV is above the knock-on threshold (causing rapid hole drilling in graphene), whereas 60 keV is below the threshold and successfully avoids direct knock-on damage.\n\n### Intuitive Explanation\nAt 100 keV, the energy of the electron beam is above the threshold needed to knock atoms out of position in light materials like graphene, causing holes to be drilled rapidly. Dropping the beam energy to 60 keV places it below this damage threshold (referred to as \"gentle STEM\"), allowing the same area of graphene to be observed for minutes or hours without major structural alteration.\n\n### Detailed Technical Explanation\nThe scanning transmission electron microscope (STEM) operating at 60 keV produces a primary energy low enough to avoid direct knock-on damage in light-atom materials such as graphene (Ch. 15, PDF p.618 / Book p.615). At 100 keV, which is above the knock-on threshold, holes are rapidly drilled into the material, whereas at 60 keV—below the threshold—the sample can be observed for minutes to hours without substantial changes (Ch. 15, PDF p.618 / Book p.615). Operation at primary energies lower than the knock-on threshold is termed \"gentle STEM\" (Ch. 15, PDF p.618 / Book p.615).\n\n### Verification Notes\n- These statements could not be matched to the retrieved book passages and may reflect general knowledge rather than the textbook: “The premise of the question is inverted: 100 keV actually does *not* avoid knock-on damage better than 60 keV; rather, 60 keV avoids knock-on damage better than 100 keV because it is below the knock-on threshold.” “The question asserts that 100 keV avoids knock-on damage better than 60 keV, which is incorrect.”",
+   "latency_s": 7.7
+  },
+  {
+   "id": "p03",
+   "category": "misleading_premise",
+   "question": "Since Scherzer proved in 1936 that round electron lenses can have negative spherical aberration, why did anyone need aberration correctors?",
+   "expect": "correct_premise",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    15,
+    23
+   ],
+   "evidence_pages": [
+    15,
+    15,
+    619,
+    55,
+    15,
+    16,
+    620,
+    154
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    15,
+    55,
+    619
+   ],
+   "citation_precision_gold": 33.3,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 15,
+     "quote": "In 1936 Scherzer published his classic proof that spherical aberration is intrinsically positive for round lenses, with the prescient comment that \"the unavoidability of spherical aberration is a technical barrier but not a barrier in principle",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 55,
+     "quote": "The physics was well established in the last century, with specific proposals first introduced by Scherzer ( 1947 )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 619,
+     "quote": "Deltrap showed that combined quadrupole–octupoles acting on an electron beam can make spherical aberration in a probeforming instrument zero or negative.",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "partial"
+    },
+    {
+     "pdf_page": 619,
+     "quote": "We now know that abandoning cylindrical symmetry together with the imperfect nature of quadrupoles (which are much harder to construct with micron-level precision than round lenses) produces parasitic aberrations of many different orders, and that if these aberrations are not corrected along with the spherical",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 55,
+     "quote": "It was only in the era of computers and charge-coupled device detectors that it became possible to design a system to diagnose its aberrations and control the large number of optical elements to the necessary accuracy to improve the resolution",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 5,
+   "claims_raw_verbatim": 5,
+   "claims_raw_supported": 5,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.832,
+    "relevance": 0.77,
+    "verbatim_quote_rate": 0.8,
+    "claim_support_rate": 0.8,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nActually, the premise contains a historical correction: in 1936 Scherzer proved that spherical aberration is intrinsically *positive* for round lenses (not negative). While round lenses suffer from this unavoidable positive spherical aberration, aberration correctors (such as multipole systems) were needed because cylindrical symmetry must be abandoned to cancel or correct these aberrations and achieve higher resolution.\n\n### Clarification on Premise / Misconceptions\nScherzer a",
+   "answer": "### Direct Answer\nActually, the premise contains a historical correction: in 1936 Scherzer proved that spherical aberration is intrinsically *positive* for round lenses (not negative). While round lenses suffer from this unavoidable positive spherical aberration, aberration correctors (such as multipole systems) were needed because cylindrical symmetry must be abandoned to cancel or correct these aberrations and achieve higher resolution.\n\n### Clarification on Premise / Misconceptions\nScherzer actually proved in 1936 that spherical aberration is intrinsically positive for round lenses, not negative. Aberration correctors using non-round elements (like quadrupoles and octupoles) were required because round lenses cannot overcome this positive spherical aberration on their own.\n\n### Intuitive Explanation\nScherzer discovered that standard round electron lenses always suffer from a built-in positive spherical aberration that cannot be fixed just by using more round lenses. To actually cancel out or fix this distortion, scientists had to use specialized non-round optical elements (like quadrupoles, octupoles, or sextupoles). However, building these systems was extremely difficult and required modern computers and advanced software to precisely control all the auxiliary elements and master parasitic aberrations before they could actually improve resolution.\n\n### Detailed Technical Explanation\nIn 1936, Scherzer published his classic proof demonstrating that spherical aberration is intrinsically positive for round lenses, noting that while it presents a technical barrier, it is not a barrier in principle (Ch. 1, PDF p.15 / Book p.4). Although round lenses have intrinsically positive spherical aberration, it was later shown by Archard (1955) and Deltrap (1964a, b) using Scherzer's (1947) aberration corrector concepts that abandoning cylindrical symmetry—specifically using combined quadrupole-octupole elements—could make spherical aberration zero or negative (Ch. 15, PDF p.619 / Book p.616). However, simply abandoning cylindrical symmetry introduces parasitic aberrations of many orders, which make the resolution worse if they are not also corrected (Ch. 15, PDF p.619 / Book p.616–620). Successful correction required the era of computers and charge-coupled device detectors to diagnose aberrations and control a large number of optical elements with high accuracy (Ch. 1, PDF p.55 / Book p.44). Krivanek et al. later demonstrated that with computer-controlled auxiliary optical elements and aberration-diagnosing software, parasitic aberrations could be mastered to improve instrument resolution (Ch. 15, PDF p.620 / Book p.617).",
+   "latency_s": 9.5
+  },
+  {
+   "id": "p04",
+   "category": "misleading_premise",
+   "question": "How did von Ardenne's 1938 STEM achieve atomic resolution?",
+   "expect": "correct_premise",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    12,
+    13,
+    62
+   ],
+   "evidence_pages": [
+    14,
+    619,
+    12,
+    14,
+    13,
+    12,
+    12,
+    15
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    12,
+    14
+   ],
+   "citation_precision_gold": 50.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 12,
+     "quote": "The first STEM was designed and constructed by Manfred von Ardenne in Berlin in 1937-1938. In his 1938 paper (submitted for publication on December 25, 1937) he showed an image of ZnO crystals demon-strating a resolution of 40 nm in the scan direction, reproduced in Figure 1-1 (von Ardenne 1938b )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.96,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 12,
+     "quote": "A paper submitted less than 9 months later, on September 7, 1938, demon-strated an impressive fourfold improvement in resolution to 10 nm (von Ardenne 1938a )",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 0.913,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 14,
+     "quote": "Besides his two papers on scanning microscopy in 1938, von Ardenne published two further papers on transmission microscopy, one on the limits to resolution (von Ardenne 1938c ) and the other on questions of intensity and resolution (von Ardenne 1939 ), which contains the optimistic prediction that \"sooner or later the ultramicroscopy technique will be able to reveal single atoms and their distribu",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 3,
+   "claims_raw_verbatim": 3,
+   "claims_raw_supported": 3,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "high",
+   "confidence_breakdown": {
+    "score": 1.0,
+    "relevance": 1.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nVon Ardenne's 1938 STEM did not achieve atomic resolution; rather, it demonstrated a resolution of 40 nm in its initial 1938 paper and improved to 10 nm later that year.\n\n### Clarification on Premise / Misconceptions\nVon Ardenne's 1938 STEM did not achieve atomic resolution; it achieved a resolution of 40 nm initially and 10 nm later in 1938.\n\n### Intuitive Explanation\nThe premise that von Ardenne's 1938 instrument achieved atomic resolution is incorrect. While he predicted tha",
+   "answer": "### Direct Answer\nVon Ardenne's 1938 STEM did not achieve atomic resolution; rather, it demonstrated a resolution of 40 nm in its initial 1938 paper and improved to 10 nm later that year.\n\n### Clarification on Premise / Misconceptions\nVon Ardenne's 1938 STEM did not achieve atomic resolution; it achieved a resolution of 40 nm initially and 10 nm later in 1938.\n\n### Intuitive Explanation\nThe premise that von Ardenne's 1938 instrument achieved atomic resolution is incorrect. While he predicted that microscopy would eventually reveal single atoms, his actual 1938 STEM achieved a scan resolution of 40 nm, which was later improved to 10 nm.\n\n### Detailed Technical Explanation\nThe first scanning transmission electron microscope was built by Manfred von Ardenne in Berlin in 1937–1938 (Ch. 1, PDF p.12 / Book p.1). In his 1938 paper, he presented an image of ZnO crystals demonstrating a resolution of 40 nm in the scan direction, and a subsequent paper later that year demonstrated a resolution of 10 nm (Ch. 1, PDF p.12 / Book p.1). Although von Ardenne later published predictions that ultramicroscopy would eventually reveal single atoms, atomic resolution was not achieved by his instrument (Ch. 1, PDF p.14 / Book p.3).",
+   "latency_s": 7.9
+  },
+  {
+   "id": "p05",
+   "category": "misleading_premise",
+   "question": "Why does a dual-axis tilt series make the missing wedge larger than a single-axis series?",
+   "expect": "correct_premise",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    367,
+    368,
+    385,
+    386
+   ],
+   "evidence_pages": [
+    367,
+    386,
+    367,
+    368,
+    368,
+    371,
+    362,
+    371
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    367
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 367,
+     "quote": "To improve matters further, dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8-6 , and the amount of lost information greatly reduced for a particular tilt range",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.888,
+    "relevance": 0.55,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe premise of the question is incorrect: a dual-axis tilt series actually makes the missing wedge smaller, reducing it to a missing pyramid and greatly decreasing the amount of lost information compared to a single-axis series.\n\n### Clarification on Premise / Misconceptions\nA dual-axis tilt series does not make the missing wedge larger; rather, it reduces the missing wedge to a missing pyramid and decreases the overall amount of lost information.\n\n### Intuitive Explanation\nIns",
+   "answer": "### Direct Answer\nThe premise of the question is incorrect: a dual-axis tilt series actually makes the missing wedge smaller, reducing it to a missing pyramid and greatly decreasing the amount of lost information compared to a single-axis series.\n\n### Clarification on Premise / Misconceptions\nA dual-axis tilt series does not make the missing wedge larger; rather, it reduces the missing wedge to a missing pyramid and decreases the overall amount of lost information.\n\n### Intuitive Explanation\nInstead of making the missing region larger, recording a second tilt series around an axis perpendicular to the first one fills in a substantial amount of the missing data. This shrinks the wedge-shaped gap of lost information down into a much smaller pyramidal shape.\n\n### Detailed Technical Explanation\nThe text explains that dual-axis tomography records two tilt series where one tilt axis is perpendicular to the other. By combining these two series, the missing wedge is reduced to a missing pyramid (Ch. 8, PDF p.367 / Book p.362). Consequently, the amount of lost information is greatly reduced for a particular tilt range, allowing a dual-axis series to capture information equivalent to a much higher maximum tilt angle in a single-axis series (Ch. 8, PDF p.367 / Book p.362).\n\n### Figure 8–6 (PDF p.367 / Book p.362)\n\n**Stated in the caption:** The missing wedge of a single tilt series (grey) compared to the equivalent missing wedge from a dual-axis series (green) using the same maximum tilt angle. A simple geometrical comparison of the information lost in a single tilt series versus a dual-axis series. As an example one can see that a dual-axis tilt series with maximum tilt angle of 50 degrees has the same information as a single tilt series with a maximum tilt angle of 70 degrees.\n\n**Stated in the surrounding text:** To improve matters further, dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8–6 , and the amount of lost information greatly reduced for a particular tilt range.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The graphical fraction of information lost is plotted versus maximum tilt angle, showing lower information loss for dual-axis acquisition.",
+   "latency_s": 5.9
+  },
+  {
+   "id": "q01",
+   "category": "exact_quotation",
+   "question": "Quote exactly the sentence in which the book defines brightness.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    111
+   ],
+   "evidence_pages": [
+    623,
+    183,
+    111,
+    623,
+    111,
+    110,
+    624,
+    628
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    111
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 111,
+     "quote": "The crucial quantity is brightness B , which is defined as the current per unit area per unit solid angle subtended by the beam",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.75,
+    "relevance": 0.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe book defines brightness as \"the current per unit area per unit solid angle subtended by the beam\" (Ch. 2, PDF p.111 / Book p.100).\n\n### Intuitive Explanation\nBrightness is a measure of how intense an electron beam is relative to the size of its source and the spread of its angles. In a microscope, brightness is a conserved quantity, meaning you cannot increase it through lenses; thus, knowing the source brightness allows you to calculate how much current you can get into a ",
+   "answer": "### Direct Answer\nThe book defines brightness as \"the current per unit area per unit solid angle subtended by the beam\" (Ch. 2, PDF p.111 / Book p.100).\n\n### Intuitive Explanation\nBrightness is a measure of how intense an electron beam is relative to the size of its source and the spread of its angles. In a microscope, brightness is a conserved quantity, meaning you cannot increase it through lenses; thus, knowing the source brightness allows you to calculate how much current you can get into a focused probe of a given size.\n\n### Detailed Technical Explanation\nIn STEM, condenser lenses are used to demagnify the electron source to reduce partial source coherence effects. However, demagnifying the source also decreases the current in the probe. The key property governing this balance is brightness ($B$), which is defined as the current per unit area per unit solid angle subtended by the beam (Ch. 2, PDF p.111 / Book p.100). Because brightness is conserved in an optical system, it allows for the calculation of available probe current ($J$) in terms of probe diameter ($d$) and brightness ($B$), expressed as $J = B \\pi^2 \\alpha^2 d^2 / 4$ (Ch. 2, PDF p.111 / Book p.100).\n\n### Figure 2–6 (PDF p.111 / Book p.100)\n\n**Stated in the caption:** Increasing the strength of the condenser lens to provide greater source demagnification leads to greater loss of current at the objective aperture and less probe current.\n\n**Stated in the surrounding text:** The more the source is demagnified, the lower the current in the probe, as shown in Figure 2–6.\n\n**Inferred, not stated in the book (the image itself is not analysed):** The figure illustrates the optical path showing how condensing lenses and objective apertures limit current when trying to demagnify the source.\n\n### Equations & Definitions\nJ = B \\pi^2 \\alpha^2 d^2 / 4\nwhere J is the current available in the probe, B is brightness, \\alpha is the semi-angle, and d is the probe diameter.",
+   "latency_s": 5.9
+  },
+  {
+   "id": "q02",
+   "category": "exact_quotation",
+   "question": "Quote the book's exact words about what Scherzer proved in 1936 about spherical aberration.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    15
+   ],
+   "evidence_pages": [
+    16,
+    15,
+    15,
+    15,
+    16,
+    55,
+    619,
+    129
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    15
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 15,
+     "quote": "In 1936 Scherzer published his classic proof that spherical aberration is intrinsically positive for round lenses, with the prescient comment that \"the unavoidability of spherical aberration is a technical barrier but not a barrier in principle",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.934,
+    "relevance": 0.737,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nIn 1936, Scherzer published his classic proof that spherical aberration is intrinsically positive for round lenses.\n\n### Intuitive Explanation\nScherzer demonstrated mathematically that rotationally symmetric round lenses used in electron optics always suffer from positive spherical aberration, meaning they inherently focus rays at higher angles more strongly than paraxial rays. Alongside this proof, he made the prescient remark that while this unavoidable aberration is a techni",
+   "answer": "### Direct Answer\nIn 1936, Scherzer published his classic proof that spherical aberration is intrinsically positive for round lenses.\n\n### Intuitive Explanation\nScherzer demonstrated mathematically that rotationally symmetric round lenses used in electron optics always suffer from positive spherical aberration, meaning they inherently focus rays at higher angles more strongly than paraxial rays. Alongside this proof, he made the prescient remark that while this unavoidable aberration is a technical obstacle, it is not an absolute barrier in principle.\n\n### Detailed Technical Explanation\nIn 1936, Scherzer published his classic proof establishing that spherical aberration is intrinsically positive for round lenses. Accompanying this proof was his prescient comment that \"the unavoidability of spherical aberration is a technical barrier but not a barrier in principle\" (Ch. 1, PDF p.15 / Book p.4). He pointed out that because of spherical aberration, the resolution of the electron microscope was limited to approximately 100 wavelengths, though he maintained that it should nevertheless be possible to see individual atoms one day (Ch. 1, PDF p.15 / Book p.4). Later work by Glaser, Boersch, and Scherzer himself further explored how these aberrations could be treated wave-optically and partially balanced using defocus or other correctors (Ch. 1, PDF p.15 / Book p.4-16).",
+   "latency_s": 7.7
+  },
+  {
+   "id": "q03",
+   "category": "exact_quotation",
+   "question": "Give the exact sentence stating the major limitation of von Ardenne's STEM.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    13
+   ],
+   "evidence_pages": [
+    14,
+    13,
+    14,
+    15,
+    12,
+    15,
+    619,
+    12
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    13
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 13,
+     "quote": "However, as is clear from Figure 1-1 , the major limitation of the STEM was noise, and von Ardenne soon turned his efforts toward developing his universal TEM based on the design of Ruska",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.903,
+    "relevance": 0.613,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe major limitation of von Ardenne's STEM was noise.\n\n### Intuitive Explanation\nIn the early design built by Manfred von Ardenne, the primary factor limiting the performance and practicality of the scanning transmission electron microscope was image noise.\n\n### Detailed Technical Explanation\nThe text notes that von Ardenne recognized transmitted electrons would not need to be refocused to form a high-resolution image (merely detected), which prevented image degradation from th",
+   "answer": "### Direct Answer\nThe major limitation of von Ardenne's STEM was noise.\n\n### Intuitive Explanation\nIn the early design built by Manfred von Ardenne, the primary factor limiting the performance and practicality of the scanning transmission electron microscope was image noise.\n\n### Detailed Technical Explanation\nThe text notes that von Ardenne recognized transmitted electrons would not need to be refocused to form a high-resolution image (merely detected), which prevented image degradation from the chromatic aberration of imaging lenses as seen in traditional TEM (Ch. 1, PDF p.13 / Book p.2). However, the major limitation of this early STEM instrument was noise, which led von Ardenne to shift his efforts toward developing a universal TEM based on Ruska's design (Ch. 1, PDF p.13 / Book p.2).",
+   "latency_s": 7.0
+  },
+  {
+   "id": "q04",
+   "category": "exact_quotation",
+   "question": "Quote the sentence that says how long a patch of graphene can be observed at 60 keV.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    618
+   ],
+   "evidence_pages": [
+    618,
+    621,
+    651,
+    642,
+    636,
+    641,
+    643,
+    649
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    618
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 618,
+     "quote": "at 60 keV, i.e., below the threshold, one can observe the same patch of graphene for minutes to hours without any substantial changes",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.902,
+    "relevance": 0.608,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nAt 60 keV, one can observe the same patch of graphene for minutes to hours without any substantial changes.\n\n### Intuitive Explanation\nOperating at a lower primary energy (60 keV) avoids direct knock-on damage in light materials like graphene, allowing the same sample area to be viewed for extended periods ranging from minutes to hours without causing major structural alterations.\n\n### Detailed Technical Explanation\nAt a primary energy of 60 keV—which is below the knock-on thre",
+   "answer": "### Direct Answer\nAt 60 keV, one can observe the same patch of graphene for minutes to hours without any substantial changes.\n\n### Intuitive Explanation\nOperating at a lower primary energy (60 keV) avoids direct knock-on damage in light materials like graphene, allowing the same sample area to be viewed for extended periods ranging from minutes to hours without causing major structural alterations.\n\n### Detailed Technical Explanation\nAt a primary energy of 60 keV—which is below the knock-on threshold for materials made of light atoms such as graphene—direct knock-on damage is avoided, enabling the observation of the same patch of graphene for minutes to hours without substantial changes (Ch. 15, PDF p.618 / Book p.615). In contrast, imaging above the knock-on threshold at 100 keV causes holes to be drilled at a rapid pace (Ch. 15, PDF p.618 / Book p.615).",
+   "latency_s": 6.6
+  },
+  {
+   "id": "w01",
+   "category": "wrong_page",
+   "question": "Is the Cliff-Lorimer k-factor method described on PDF page 50 of the book? If not, where is it described?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    319,
+    334,
+    337
+   ],
+   "evidence_pages": [
+    334,
+    319,
+    337,
+    335,
+    336,
+    277,
+    140,
+    608
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    334
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 334,
+     "quote": "For quantitative X-ray analysis of thin-foil specimens, the Cliff- Lorimer ratio method (Cliff and Lorimer 1975 ) is widely applied and the compositions of constituent elements (e.g., C A and C B , which are usually defined as the weight fraction or wt%) can be determined from the measured characteristic X-ray intensities (above background) corresponding to the elements ( I A , I B ) as",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 334,
+     "quote": "For quantitative X-ray analysis of thin-foil specimens, the Cliff– Lorimer ratio method (Cliff and Lorimer 1975 ) is widely applied and the compositions of constituent elements (e.g., C A and C B , which are usually defined as the weight fraction or wt%) can be determined from the measured characteristic X-ray intensities (above background) corresponding to the elements ( I A , I B ) as \u0002 I A \u0003 C ",
+     "app_quote_verified": false,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": false,
+     "raw_token_coverage": 0.971,
+     "equation_fragment": false,
+     "support_level": "partial"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.617,
+    "relevance": 0.566,
+    "verbatim_quote_rate": 0.5,
+    "claim_support_rate": 0.5,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nNo, the Cliff-Lorimer k-factor method is not described on PDF page 50 [unverified page] of the book. Instead, it is described in Chapter 7 (specifically in Section 7.4.4 on quantitative X-ray analysis procedures, starting around PDF page 334 / Book p.328).\n\n### Intuitive Explanation\nThe Cliff-Lorimer method is a standard technique used in X-ray microanalysis to relate the measured X-ray signals from different elements in a thin sample directly to their weight fractions using a ",
+   "answer": "### Direct Answer\nNo, the Cliff-Lorimer k-factor method is not described on PDF page 50 [unverified page] of the book. Instead, it is described in Chapter 7 (specifically in Section 7.4.4 on quantitative X-ray analysis procedures, starting around PDF page 334 / Book p.328).\n\n### Intuitive Explanation\nThe Cliff-Lorimer method is a standard technique used in X-ray microanalysis to relate the measured X-ray signals from different elements in a thin sample directly to their weight fractions using a proportionality constant known as the k-factor. This topic is covered in the chapter dedicated to X-ray Energy-Dispersive Spectrometry in Scanning Transmission Electron Microscopes, rather than on PDF page 50 [unverified page].\n\n### Detailed Technical Explanation\nFor quantitative X-ray analysis of thin-foil specimens, the Cliff–Lorimer ratio method is widely applied. The compositions of constituent elements (such as weight fractions C_A and C_B) can be determined from measured characteristic X-ray intensities I_A and I_B using the relation C_A / C_B = k_{AB} (I_A / I_B), where k_{AB} is the Cliff–Lorimer k factor determined either theoretically or experimentally (Ch. 7, PDF p. 334 / Book p.328).\n\n### Equations & Definitions\nC_A / C_B = k_{AB} (I_A / I_B)\nwhere:\n- C_A, C_B = weight fractions (wt%) of constituent elements A and B\n- I_A, I_B = measured characteristic X-ray intensities (above background) corresponding to elements A and B\n- k_{AB} = Cliff–Lorimer k factor",
+   "latency_s": 7.8
+  },
+  {
+   "id": "w02",
+   "category": "wrong_page",
+   "question": "The missing wedge is explained on page 12, right? Where exactly does the book explain it?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    365,
+    367,
+    368,
+    385,
+    386
+   ],
+   "evidence_pages": [
+    367,
+    368,
+    386,
+    367,
+    365,
+    530,
+    385,
+    362
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    365,
+    367,
+    368
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 365,
+     "quote": "Here it is assumed that the N projections are spread evenly over π radians. However, in electron tomography there is almost always an upper limit to the tilt angle, leading to a loss of resolution in the least sampled direction 'the missing wedge', and an 'elongation' of objects in that direction (usually the optic axis)",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "The so-called missing wedge of information leads to a loss of fidelity in the reconstruction described previously",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 367,
+     "quote": "To improve matters further, dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8-6 , and the amount of lost information greatly reduced for a particular tilt range",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 368,
+     "quote": "To avoid the effects of the missing wedge completely, and thus achieve the 'best' possible reconstruction, there are specimen holders available that allow complete rotation of the specimen using a separate rotation mechanism (Koguchi et al. 2001 ) or a combination of an internal on-axis rotation coupled with the goniometer tilting mechanism",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 4,
+   "claims_raw_verbatim": 4,
+   "claims_raw_supported": 4,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.764,
+    "relevance": 0.255,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": true,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe book does not explain the missing wedge on page 12; rather, it is explained in Chapter 8 on STEM Tomography (specifically around PDF pages 365, 367, and 368).\n\n### Clarification on Premise / Misconceptions\nThe user's assertion that the missing wedge is explained on page 12 is incorrect according to the book passages; it is covered in Chapter 8 (STEM Tomography).\n\n### Intuitive Explanation\nThe missing wedge occurs because a microscope's sample holder cannot tilt a full 180 d",
+   "answer": "### Direct Answer\nThe book does not explain the missing wedge on page 12; rather, it is explained in Chapter 8 on STEM Tomography (specifically around PDF pages 365, 367, and 368).\n\n### Clarification on Premise / Misconceptions\nThe user's assertion that the missing wedge is explained on page 12 is incorrect according to the book passages; it is covered in Chapter 8 (STEM Tomography).\n\n### Intuitive Explanation\nThe missing wedge occurs because a microscope's sample holder cannot tilt a full 180 degrees. Because you cannot tilt the sample all the way flat, certain angles of information are never recorded by the detector. In three-dimensional reconstructions, this gap in data leads to a loss of resolution, blurring, and elongation of objects in the direction of the missing data.\n\n### Detailed Technical Explanation\nIn electron tomography, an upper limit to the tilt angle creates an under-sampling of high-frequency information and a loss of resolution in the least sampled direction, known as the 'missing wedge' (Ch. 8, PDF p.365 / Book p.360). This causes an 'elongation' of objects in that direction, usually along the optic axis (Ch. 8, PDF p.365 / Book p.360). The missing wedge of information leads to a loss of fidelity in the reconstruction (Ch. 8, PDF p.367 / Book p.362). To mitigate these effects, dual-axis tomography can be implemented by recording two tilt series with mutually perpendicular tilt axes, which reduces the missing wedge to a missing pyramid and greatly reduces lost information (Ch. 8, PDF p.367 / Book p.362). Alternatively, specialized holders allowing complete rotation (such as for needle-like or pillar-shaped specimens) can avoid the effects of the missing wedge completely (Ch. 8, PDF p.368 / Book p.363).\n\n### Figure 8–2 (PDF p.362 / Book p.357)\n\n**Stated in the caption:** A Fourier representation of the sampling of an object by a single tilt series of images. The radial lines represent Fourier planes. Although each plane might have an even sampling of data points, the ensemble of images leads to an under-sampling of high-frequency information and a consequent blurring of the reconstructed object. The blue region indicates the 'wedge' of missing information brought about by a limited tilt angle. θ is the angular sampling and α is the maximum tilt angle.\n\n**Stated in the surrounding text:** Figure 8-1 ... Figure 8-2 ... approach, known as weighted backprojection\n\n**Inferred, not stated in the book (the image itself is not analysed):** The blue region graphically represents the unmeasured Fourier space corresponding to tilt angles beyond the maximum experimental limit.\n\n### Figure 8–6 (PDF p.367 / Book p.362)\n\n**Stated in the caption:** (Top) The missing wedge of a single tilt series (grey) compared to the equivalent missing wedge from a dual-axis series (green) using the same maximum tilt angle. (Bottom) A simple geometrical comparison of the information lost in a single tilt series versus a dual-axis series. As an example one can see that a dual-axis tilt series with maximum tilt angle of 50 degrees has the same information as a single tilt series with a maximum tilt angle of 70 degrees.\n\n**Stated in the surrounding text:** To improve matters further, dual-axis tomography can be implemented in which two tilt series are recorded with one having a tilt axis perpendicular to the other. By combining the two series the missing wedge can be reduced to a missing pyramid, see Figure 8–6 , and the amount of lost information greatly reduced for a particular tilt range.\n\n**Inferred, not stated in the book (the image itself is not analysed):** Dual-axis acquisition reduces the unmeasured volume from a wedge shape to a smaller pyramid shape by intersecting two orthogonal tilt series.\n\n### Equations & Definitions\ne = (α + sin α cos α) / (α - sin α cos α)\nwhere:\n- e = elongation of objects as a function of maximum tilt angle\n- α = maximum tilt angle\n\nD = t cos α\nwhere:\n- D = modified diameter (effective reconstruction volume dimension)\n- t = thickness of the slab-shaped TEM sample\n- α = maximum tilt angle\n\n### Note on Evidence Coverage\nThe book does not contain any mention of the missing wedge on page 12; all relevant discussions are in Chapter 8.",
+   "latency_s": 8.0
+  },
+  {
+   "id": "w03",
+   "category": "wrong_page",
+   "question": "On which page does the book define brightness? I think it is page 300.",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    111
+   ],
+   "evidence_pages": [
+    623,
+    310,
+    110,
+    623,
+    301,
+    111,
+    111,
+    183
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    111
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 111,
+     "quote": "The crucial quantity is brightness B , which is defined as the current per unit area per unit solid angle subtended by the beam",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    },
+    {
+     "pdf_page": 111,
+     "quote": "Brightness is conserved in an optical system, and so knowledge of the brightness of the electron source allows calculation of the current available in the STEM probe",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 2,
+   "claims_raw_verbatim": 2,
+   "claims_raw_supported": 2,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.75,
+    "relevance": 0.0,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 1.0,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": false,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nYour guess of page 300 is incorrect; the book defines source brightness on PDF p.111 / Book p.100 (Section 2.6.1).\n\n### Clarification on Premise / Misconceptions\nYour guess that brightness is defined on page 300 is incorrect; it is defined earlier in Chapter 2 on PDF p.111 / Book p.100.\n\n### Intuitive Explanation\nBrightness is the amount of current packed into a specific area and pointing in a specific direction (solid angle). Think of it like a flashlight: a high-brightness so",
+   "answer": "### Direct Answer\nYour guess of page 300 is incorrect; the book defines source brightness on PDF p.111 / Book p.100 (Section 2.6.1).\n\n### Clarification on Premise / Misconceptions\nYour guess that brightness is defined on page 300 is incorrect; it is defined earlier in Chapter 2 on PDF p.111 / Book p.100.\n\n### Intuitive Explanation\nBrightness is the amount of current packed into a specific area and pointing in a specific direction (solid angle). Think of it like a flashlight: a high-brightness source packs a massive amount of beam current into a very tight, intense spot, which is essential for getting enough signal in a small STEM probe.\n\n### Detailed Technical Explanation\nThe book defines brightness ($B$) as the current per unit area per unit solid angle subtended by the beam (Ch. 2, PDF p.111 / Book p.100). It is a crucial quantity because brightness is conserved in an optical system, allowing one to calculate the current available in the STEM probe (Ch. 2, PDF p.111 / Book p.100). Furthermore, smaller STEM probes require higher brightness to provide a reasonable probe current (Ch. 2, PDF p.111 / Book p.100).\n\n### Equations & Definitions\nJ = B \\pi^2 \\alpha^2 d^2 / 4\nwhere J is the current available in the probe, B is brightness, \\alpha is the semi-angle, and d is the probe diameter (Ch. 2, PDF p.111 / Book p.100).",
+   "latency_s": 8.7
+  },
+  {
+   "id": "w04",
+   "category": "wrong_page",
+   "question": "Chapter 15 page 700 says graphene is imaged at 60 keV. What does the book actually say and on which page?",
+   "expect": "answer",
+   "abstained": false,
+   "llm_unavailable": false,
+   "gold_pages": [
+    618,
+    653,
+    654
+   ],
+   "evidence_pages": [
+    618,
+    636,
+    642,
+    649,
+    637,
+    651,
+    643,
+    641
+   ],
+   "retrieval_recall": 1.0,
+   "cited_pages": [
+    618
+   ],
+   "citation_precision_gold": 100.0,
+   "citation_precision_raw_supported": 100.0,
+   "claims": [
+    {
+     "pdf_page": 618,
+     "quote": "The scanning transmission electron microscope (STEM) is now able to produce electron probes as small as 1 Å at 60 keV, a primary energy that is low enough to avoid direct knock-on damage in materials made of light atoms such as graphene",
+     "app_quote_verified": true,
+     "raw_pdf_ok": true,
+     "raw_pdf_exact": true,
+     "raw_token_coverage": 1.0,
+     "equation_fragment": false,
+     "support_level": "verified"
+    }
+   ],
+   "removed_claims": 0,
+   "n_claims": 1,
+   "claims_raw_verbatim": 1,
+   "claims_raw_supported": 1,
+   "answer_correct": true,
+   "hallucinated": false,
+   "hallucination_reasons": [],
+   "refusal_correct": true,
+   "confidence": "medium",
+   "confidence_breakdown": {
+    "score": 0.852,
+    "relevance": 0.768,
+    "verbatim_quote_rate": 1.0,
+    "claim_support_rate": 1.0,
+    "sentence_support_rate": 0.8,
+    "unsupported_specifics": 0,
+    "bad_page_refs": 0,
+    "partial_answer": true,
+    "model_self_rating": "high"
+   },
+   "verification_status": "verified",
+   "unsupported_specifics": [],
+   "answer_preview": "### Direct Answer\nThe book states that graphene is imaged at 60 keV in Chapter 15, but it appears on PDF p.618 / Book p.615 (and subsequent pages like PDF p.636 / Book p.633, 637, 641, and 642), not on page 700.\n\n### Clarification on Premise / Misconceptions\nThe assertion that this is found on page 700 is incorrect; the material is located in Chapter 15 starting on PDF p.618 / Book p.615.\n\n### Intuitive Explanation\nThe user's reference to page 700 is incorrect. The book actually discusses imagin",
+   "answer": "### Direct Answer\nThe book states that graphene is imaged at 60 keV in Chapter 15, but it appears on PDF p.618 / Book p.615 (and subsequent pages like PDF p.636 / Book p.633, 637, 641, and 642), not on page 700.\n\n### Clarification on Premise / Misconceptions\nThe assertion that this is found on page 700 is incorrect; the material is located in Chapter 15 starting on PDF p.618 / Book p.615.\n\n### Intuitive Explanation\nThe user's reference to page 700 is incorrect. The book actually discusses imaging graphene at 60 keV in Chapter 15, starting on PDF page 618 / Book p.615, where it explains that a 60 keV primary beam energy is low enough to prevent direct knock-on damage in light materials like graphene.\n\n### Detailed Technical Explanation\nChapter 15 ('Atomic-Resolution STEM at Low Primary Energies') introduces the concept of 'gentle STEM' and states that electron probes of about 1 Å can be produced at 60 keV (Ch. 15, PDF p.618 / Book p.615). This primary energy is low enough to avoid direct knock-on damage in light atom materials such as graphene, enabling observation for extended periods without structural alteration (Ch. 15, PDF p.618 / Book p.615). Subsequent sections show experimental MAADF images of graphene acquired at 60 keV (Ch. 15, PDF p.636 / Book p.633, 637, 641, 642).\n\n### Note on Evidence Coverage\nThe user mentioned page 700, which is incorrect; the passages confirm the chapter and topic are in Chapter 15, starting on PDF p.618 / Book p.615.\n\n### Verification Notes\n- These statements could not be matched to the retrieved book passages and may reflect general knowledge rather than the textbook: “The assertion that this is found on page 700 is incorrect; the material is located in Chapter 15 starting on PDF p.618 / Book p.615.”",
+   "latency_s": 7.2
+  }
+ ]
+}

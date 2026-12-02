@@ -1,0 +1,671 @@
+{
+  "nodes": [
+    {
+      "id": "z-contrast-imaging",
+      "label": "Z-contrast Imaging",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "topic": "Imaging & Optics",
+      "pdf_page": 37,
+      "book_page": "26",
+      "summary": "An incoherent imaging technique where the signal intensity is approximately proportional to the square of the atomic number (Z). It utilizes a high-angle annular dark-field (HAADF) detector to collect Rutherford-scattered electrons.",
+      "key_takeaway": "Provides direct, intuitive mapping of atomic species based on mass.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.393,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "principle-of-reciprocity",
+      "label": "Principle of Reciprocity",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "topic": "Imaging & Optics",
+      "pdf_page": 103,
+      "book_page": "92",
+      "summary": "States that the signal at a detector from a source is identical if the source and detector positions are interchanged. This links the image formation in STEM to that of conventional TEM.",
+      "key_takeaway": "Establishes the equivalence between STEM and CTEM imaging modes.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.696,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "probe-formation",
+      "label": "Probe Formation",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "topic": "Imaging & Optics",
+      "pdf_page": 102,
+      "book_page": "91",
+      "summary": "The process of demagnifying the electron source into a sub-angstrom spot using electromagnetic lenses. The probe size determines the ultimate spatial resolution of the STEM.",
+      "key_takeaway": "Resolution is fundamentally limited by the probe size at the specimen.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.68,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "brightness-conservation",
+      "label": "Brightness Conservation",
+      "chapter_id": "ch-2",
+      "chapter_number": 2,
+      "topic": "Imaging & Optics",
+      "pdf_page": 111,
+      "book_page": "100",
+      "summary": "A fundamental law stating that the electron brightness (current per unit area per unit solid angle) remains constant through an ideal optical system. It dictates the maximum current available in a given probe size.",
+      "key_takeaway": "Limits the signal-to-noise ratio achievable for a specific resolution.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.562,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "electron-ronchigram",
+      "label": "Electron Ronchigram",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "topic": "Aberrations & Ronchigram",
+      "pdf_page": 127,
+      "book_page": "117",
+      "summary": "A shadow image of a thin specimen formed in the far-field, used to diagnose and align the electron probe. It reveals the angular dependence of phase shifts caused by aberrations.",
+      "key_takeaway": "The primary tool for real-time aberration diagnosis and alignment.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.577,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "aberration-function",
+      "label": "Aberration Function",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "topic": "Aberrations & Ronchigram",
+      "pdf_page": 128,
+      "book_page": "118",
+      "summary": "A mathematical description of the phase distortions introduced by the objective lens, typically expressed as a power series of the scattering angle. It includes terms like astigmatism, coma, and spherical aberration.",
+      "key_takeaway": "Defines the deviation of the wavefront from an ideal spherical shape.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.625,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "nion-method",
+      "label": "Nion Method",
+      "chapter_id": "ch-3",
+      "chapter_number": 3,
+      "topic": "Aberrations & Ronchigram",
+      "pdf_page": 136,
+      "book_page": "126",
+      "summary": "A specific computational approach for measuring aberrations by analyzing the geometric distortions in the Ronchigram. It allows for the automated correction of higher-order aberrations.",
+      "key_takeaway": "Enables sub-angstrom resolution through precise aberration measurement.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.524,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "spectrum-imaging",
+      "label": "Spectrum Imaging (SPIM)",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 172,
+      "book_page": "163",
+      "summary": "A technique where a full EELS or EDXS spectrum is acquired at every pixel in a 2D scan. This creates a 3D data cube (x, y, energy) for spatially resolved chemical analysis.",
+      "key_takeaway": "Allows for post-acquisition mapping of any chemical or electronic feature.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.7,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "core-loss-region",
+      "label": "Core-Loss Region",
+      "chapter_id": "ch-4",
+      "chapter_number": 4,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 178,
+      "book_page": "169",
+      "summary": "The high-energy part of the EELS spectrum corresponding to the excitation of inner-shell electrons to unoccupied states. It provides elemental identification and bonding information.",
+      "key_takeaway": "Contains the 'fingerprint' of elemental composition and oxidation states.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.483,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "dynamic-form-factor",
+      "label": "Dynamic Form Factor (DFF)",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 217,
+      "book_page": "209",
+      "summary": "A function that describes the response of a system to a momentum and energy transfer during an inelastic scattering event. It is the central quantity in the theory of EELS.",
+      "key_takeaway": "Connects the experimental EELS cross-section to the electronic structure of the material.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.576,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "dipole-approximation",
+      "label": "Dipole Approximation",
+      "chapter_id": "ch-5",
+      "chapter_number": 5,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 218,
+      "book_page": "210",
+      "summary": "A simplification in scattering theory valid for small momentum transfers, where the transition matrix element is dominated by dipole-allowed transitions. It relates EELS to optical absorption.",
+      "key_takeaway": "Simplifies the interpretation of ELNES by applying selection rules.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.485,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "probe-broadening",
+      "label": "Probe Broadening",
+      "chapter_id": "ch-7",
+      "chapter_number": 7,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 298,
+      "book_page": "292",
+      "summary": "The increase in the effective size of the electron probe as it travels through a specimen due to elastic and inelastic scattering. This effect degrades spatial resolution in thick samples.",
+      "key_takeaway": "Limits the analytical resolution in EDXS and EELS for thick specimens.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.5,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "radon-transform",
+      "label": "Radon Transform",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "topic": "3D, Diffraction & Fluctuation Methods",
+      "pdf_page": 360,
+      "book_page": "355",
+      "summary": "The mathematical foundation of tomography, representing the integral of a 3D object's property along straight lines. Reconstruction algorithms invert this transform to recover the 3D volume.",
+      "key_takeaway": "The mathematical basis for converting 2D projections into 3D models.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.444,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "projection-requirement",
+      "label": "Projection Requirement",
+      "chapter_id": "ch-8",
+      "chapter_number": 8,
+      "topic": "3D, Diffraction & Fluctuation Methods",
+      "pdf_page": 361,
+      "book_page": "356",
+      "summary": "The condition that the measured signal must be a monotonic, linear function of the physical property being reconstructed. HAADF-STEM often satisfies this better than bright-field imaging.",
+      "key_takeaway": "Crucial for accurate 3D reconstruction without artifacts.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.379,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "electron-nanodiffraction",
+      "label": "Electron Nanodiffraction",
+      "chapter_id": "ch-9",
+      "chapter_number": 9,
+      "topic": "3D, Diffraction & Fluctuation Methods",
+      "pdf_page": 398,
+      "book_page": "393",
+      "summary": "The acquisition of diffraction patterns from a localized area using a small, nearly parallel electron probe. It allows for the study of local crystal structure and strain.",
+      "key_takeaway": "Provides crystallographic information with nanometer-scale spatial resolution.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.654,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "abf-imaging",
+      "label": "Annular Bright Field (ABF) Imaging",
+      "chapter_id": "ch-10",
+      "chapter_number": 10,
+      "topic": "Imaging & Optics",
+      "pdf_page": 435,
+      "book_page": "431",
+      "summary": "An imaging mode that uses an annular detector in the bright-field region to capture light elements. It is particularly sensitive to oxygen and lithium atoms in complex oxides.",
+      "key_takeaway": "Enables the visualization of light atoms alongside heavy ones.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.567,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "structural-unit-model",
+      "label": "Structural Unit Model",
+      "chapter_id": "ch-11",
+      "chapter_number": 11,
+      "topic": "Materials Applications",
+      "pdf_page": 471,
+      "book_page": "467",
+      "summary": "A framework for describing grain boundary structures as a sequence of fundamental atomic building blocks or 'units'. It explains how boundary energy relates to atomic arrangement.",
+      "key_takeaway": "Provides a geometric basis for understanding interface properties.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.5,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "interface-reconstruction",
+      "label": "Interface Reconstruction",
+      "chapter_id": "ch-12",
+      "chapter_number": 12,
+      "topic": "Materials Applications",
+      "pdf_page": 530,
+      "book_page": "527",
+      "summary": "The rearrangement of atoms at a semiconductor interface to minimize dangling bonds and strain energy. STEM imaging provides direct evidence of these atomic-scale shifts.",
+      "key_takeaway": "Determines the electronic properties of semiconductor heterostructures.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.385,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "aberration-correction",
+      "label": "Aberration Correction",
+      "chapter_id": "ch-1",
+      "chapter_number": 1,
+      "topic": "Aberrations & Ronchigram",
+      "pdf_page": 56,
+      "book_page": "45",
+      "summary": "Multipole aberration correctors cancel the spherical aberration of the round objective lens; Ch. 1 reports sub-ångström resolution on single Au atoms with a corrected STEM at 120 kV (Batson et al. 2002).",
+      "key_takeaway": "The technological breakthrough that enabled atomic-resolution spectroscopy.",
+      "grounding": {
+        "page_supported": true,
+        "method": "manual audit",
+        "original_pdf_page": 552,
+        "reanchored": true
+      },
+      "audit_note": "Re-attributed from Ch. 13 p.552 (no corrector discussion) to Ch. 1 p.56."
+    },
+    {
+      "id": "hyperspace-crystallography",
+      "label": "Hyperspace Crystallography",
+      "chapter_id": "ch-14",
+      "chapter_number": 14,
+      "topic": "Materials Applications",
+      "pdf_page": 588,
+      "book_page": "585",
+      "summary": "A mathematical method for describing quasicrystals by projecting a periodic lattice from a higher-dimensional space into 3D. It explains the non-periodic but ordered structure.",
+      "key_takeaway": "Essential for modeling the long-range order of quasicrystalline materials.",
+      "grounding": {
+        "page_supported": false,
+        "term_support": 0.48,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "gentle-stem",
+      "label": "Gentle STEM",
+      "chapter_id": "ch-15",
+      "chapter_number": 15,
+      "topic": "Imaging & Optics",
+      "pdf_page": 618,
+      "book_page": "615",
+      "summary": "STEM operation at low primary beam energies (e.g., 60kV or below) to minimize knock-on damage in sensitive materials like graphene or carbon nanotubes.",
+      "key_takeaway": "Enables atomic-resolution imaging of beam-sensitive 2D materials.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.625,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "bulk-plasmon",
+      "label": "Bulk Plasmon",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 666,
+      "book_page": "663",
+      "summary": "A collective oscillation of valence electrons in a solid, typically appearing as a prominent peak in the low-loss EELS spectrum. Its energy relates to the electron density.",
+      "key_takeaway": "Used to measure local sample thickness and free-electron density.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.531,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "monochromation",
+      "label": "Monochromation",
+      "chapter_id": "ch-16",
+      "chapter_number": 16,
+      "topic": "Spectroscopy (EELS / ELNES / EDXS)",
+      "pdf_page": 676,
+      "book_page": "673",
+      "summary": "The use of an energy filter at the electron source to reduce the energy spread of the beam. This significantly improves the energy resolution of EELS spectra.",
+      "key_takeaway": "Enables the study of low-energy excitations like phonons and bandgaps.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.5,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "spin-state-transition",
+      "label": "Spin-State Transition Detection",
+      "chapter_id": "ch-17",
+      "chapter_number": 17,
+      "topic": "Materials Applications",
+      "pdf_page": 706,
+      "book_page": "703",
+      "summary": "The use of temperature-dependent EELS to observe changes in the electronic configuration (e.g., high-spin to low-spin) of transition metal ions in oxides.",
+      "key_takeaway": "Links macroscopic magnetic properties to local electronic structure.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.519,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "fluctuation-microscopy",
+      "label": "Fluctuation Microscopy",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "topic": "3D, Diffraction & Fluctuation Methods",
+      "pdf_page": 727,
+      "book_page": "725",
+      "summary": "A technique that measures the spatial variance of diffraction intensity to detect medium-range order (MRO) in amorphous materials that appear random in standard imaging.",
+      "key_takeaway": "Reveals hidden structural order in disordered or glassy systems.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.6,
+        "method": "term-overlap audit"
+      }
+    },
+    {
+      "id": "variance-vk",
+      "label": "Variance V(k)",
+      "chapter_id": "ch-18",
+      "chapter_number": 18,
+      "topic": "3D, Diffraction & Fluctuation Methods",
+      "pdf_page": 731,
+      "book_page": "729",
+      "summary": "The statistical variance of the intensity in a nanodiffraction pattern as a function of scattering vector k. It is the primary signal used in fluctuation electron microscopy.",
+      "key_takeaway": "Quantifies the degree of medium-range order in amorphous solids.",
+      "grounding": {
+        "page_supported": true,
+        "term_support": 0.609,
+        "method": "term-overlap audit"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "probe-formation",
+      "target": "brightness-conservation",
+      "relation": "builds_on",
+      "label": "limits probe current",
+      "audit_note": "Direction reversed: the target concept builds on the source, not vice versa."
+    },
+    {
+      "id": "e2",
+      "source": "aberration-function",
+      "target": "probe-formation",
+      "relation": "quantifies",
+      "label": "defines probe shape"
+    },
+    {
+      "id": "e3",
+      "source": "electron-ronchigram",
+      "target": "nion-method",
+      "relation": "enables",
+      "label": "provides diagnostic data"
+    },
+    {
+      "id": "e4",
+      "source": "nion-method",
+      "target": "aberration-correction",
+      "relation": "enables",
+      "label": "automates correction"
+    },
+    {
+      "id": "e5",
+      "source": "aberration-correction",
+      "target": "z-contrast-imaging",
+      "relation": "enables",
+      "label": "improves spatial resolution"
+    },
+    {
+      "id": "e6",
+      "source": "z-contrast-imaging",
+      "target": "abf-imaging",
+      "relation": "contrasts_with",
+      "label": "heavy vs light atoms"
+    },
+    {
+      "id": "e7",
+      "source": "z-contrast-imaging",
+      "target": "principle-of-reciprocity",
+      "relation": "builds_on",
+      "label": "theoretical foundation"
+    },
+    {
+      "id": "e8",
+      "source": "spectrum-imaging",
+      "target": "core-loss-region",
+      "relation": "enables",
+      "label": "spatially resolved chemistry"
+    },
+    {
+      "id": "e9",
+      "source": "core-loss-region",
+      "target": "dynamic-form-factor",
+      "relation": "builds_on",
+      "label": "scattering theory"
+    },
+    {
+      "id": "e10",
+      "source": "dynamic-form-factor",
+      "target": "dipole-approximation",
+      "relation": "builds_on",
+      "label": "simplified transitions"
+    },
+    {
+      "id": "e11",
+      "source": "monochromation",
+      "target": "bulk-plasmon",
+      "relation": "enables",
+      "label": "resolves low-loss peaks"
+    },
+    {
+      "id": "e12",
+      "source": "probe-broadening",
+      "target": "spectrum-imaging",
+      "relation": "quantifies",
+      "label": "limits analytical resolution"
+    },
+    {
+      "id": "e13",
+      "source": "radon-transform",
+      "target": "projection-requirement",
+      "relation": "enables",
+      "label": "mathematical reconstruction"
+    },
+    {
+      "id": "e14",
+      "source": "projection-requirement",
+      "target": "z-contrast-imaging",
+      "relation": "applies_to",
+      "label": "validates tomography"
+    },
+    {
+      "id": "e15",
+      "source": "electron-ronchigram",
+      "target": "electron-nanodiffraction",
+      "relation": "builds_on",
+      "label": "diffraction geometry"
+    },
+    {
+      "id": "e16",
+      "source": "fluctuation-microscopy",
+      "target": "electron-nanodiffraction",
+      "relation": "builds_on",
+      "label": "statistical diffraction",
+      "audit_note": "Direction reversed: the target concept builds on the source, not vice versa."
+    },
+    {
+      "id": "e17",
+      "source": "fluctuation-microscopy",
+      "target": "variance-vk",
+      "relation": "quantifies",
+      "label": "measures MRO"
+    },
+    {
+      "id": "e18",
+      "source": "structural-unit-model",
+      "target": "interface-reconstruction",
+      "relation": "applies_to",
+      "label": "models boundary atoms"
+    },
+    {
+      "id": "e19",
+      "source": "z-contrast-imaging",
+      "target": "interface-reconstruction",
+      "relation": "applies_to",
+      "label": "visualizes atomic shifts"
+    },
+    {
+      "id": "e20",
+      "source": "z-contrast-imaging",
+      "target": "hyperspace-crystallography",
+      "relation": "applies_to",
+      "label": "maps quasicrystal sites"
+    },
+    {
+      "id": "e21",
+      "source": "spectrum-imaging",
+      "target": "spin-state-transition",
+      "relation": "enables",
+      "label": "maps electronic states"
+    },
+    {
+      "id": "e22",
+      "source": "gentle-stem",
+      "target": "z-contrast-imaging",
+      "relation": "enables",
+      "label": "imaging without damage"
+    },
+    {
+      "id": "e23",
+      "source": "aberration-correction",
+      "target": "gentle-stem",
+      "relation": "enables",
+      "label": "resolution at low kV"
+    },
+    {
+      "id": "e24",
+      "source": "principle-of-reciprocity",
+      "target": "fluctuation-microscopy",
+      "relation": "applies_to",
+      "label": "links STEM/TEM modes"
+    },
+    {
+      "id": "e25",
+      "source": "core-loss-region",
+      "target": "spin-state-transition",
+      "relation": "applies_to",
+      "label": "ELNES sensitivity"
+    },
+    {
+      "id": "e26",
+      "source": "aberration-function",
+      "target": "electron-ronchigram",
+      "relation": "enables",
+      "label": "forms shadow patterns"
+    },
+    {
+      "id": "e27",
+      "source": "abf-imaging",
+      "target": "structural-unit-model",
+      "relation": "applies_to",
+      "label": "locates light atoms"
+    },
+    {
+      "id": "e28",
+      "source": "probe-formation",
+      "target": "electron-nanodiffraction",
+      "relation": "enables",
+      "label": "small probe diffraction"
+    },
+    {
+      "id": "e29",
+      "source": "bulk-plasmon",
+      "target": "core-loss-region",
+      "relation": "contrasts_with",
+      "label": "low vs high loss"
+    },
+    {
+      "id": "e30",
+      "source": "monochromation",
+      "target": "core-loss-region",
+      "relation": "enables",
+      "label": "sharpens edge features"
+    },
+    {
+      "id": "e31",
+      "source": "spectrum-imaging",
+      "target": "hyperspace-crystallography",
+      "relation": "applies_to",
+      "label": "chemical quasicrystal mapping"
+    },
+    {
+      "id": "e32",
+      "source": "z-contrast-imaging",
+      "target": "structural-unit-model",
+      "relation": "enables",
+      "label": "identifies unit atoms"
+    },
+    {
+      "id": "e33",
+      "source": "aberration-correction",
+      "target": "abf-imaging",
+      "relation": "enables",
+      "label": "high-res light atom imaging"
+    },
+    {
+      "id": "e34",
+      "source": "probe-broadening",
+      "target": "interface-reconstruction",
+      "relation": "applies_to",
+      "label": "limits interface sharpness"
+    }
+  ],
+  "topics": [
+    "3D, Diffraction & Fluctuation Methods",
+    "Aberrations & Ronchigram",
+    "Imaging & Optics",
+    "Materials Applications",
+    "Spectroscopy (EELS / ELNES / EDXS)"
+  ]
+}

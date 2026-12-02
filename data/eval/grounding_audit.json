@@ -1,0 +1,7153 @@
+{
+ "summary": {
+  "chapter_intelligence.connections_to_other_chapters": {
+   "items": 54,
+   "page_supported": 35,
+   "reanchorable": 0,
+   "on_chapter_start_page": 14,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.examples_and_applications": {
+   "items": 54,
+   "page_supported": 54,
+   "reanchorable": 0,
+   "on_chapter_start_page": 4,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.flashcards": {
+   "items": 54,
+   "page_supported": 53,
+   "reanchorable": 0,
+   "on_chapter_start_page": 6,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.important_concepts": {
+   "items": 72,
+   "page_supported": 72,
+   "reanchorable": 0,
+   "on_chapter_start_page": 7,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.important_definitions": {
+   "items": 72,
+   "page_supported": 72,
+   "reanchorable": 0,
+   "on_chapter_start_page": 12,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.important_quotations": {
+   "items": 54,
+   "page_supported": 54,
+   "reanchorable": 0,
+   "on_chapter_start_page": 0,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.key_arguments": {
+   "items": 54,
+   "page_supported": 52,
+   "reanchorable": 0,
+   "on_chapter_start_page": 6,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.mcqs": {
+   "items": 54,
+   "page_supported": 51,
+   "reanchorable": 0,
+   "on_chapter_start_page": 5,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "chapter_intelligence.study_questions": {
+   "items": 90,
+   "page_supported": 88,
+   "reanchorable": 0,
+   "on_chapter_start_page": 7,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "knowledge_graph.nodes": {
+   "items": 26,
+   "page_supported": 19,
+   "reanchorable": 0,
+   "on_chapter_start_page": 7,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "learn_bank.flashcards": {
+   "items": 54,
+   "page_supported": 53,
+   "reanchorable": 0,
+   "on_chapter_start_page": 6,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "learn_bank.quizzes": {
+   "items": 54,
+   "page_supported": 51,
+   "reanchorable": 0,
+   "on_chapter_start_page": 5,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "visual_studio.comparison_rows": {
+   "items": 7,
+   "page_supported": 5,
+   "reanchorable": 0,
+   "on_chapter_start_page": 2,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "visual_studio.flowchart.steps": {
+   "items": 6,
+   "page_supported": 5,
+   "reanchorable": 0,
+   "on_chapter_start_page": 1,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "visual_studio.process.steps": {
+   "items": 8,
+   "page_supported": 4,
+   "reanchorable": 0,
+   "on_chapter_start_page": 1,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  },
+  "visual_studio.timeline.steps": {
+   "items": 5,
+   "page_supported": 3,
+   "reanchorable": 0,
+   "on_chapter_start_page": 2,
+   "outside_chapter": 0,
+   "quotes_not_verbatim": 0
+  }
+ },
+ "rows": [
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 16,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.769,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 52,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.588,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 27,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 13,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 42,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 32,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.615,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 12,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.9,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 17,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.824,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 22,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 52,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 12,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.727,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 13,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.739,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 42,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 17,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.767,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 52,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.72,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 12,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 32,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 13,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.611,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 42,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 14,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.286,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 13,
+   "quote_verbatim": true,
+   "found_on": 13,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 12,
+   "quote_verbatim": true,
+   "found_on": 12,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 47,
+   "quote_verbatim": true,
+   "found_on": 47,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 103,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 105,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 110,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 103,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 107,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 108,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.688,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 104,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 107,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 110,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.95,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.941,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 104,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.84,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.793,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 105,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 103,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 103,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.143,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 102,
+   "quote_verbatim": true,
+   "found_on": 102,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 104,
+   "quote_verbatim": true,
+   "found_on": 104,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 110,
+   "quote_verbatim": true,
+   "found_on": 110,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 128,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 136,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 128,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 142,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 151,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.909,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 129,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 148,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.95,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 151,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.826,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.471,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 129,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.533,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.64,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 136,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.808,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 151,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.902,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 151,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 129,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.65,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 128,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.333,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 136,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.333,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 127,
+   "quote_verbatim": true,
+   "found_on": 127,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 133,
+   "quote_verbatim": true,
+   "found_on": 133,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 151,
+   "quote_verbatim": true,
+   "found_on": 151,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.85,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 174,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 174,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.85,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 199,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.533,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 187,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.533,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.941,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 175,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 187,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 196,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 193,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 196,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 199,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 174,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.742,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 187,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.524,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 196,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.56,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 181,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 193,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.692,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 193,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.652,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 181,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.684,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 174,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 181,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 172,
+   "quote_verbatim": true,
+   "found_on": 172,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 173,
+   "quote_verbatim": true,
+   "found_on": 173,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 193,
+   "quote_verbatim": true,
+   "found_on": 193,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 221,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.652,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 215,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 221,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 224,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 216,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 216,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.952,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.947,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 224,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 239,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 233,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 221,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.931,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 224,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.826,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 216,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.947,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.864,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 239,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.4,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 221,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.636,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 215,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.727,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 215,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.2,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 215,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.4,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 215,
+   "quote_verbatim": true,
+   "found_on": 215,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 218,
+   "quote_verbatim": true,
+   "found_on": 218,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 239,
+   "quote_verbatim": true,
+   "found_on": 239,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 256,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 260,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 263,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.684,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 275,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.522,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 255,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.52,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 266,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 272,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.483,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 254,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 257,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 263,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 266,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.955,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 267,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.64,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 255,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.824,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 255,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.909,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 260,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.793,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 263,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 272,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.651,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 257,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.676,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 275,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.706,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 256,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 263,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 275,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 260,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 266,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.78,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 254,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.71,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 256,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 254,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.2,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 255,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.375,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 254,
+   "quote_verbatim": true,
+   "found_on": 254,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 256,
+   "quote_verbatim": true,
+   "found_on": 256,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 266,
+   "quote_verbatim": true,
+   "found_on": 266,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 299,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.864,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 321,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.706,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.722,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 297,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 321,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 305,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.826,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 325,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.636,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 325,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 309,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 297,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.868,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 301,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.517,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 309,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 321,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.759,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 317,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.629,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 317,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 309,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.333,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 299,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 298,
+   "quote_verbatim": true,
+   "found_on": 298,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 298,
+   "quote_verbatim": true,
+   "found_on": 298,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 317,
+   "quote_verbatim": true,
+   "found_on": 317,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.727,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 376,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.654,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.85,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.55,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 379,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.708,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 364,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 373,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 379,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 382,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.636,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 382,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.947,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 358,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.69,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 376,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 379,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.676,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.65,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 358,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.531,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.621,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 385,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 382,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.286,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 378,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 358,
+   "quote_verbatim": true,
+   "found_on": 358,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 361,
+   "quote_verbatim": true,
+   "found_on": 361,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 367,
+   "quote_verbatim": true,
+   "found_on": 367,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 398,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 398,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 400,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.944,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 414,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 400,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 398,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 406,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 404,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 406,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.947,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 408,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 404,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 402,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.72,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.864,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 414,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 404,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.944,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 402,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 404,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 402,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.536,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 400,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 398,
+   "quote_verbatim": true,
+   "found_on": 398,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 399,
+   "quote_verbatim": true,
+   "found_on": 399,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 406,
+   "quote_verbatim": true,
+   "found_on": 406,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 434,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.773,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 441,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 434,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 437,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 441,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 447,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 451,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.562,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 451,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.55,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 441,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.773,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 447,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.524,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 443,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.609,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.788,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.583,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 449,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.731,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 434,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 443,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 451,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.739,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 445,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.48,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 443,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 434,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 434,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.2,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 447,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.333,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 434,
+   "quote_verbatim": true,
+   "found_on": 434,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 441,
+   "quote_verbatim": true,
+   "found_on": 441,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 437,
+   "quote_verbatim": true,
+   "found_on": 437,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.682,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 483,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 495,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 491,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.941,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 487,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 491,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 495,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.688,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.704,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.84,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 487,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.591,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 483,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 495,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 472,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.808,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.704,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 518,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 479,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 472,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.273,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 471,
+   "quote_verbatim": true,
+   "found_on": 471,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 473,
+   "quote_verbatim": true,
+   "found_on": 473,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 487,
+   "quote_verbatim": true,
+   "found_on": 487,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 527,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.591,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 530,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.706,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 527,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.688,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 528,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.588,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 526,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 526,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.786,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.722,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.583,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 530,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 531,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 533,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 527,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.607,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.704,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.704,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 531,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.538,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 527,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.783,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 528,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 530,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.458,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 526,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 526,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 527,
+   "quote_verbatim": true,
+   "found_on": 527,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 536,
+   "quote_verbatim": true,
+   "found_on": 536,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 529,
+   "quote_verbatim": true,
+   "found_on": 529,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 543,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 552,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.647,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 564,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.706,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 540,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.692,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 542,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 561,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.769,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 540,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 541,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.929,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 564,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 558,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 546,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 555,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 558,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.786,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 542,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.808,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 552,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.591,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 564,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 561,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.905,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 541,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 561,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 542,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.826,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.957,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 558,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.64,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 558,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 561,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 563,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 541,
+   "quote_verbatim": true,
+   "found_on": 541,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 558,
+   "quote_verbatim": true,
+   "found_on": 558,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 552,
+   "quote_verbatim": true,
+   "found_on": 552,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 590,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 587,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.909,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 593,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.692,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 587,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.867,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 594,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 586,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 596,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 587,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 594,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.552,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 604,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.577,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 596,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.462,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.739,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 590,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.815,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 594,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.444,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 586,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 587,
+   "quote_verbatim": true,
+   "found_on": 587,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 596,
+   "quote_verbatim": true,
+   "found_on": 596,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 604,
+   "quote_verbatim": true,
+   "found_on": 604,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.708,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 624,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.88,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 633,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 627,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.885,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.529,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 630,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 636,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 653,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 627,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 621,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.864,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 636,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 635,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 639,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.692,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 630,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.719,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 627,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.806,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 625,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.706,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 636,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.659,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 633,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.692,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 624,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 630,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 627,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.774,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 636,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.675,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 621,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.308,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 633,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.182,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 618,
+   "quote_verbatim": true,
+   "found_on": 618,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 618,
+   "quote_verbatim": true,
+   "found_on": 618,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 630,
+   "quote_verbatim": true,
+   "found_on": 630,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.955,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 666,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.783,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 670,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 662,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.944,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.727,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.85,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 678,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.913,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.64,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.852,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.783,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 662,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 674,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.375,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 662,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 663,
+   "quote_verbatim": true,
+   "found_on": 663,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 670,
+   "quote_verbatim": true,
+   "found_on": 670,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 674,
+   "quote_verbatim": true,
+   "found_on": 674,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.682,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 700,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.55,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.588,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 693,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.615,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 692,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 692,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 692,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 702,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.722,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 698,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.562,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 702,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 710,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 700,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.778,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.655,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 696,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.32,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 700,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.618,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.68,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 702,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.586,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 692,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 692,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.286,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 692,
+   "quote_verbatim": true,
+   "found_on": 692,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 694,
+   "quote_verbatim": true,
+   "found_on": 694,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 702,
+   "quote_verbatim": true,
+   "found_on": 702,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.933,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_concepts",
+   "pdf_page": 741,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 741,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.455,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.key_arguments",
+   "pdf_page": 739,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.538,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 727,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.929,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.941,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_definitions",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.examples_and_applications",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.565,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 741,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.792,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.808,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 739,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.study_questions",
+   "pdf_page": 745,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 727,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.flashcards",
+   "pdf_page": 741,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.533,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.773,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 745,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.mcqs",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 733,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.286,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 733,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.connections_to_other_chapters",
+   "pdf_page": 727,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 727,
+   "quote_verbatim": true,
+   "found_on": 727,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 728,
+   "quote_verbatim": true,
+   "found_on": 728,
+   "supported": true
+  },
+  {
+   "source": "chapter_intelligence.important_quotations",
+   "pdf_page": 745,
+   "quote_verbatim": true,
+   "found_on": 745,
+   "supported": true
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 12,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 32,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.789,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.941,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.737,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 151,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 173,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 193,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.864,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 239,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.4,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 256,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 263,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 275,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.875,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.65,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 402,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 404,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 443,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.545,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 451,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.739,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 445,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.917,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 473,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 483,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 495,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 527,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.783,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 534,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 541,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.818,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 561,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.846,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 600,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.87,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.812,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.938,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 624,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 630,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.632,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.765,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 700,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 727,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.923,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.flashcards",
+   "pdf_page": 741,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.533,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 13,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.611,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 42,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 47,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 104,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.84,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.793,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 109,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.8,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 129,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.65,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.652,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 181,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.684,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 174,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 221,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.833,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 230,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.636,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.857,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 260,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 266,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.78,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 254,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.71,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 317,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 309,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.593,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 358,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.531,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 367,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.621,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 402,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.536,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 412,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.889,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 399,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.75,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.48,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 443,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 439,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 472,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.714,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.808,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 499,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.704,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 528,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 530,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.458,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 536,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 542,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.826,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 549,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.957,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 558,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.64,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 596,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.462,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 602,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.739,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 590,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.815,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.733,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 627,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.774,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 636,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.675,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 672,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.643,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 668,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.762,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 694,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.618,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.68,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 702,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.586,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 728,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.773,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 745,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "learn_bank.quizzes",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.895,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.393,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 103,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.696,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 102,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.68,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.562,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 127,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.577,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 128,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 136,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.524,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.483,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.576,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 218,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.485,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 298,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.444,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 361,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.379,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 398,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.654,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.567,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 471,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 530,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.385,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 56,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.517,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 588,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.48,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 666,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.531,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 676,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 706,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.519,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 727,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.6,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "knowledge_graph.nodes",
+   "pdf_page": 731,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.609,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 111,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.81,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 128,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.556,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 299,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.flowchart.steps",
+   "pdf_page": 313,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.25,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.timeline.steps",
+   "pdf_page": 12,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.571,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.timeline.steps",
+   "pdf_page": 27,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.467,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.timeline.steps",
+   "pdf_page": 36,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.524,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.timeline.steps",
+   "pdf_page": 65,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.143,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.timeline.steps",
+   "pdf_page": 618,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.842,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 141,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.667,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 133,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.263,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 136,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.45,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 145,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.1,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 435,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.333,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 31,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.882,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 172,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.619,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 663,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.562,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.294,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.process.steps",
+   "pdf_page": 217,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.684,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 37,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.5,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 178,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.625,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 297,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 0.25,
+   "supported": false,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 360,
+   "in_chapter": true,
+   "is_chapter_start": false,
+   "score": 0.7,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  },
+  {
+   "source": "visual_studio.comparison_rows",
+   "pdf_page": 398,
+   "in_chapter": true,
+   "is_chapter_start": true,
+   "score": 1.0,
+   "supported": true,
+   "reanchor_to": null,
+   "reanchor_score": null
+  }
+ ],
+ "applied": false
+}

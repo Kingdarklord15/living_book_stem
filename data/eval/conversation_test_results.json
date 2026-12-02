@@ -1,0 +1,194 @@
+[
+  {
+    "turn": 1,
+    "query": "Explain the principle of reciprocity in Chapter 2 of the book.",
+    "has_sufficient_evidence": true,
+    "citations_count": 4,
+    "citations": [
+      {
+        "chunk_id": "chunk_00201",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.2 The Principle of Reciprocity",
+        "pdf_page": 103,
+        "book_page": "92",
+        "supporting_passage": "Consider elastic scattering so that all the electron waves in the microscope have the same energy. Under these conditions, the propagation of the electrons is time reversible.",
+        "rerank_score": 7.8778
+      },
+      {
+        "chunk_id": "chunk_00202",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.3 Interference Between Overlapping Discs",
+        "pdf_page": 104,
+        "book_page": "93",
+        "supporting_passage": "Applying this concept to STEM (Cowley 1969 , Zeitler and Thomson 1970 ), it becomes clear that the STEM imaging optics (before the sample) are equivalent to the imaging optics (after the sample) in the conventional TEM (CTEM).",
+        "rerank_score": 7.0345
+      },
+      {
+        "chunk_id": "chunk_00220",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.6.3 Partial Temporal Coherence",
+        "pdf_page": 112,
+        "book_page": "101",
+        "supporting_passage": "Furthermore, by reciprocity a finite-sized detector in STEM is equivalent to a finite source in CTEM, and the latter would be conventionally regarded as a source of partial coherence.",
+        "rerank_score": 3.838
+      },
+      {
+        "chunk_id": "chunk_00227",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.7 Annular Dark-Field Imaging",
+        "pdf_page": 114,
+        "book_page": "103",
+        "supporting_passage": "Furthermore, by reciprocity, the large annular detector is equivalent to a large (and therefore incoherent) illuminating source, and large sources are another route to ensuring that an imaging process is incoherent.",
+        "rerank_score": 1.4226
+      }
+    ],
+    "answer_preview": "### Direct Answer\nUnder conditions of elastic scattering where all electron waves possess the same energy, electron propagation is time reversible according to the principle of reciprocity (Ch. 2, PDF p.103 / Book p.92). This means points in a STEM detector plane can be swapped with electron sources",
+    "full_answer": "### Direct Answer\nUnder conditions of elastic scattering where all electron waves possess the same energy, electron propagation is time reversible according to the principle of reciprocity (Ch. 2, PDF p.103 / Book p.92). This means points in a STEM detector plane can be swapped with electron sources and the original source replaced with a detector to yield a similar intensity, establishing an equivalence between pre-sample STEM optics and post-specimen conventional TEM (CTEM) optics (Ch. 2, PDF pp. 103-104 / Book pp. 92-93).\n\n### Intuitive Explanation\nImagine running the movie of electron travel backward. If you replace the electron source with a detector and put the source where the detector was, the physical outcome and image contrast remain equivalent. In practical terms, a small axial detector in STEM corresponds to a coherent plane-wave illumination configuration in a conventional TEM (CTEM). Conversely, a large detector in STEM acts similarly to a large, incoherent illuminating source in CTEM.\n\n### Detailed Technical Explanation\nThe principle of reciprocity dictates that for elastic scattering (where all electrons share identical energy), electron propagation is time-reversible (Ch. 2, PDF p.103 / Book p.92). Consequently, the STEM imaging optics situated before the sample are equivalent to the imaging optics positioned after the sample in a conventional transmission electron microscope (CTEM) (Ch. 2, PDF p.104 / Book p.93). Furthermore, the detector plane in STEM plays a role equivalent to the illumination configuration in CTEM (Ch. 2, PDF p.104 / Book p.93). For bright-field (BF) imaging, CTEM ideally uses coherent plane-wave illumination and post-specimen optics to form a magnified image of the transmitted wave, whereas STEM uses imaging optics to form a highly demagnified image of the source (the electron probe) at the sample, which is then scanned while a small axial detector in the far field records plane-wave transmission (Ch. 2, PDF p.104 / Book p.93). The principle of reciprocity guarantees that image contrast shares the same mathematical and experimental form in both CTEM and STEM (Ch. 2, PDF p.104 / Book p.93). Additionally, concepts like partial spatial coherence due to a finite-sized detector in STEM map directly by reciprocity to a finite source (partial source coherence) in CTEM (Ch. 2, PDF p.112 / Book p.101), and a large annular detector in STEM is equivalent to a large, incoherent illuminating source in CTEM (Ch. 2, PDF p.114 / Book p.103).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+  },
+  {
+    "turn": 2,
+    "query": "Can you explain that using an everyday optical analogy?",
+    "has_sufficient_evidence": true,
+    "citations_count": 4,
+    "citations": [
+      {
+        "chunk_id": "chunk_00201",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.2 The Principle of Reciprocity",
+        "pdf_page": 103,
+        "book_page": "92",
+        "supporting_passage": "Consider elastic scattering so that all the electron waves in the microscope have the same energy. Under these conditions, the propagation of the electrons is time reversible.",
+        "rerank_score": 5.2683
+      },
+      {
+        "chunk_id": "chunk_00202",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.3 Interference Between Overlapping Discs",
+        "pdf_page": 104,
+        "book_page": "93",
+        "supporting_passage": "Applying this concept to STEM (Cowley 1969 , Zeitler and Thomson 1970 ), it becomes clear that the STEM imaging optics (before the sample) are equivalent to the imaging optics (after the sample) in the conventional TEM (CTEM).",
+        "rerank_score": 4.3501
+      },
+      {
+        "chunk_id": "chunk_00220",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.6.3 Partial Temporal Coherence",
+        "pdf_page": 112,
+        "book_page": "101",
+        "supporting_passage": "Furthermore, by reciprocity a finite-sized detector in STEM is equivalent to a finite source in CTEM, and the latter would be conventionally regarded as a source of partial coherence.",
+        "rerank_score": -0.2095
+      },
+      {
+        "chunk_id": "chunk_00227",
+        "chapter_id": "ch-2",
+        "chapter_number": 2,
+        "chapter_title": "The Principles of STEM Imaging",
+        "section": "2.7 Annular Dark-Field Imaging",
+        "pdf_page": 114,
+        "book_page": "103",
+        "supporting_passage": "Furthermore, by reciprocity, the large annular detector is equivalent to a large (and therefore incoherent) illuminating source, and large sources are another route to ensuring that an imaging process is incoherent.",
+        "rerank_score": 0.6742
+      }
+    ],
+    "answer_preview": "### Direct Answer\nUnder elastic scattering conditions where all electron waves possess the same energy, electron propagation is time-reversible, meaning that points in a STEM detector plane can be swapped with electron sources and the original source replaced with a detector to yield a similar inten",
+    "full_answer": "### Direct Answer\nUnder elastic scattering conditions where all electron waves possess the same energy, electron propagation is time-reversible, meaning that points in a STEM detector plane can be swapped with electron sources and the original source replaced with a detector to yield a similar intensity distribution (Ch. 2, PDF p.103 / Book p.92).\n\n### Intuitive Explanation\nImagine shining a flashlight from a tiny source through a slide onto a large screen. By the principle of reciprocity (time-reversibility), if you were to replace the large screen with an array of tiny light sources and place a single detector where the original flashlight bulb was, the detected intensity pattern would remain equivalent.\n\n### Detailed Technical Explanation\nThe principle of reciprocity states that under conditions of elastic scattering (where all electron waves have the same energy), electron propagation is time-reversible (Ch. 2, PDF p.103 / Book p.92). In practical terms, points in the original detector plane of a microscope can be replaced with electron sources, and the original source can be replaced with a detector, producing a similar intensity (Ch. 2, PDF p.103 / Book p.92). This establishes that the pre-sample imaging optics in a Scanning Transmission Electron Microscope (STEM) are equivalent to the post-sample imaging optics in a Conventional Transmission Electron Microscope (CTEM) (Ch. 2, PDF p.104 / Book p.93). For instance, bright-field (BF) imaging in STEM utilizes a small detector on the optic axis, which plays a reciprocal role to the small image pixel or coherent plane-wave illumination used in CTEM (Ch. 2, PDF p.104 / Book p.93). Furthermore, a finite-sized detector in STEM is equivalent to a finite source in CTEM (Ch. 2, PDF p.112 / Book p.101), and a large annular dark-field (ADF) detector is equivalent to a large, incoherent illuminating source (Ch. 2, PDF p.114 / Book p.103).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+  },
+  {
+    "turn": 3,
+    "query": "What mathematical equation describes this in the book and define its symbols?",
+    "has_sufficient_evidence": false,
+    "citations_count": 0,
+    "citations": [],
+    "answer_preview": "I could not find sufficient evidence for this answer in the book.",
+    "full_answer": "I could not find sufficient evidence for this answer in the book."
+  },
+  {
+    "turn": 4,
+    "query": "How does this relate to the HAADF contrast mechanism in Chapter 1?",
+    "has_sufficient_evidence": true,
+    "citations_count": 4,
+    "citations": [
+      {
+        "chunk_id": "chunk_00054",
+        "chapter_id": "ch-1",
+        "chapter_number": 1,
+        "chapter_title": "A Scan Through the History of STEM",
+        "section": "1.5 The High-Angle Annular Dark Field (HAADF) Signal",
+        "pdf_page": 31,
+        "book_page": "20",
+        "supporting_passage": "The Z -dependence of the scattering cross-section would increase to the Z 2 -dependence of unscreened Rutherford scattering from the nucleus, although they point out that the reduced signal level would most likely result in a resolution limited by signal to noise ratio rather than beam diameter.",
+        "rerank_score": 6.9403
+      },
+      {
+        "chunk_id": "chunk_00076",
+        "chapter_id": "ch-1",
+        "chapter_number": 1,
+        "chapter_title": "A Scan Through the History of STEM",
+        "section": "1.6 Atomic Resolution Incoherent Imaging of Crystals",
+        "pdf_page": 44,
+        "book_page": "33",
+        "supporting_passage": "We thus arrive at the picture that transverse coherence is primarily destroyed by the lateral extent of the detector but z -coherence is only destroyed by phonons.",
+        "rerank_score": 3.7211
+      },
+      {
+        "chunk_id": "chunk_00057",
+        "chapter_id": "ch-1",
+        "chapter_number": 1,
+        "chapter_title": "A Scan Through the History of STEM",
+        "section": "1.5 The High-Angle Annular Dark Field (HAADF) Signal",
+        "pdf_page": 33,
+        "book_page": "22",
+        "supporting_passage": "It was also realized that if the high-angle signal was generated incoherently then the integrated intensity from a small particle should be proportional to the number of atoms and not dependent on the imaging parameters such as resolution.",
+        "rerank_score": 5.4364
+      },
+      {
+        "chunk_id": "chunk_00100",
+        "chapter_id": "ch-1",
+        "chapter_number": 1,
+        "chapter_title": "A Scan Through the History of STEM",
+        "section": "1.9 The Successful Correction of Lens Aberrations",
+        "pdf_page": 55,
+        "book_page": "44",
+        "supporting_passage": "The incoherent nature of the HAADF image means that it is a much better approximation to a mass thickness image than a bright field image, even if diffraction effects are not completely avoidable.",
+        "rerank_score": 3.422
+      }
+    ],
+    "answer_preview": "### Direct Answer\nIn Chapter 1, the high-angle annular dark field (HAADF) contrast mechanism is described as utilizing an annular detector with a high inner scattering angle to collect high-angle scattered electrons, effectively suppressing diffraction contrast and yielding an intensity dependence r",
+    "full_answer": "### Direct Answer\nIn Chapter 1, the high-angle annular dark field (HAADF) contrast mechanism is described as utilizing an annular detector with a high inner scattering angle to collect high-angle scattered electrons, effectively suppressing diffraction contrast and yielding an intensity dependence related to unscreened Rutherford scattering from the nucleus (approximately $Z^2$) (Ch. 1, PDF p.31 / Book p.20). At these high angles, the Debye-Waller factor replaces coherent Bragg scattering with diffuse scattering (Ch. 1, PDF p.31 / Book p.20), and the image behaves as an incoherent, Z-contrast mass-thickness image (Ch. 1, PDF p.55 / Book p.44).\n\n### Intuitive Explanation\nThink of looking at a crystal where most electrons bounce off in predictable, sharp crystal-lattice directions (Bragg diffraction), making it hard to see specific heavy atoms against a complex background. By placing a ring-shaped detector so it only catches electrons that are violently deflected at very wide angles (high angles), you bypass the regular crystal diffraction patterns. Because these wide-angle scattering events happen very close to heavy atomic nuclei, the brightness in the image becomes directly tied to the atomic number ($Z$) of the atoms, making heavy elements stand out brightly like a map of atomic weights while hiding confusing background crystal patterns.\n\n### Detailed Technical Explanation\nChapter 1 traces the development and physical basis of the High-Angle Annular Dark Field (HAADF) signal, often referred to as Z-contrast imaging. Early proposals by Humphreys et al. (1973) and Crewe et al. (1975) recognized that increasing the inner collection angle of an annular dark field detector results in a scattering cross-section transitioning toward the $Z^2$ dependence of unscreened Rutherford scattering from the atomic nucleus (Ch. 1, PDF p.31 / Book p.20). Howie (1979) established that at such high scattering angles (typically requiring large angles to avoid coherent Bragg scattering), the Debye-Waller factor replaces coherent Bragg scattering with a diffuse signal (Ch. 1, PDF p.31 / Book p.20). Transverse coherence is primarily destroyed by the lateral extent of the detector, while z-coherence is destroyed by phonons (Ch. 1, PDF p.44 / Book p.33). Because the high-angle signal is generated incoherently, the integrated intensity from small particles becomes proportional to the number of atoms rather than dependent on specific imaging parameters like resolution (Ch. 1, PDF p.33 / Book p.22). Furthermore, channeling effects concentrate the electron flux onto the atomic columns, making each column act as an independent generator of high-angle scattering, meaning the HAADF image serves as a much better approximation to a mass-thickness image than a bright field image (Ch. 1, PDF p.55 / Book p.44).\n\n### Equations & Definitions\nNo specific mathematical formula is required for this qualitative concept"
+  },
+  {
+    "turn": 5,
+    "query": "Where exactly in the book is this discussed and what are the exact page numbers?",
+    "has_sufficient_evidence": true,
+    "citations_count": 1,
+    "citations": [
+      {
+        "chunk_id": "chunk_00259",
+        "chapter_id": "ch-3",
+        "chapter_number": 3,
+        "chapter_title": "The Electron Ronchigram",
+        "section": "3.2 A Brief Summary of Aberrations",
+        "pdf_page": 129,
+        "book_page": "119",
+        "supporting_passage": "The subscript N indicates the order of the aberration, S the symmetry or multiplicity, and A the orientation, a or b .",
+        "rerank_score": -6.2247
+      }
+    ],
+    "answer_preview": "### Direct Answer\nAberrations and the aberration function are discussed in detail in Chapter 3: The Electron Ronchigram, specifically in Section 3.2 (\"A Brief Summary of Aberrations\") on PDF page 129 (Book page 119).\n\n### Intuitive Explanation\nThe book presents a summary of aberration notations used",
+    "full_answer": "### Direct Answer\nAberrations and the aberration function are discussed in detail in Chapter 3: The Electron Ronchigram, specifically in Section 3.2 (\"A Brief Summary of Aberrations\") on PDF page 129 (Book page 119).\n\n### Intuitive Explanation\nThe book presents a summary of aberration notations used to describe how electron beams depart from ideal focusing. In Chapter 3, the aberration function is expressed mathematically using angular coordinates and specific indices representing the order, symmetry, and orientation of each aberration.\n\n### Detailed Technical Explanation\nChapter 3, Section 3.2 (\"A Brief Summary of Aberrations\") on PDF page 129 (Book page 119) introduces the notation for aberration coefficients and the aberration function $\\chi(u, v)$ (Ch. 3, PDF p.129 / Book p.119). Each term in the aberration expansion takes the form $C_{NS\\!A}$, where $N$ indicates the order of the aberration, $S$ the symmetry or multiplicity, and $A$ the orientation ($a$ or $b$) (Ch. 3, PDF p.129 / Book p.119).\n\n### Equations & Definitions\nThe aberration function expansion given in the text is:\n$\\chi(u, v) = C_{01a} u + C_{01b} v + C_{12a}(u^2 - v^2) + 2C_{12b}uv + \\dots$\nwhere:\n- $\\chi(u, v)$: aberration function as a function of angles $u$ and $v$\n- $C_{01a}, C_{01b}$: probe position terms\n- $C_{12a}, C_{12b}, \\dots$: aberration coefficients categorized by order ($N$), symmetry ($S$), and orientation ($A$) (Ch. 3, PDF p.129 / Book p.119)."
+  }
+]

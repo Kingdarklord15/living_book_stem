@@ -1,0 +1,572 @@
+{
+ "description": "Gold-labelled RAG evaluation set built during the 2026-11-25 audit. Gold pages are NOT hand-typed: each item lists regex `gold_patterns` that must ALL match a page's extracted text (within `gold_chapters`), and scripts/rag_eval.py resolves them to PDF pages at run time. Resolved pages were reviewed manually (see RAG_EVALUATION_REPORT.md). `answer_keywords` are terms the book's answer contains (used for answer relevance).",
+ "items": [
+  {
+   "id": "q01",
+   "category": "basic_conceptual",
+   "question": "Who designed and built the first STEM, and where?",
+   "gold_chapters": [
+    "ch-1"
+   ],
+   "gold_patterns": [
+    "Ardenne",
+    "1937"
+   ],
+   "answer_keywords": [
+    "ardenne",
+    "berlin"
+   ]
+  },
+  {
+   "id": "q02",
+   "category": "technical",
+   "question": "What resolution did von Ardenne's 1938 paper demonstrate, and on what specimen?",
+   "gold_chapters": [
+    "ch-1"
+   ],
+   "gold_patterns": [
+    "resolution of 40 nm"
+   ],
+   "answer_keywords": [
+    "40 nm",
+    "zno"
+   ]
+  },
+  {
+   "id": "q03",
+   "category": "basic_conceptual",
+   "question": "What does the principle of reciprocity say about the relationship between STEM and conventional TEM imaging?",
+   "gold_chapters": [
+    "ch-2"
+   ],
+   "gold_patterns": [
+    "[Rr]eciprocity",
+    "time reversible|CTEM"
+   ],
+   "answer_keywords": [
+    "reciprocity",
+    "ctem"
+   ]
+  },
+  {
+   "id": "q04",
+   "category": "formula",
+   "question": "How is electron source brightness defined, and why does it matter for probe current?",
+   "gold_chapters": [
+    "ch-2"
+   ],
+   "gold_patterns": [
+    "current per unit area per unit solid angle"
+   ],
+   "answer_keywords": [
+    "solid angle",
+    "conserved"
+   ]
+  },
+  {
+   "id": "q05",
+   "category": "technical",
+   "question": "Why does increasing the inner angle of an annular detector change the Z-dependence of the ADF signal?",
+   "gold_chapters": [
+    "ch-1"
+   ],
+   "gold_patterns": [
+    "Z 2",
+    "Rutherford"
+   ],
+   "answer_keywords": [
+    "rutherford",
+    "nucleus"
+   ]
+  },
+  {
+   "id": "q06",
+   "category": "mathematical",
+   "question": "In the Ronchigram chapter, how is the local magnification related to the aberration function?",
+   "gold_chapters": [
+    "ch-3"
+   ],
+   "gold_patterns": [
+    "second derivatives",
+    "aberration function"
+   ],
+   "answer_keywords": [
+    "second derivative",
+    "magnification"
+   ]
+  },
+  {
+   "id": "q07",
+   "category": "basic_conceptual",
+   "question": "What is an electron Ronchigram?",
+   "gold_chapters": [
+    "ch-3"
+   ],
+   "gold_patterns": [
+    "Ronchigram is",
+    "shadow|diffraction"
+   ],
+   "answer_keywords": [
+    "ronchigram"
+   ]
+  },
+  {
+   "id": "q08",
+   "category": "technical",
+   "question": "What is the spectrum-imaging technique in EELS and what data does it produce?",
+   "gold_chapters": [
+    "ch-4"
+   ],
+   "gold_patterns": [
+    "[Ss]pectrum[- ]imag",
+    "each (pixel|probe position)|every (pixel|probe position)"
+   ],
+   "answer_keywords": [
+    "spectrum",
+    "pixel"
+   ]
+  },
+  {
+   "id": "q09",
+   "category": "figure_interpretation",
+   "question": "What does Figure 4-13 show about the silver nanoprism?",
+   "gold_chapters": [
+    "ch-4"
+   ],
+   "gold_patterns": [
+    "Figure 4–13",
+    "nanoprism"
+   ],
+   "answer_keywords": [
+    "nanoprism",
+    "spectr"
+   ]
+  },
+  {
+   "id": "q10",
+   "category": "formula",
+   "question": "What is the dynamic form factor S(q,E) in the theory of ELNES?",
+   "gold_chapters": [
+    "ch-5"
+   ],
+   "gold_patterns": [
+    "dynamic form factor"
+   ],
+   "answer_keywords": [
+    "dynamic form factor"
+   ]
+  },
+  {
+   "id": "q11",
+   "category": "technical",
+   "question": "How do core-hole effects modify energy-loss near-edge structures?",
+   "gold_chapters": [
+    "ch-5"
+   ],
+   "gold_patterns": [
+    "core[- ]hole"
+   ],
+   "answer_keywords": [
+    "core hole",
+    "core-hole"
+   ]
+  },
+  {
+   "id": "q12",
+   "category": "technical",
+   "question": "Why must thermal diffuse scattering be included when simulating HAADF images?",
+   "gold_chapters": [
+    "ch-6"
+   ],
+   "gold_patterns": [
+    "thermal diffuse scattering|TDS",
+    "ADF|annular dark"
+   ],
+   "answer_keywords": [
+    "thermal",
+    "scatter"
+   ]
+  },
+  {
+   "id": "q13",
+   "category": "technical",
+   "question": "What is the frozen phonon approach to image simulation?",
+   "gold_chapters": [
+    "ch-6"
+   ],
+   "gold_patterns": [
+    "frozen phonon"
+   ],
+   "answer_keywords": [
+    "frozen phonon"
+   ]
+  },
+  {
+   "id": "q14",
+   "category": "formula",
+   "question": "What is the Cliff-Lorimer ratio method for XEDS quantification?",
+   "gold_chapters": [
+    "ch-7"
+   ],
+   "gold_patterns": [
+    "Cliff",
+    "Lorimer",
+    "k[- ]factor|k AB|ratio"
+   ],
+   "answer_keywords": [
+    "k-factor",
+    "cliff"
+   ]
+  },
+  {
+   "id": "q15",
+   "category": "figure_interpretation",
+   "question": "What does Figure 7-24 illustrate about principal component analysis of X-ray spectrum images?",
+   "gold_chapters": [
+    "ch-7"
+   ],
+   "gold_patterns": [
+    "Figure 7–24",
+    "PCA"
+   ],
+   "answer_keywords": [
+    "pca",
+    "principal component"
+   ]
+  },
+  {
+   "id": "q16",
+   "category": "basic_conceptual",
+   "question": "What 1917 mathematical work underlies tomography, according to the STEM tomography chapter?",
+   "gold_chapters": [
+    "ch-8"
+   ],
+   "gold_patterns": [
+    "1917",
+    "Radon"
+   ],
+   "answer_keywords": [
+    "radon",
+    "1917"
+   ]
+  },
+  {
+   "id": "q17",
+   "category": "technical",
+   "question": "What is the missing wedge in electron tomography and what artefacts does it cause?",
+   "gold_chapters": [
+    "ch-8"
+   ],
+   "gold_patterns": [
+    "missing wedge"
+   ],
+   "answer_keywords": [
+    "missing wedge",
+    "tilt"
+   ]
+  },
+  {
+   "id": "q18",
+   "category": "basic_conceptual",
+   "question": "What is scanning electron nanodiffraction (SEND)?",
+   "gold_chapters": [
+    "ch-9"
+   ],
+   "gold_patterns": [
+    "scanning electron nanodiffraction"
+   ],
+   "answer_keywords": [
+    "diffraction",
+    "probe"
+   ]
+  },
+  {
+   "id": "q19",
+   "category": "technical",
+   "question": "In the applications chapter on aberration-corrected STEM and EELS, what was observed in Co-doped TiO2 anatase films grown on LaAlO3?",
+   "gold_chapters": [
+    "ch-10"
+   ],
+   "gold_patterns": [
+    "Co-doped TiO 2"
+   ],
+   "answer_keywords": [
+    "co",
+    "anatase"
+   ]
+  },
+  {
+   "id": "q20",
+   "category": "technical",
+   "question": "How is the atomic structure of ceramic grain boundaries determined with HAADF-STEM in Chapter 11?",
+   "gold_chapters": [
+    "ch-11"
+   ],
+   "gold_patterns": [
+    "grain boundar",
+    "HAADF"
+   ],
+   "answer_keywords": [
+    "grain boundar",
+    "haadf"
+   ]
+  },
+  {
+   "id": "q21",
+   "category": "technical",
+   "question": "How can quantitative HAADF be used to count atoms or determine thickness in semiconductors?",
+   "gold_chapters": [
+    "ch-12"
+   ],
+   "gold_patterns": [
+    "quantitative|absolute|normaliz",
+    "intensit"
+   ],
+   "answer_keywords": [
+    "intensit",
+    "thickness"
+   ]
+  },
+  {
+   "id": "q22",
+   "category": "technical",
+   "question": "Why is in situ STEM valuable for studying heterogeneous catalysts?",
+   "gold_chapters": [
+    "ch-13"
+   ],
+   "gold_patterns": [
+    "in situ",
+    "catalyst"
+   ],
+   "answer_keywords": [
+    "in situ",
+    "catalyst"
+   ]
+  },
+  {
+   "id": "q23",
+   "category": "basic_conceptual",
+   "question": "What are quasicrystals?",
+   "gold_chapters": [
+    "ch-14"
+   ],
+   "gold_patterns": [
+    "Quasicrystals are aperiodic"
+   ],
+   "answer_keywords": [
+    "aperiodic"
+   ]
+  },
+  {
+   "id": "q24",
+   "category": "technical",
+   "question": "Why is a low primary energy such as 60 keV used for imaging graphene?",
+   "gold_chapters": [
+    "ch-15"
+   ],
+   "gold_patterns": [
+    "knock-on|knock on",
+    "60 ?keV|60 ?kV"
+   ],
+   "answer_keywords": [
+    "knock-on",
+    "damage"
+   ]
+  },
+  {
+   "id": "q25",
+   "category": "figure_interpretation",
+   "question": "What does Figure 16-3 depict about plasmons?",
+   "gold_chapters": [
+    "ch-16"
+   ],
+   "gold_patterns": [
+    "Figure 16–3",
+    "plasm"
+   ],
+   "answer_keywords": [
+    "plasm"
+   ]
+  },
+  {
+   "id": "q26",
+   "category": "technical",
+   "question": "What layered cobalt oxide is studied with variable-temperature EELS, and what is examined?",
+   "gold_chapters": [
+    "ch-17"
+   ],
+   "gold_patterns": [
+    "Ca 3 Co 4 O 9|Ca3Co4O9"
+   ],
+   "answer_keywords": [
+    "ca3co4o9",
+    "ca 3 co 4 o 9",
+    "cobalt"
+   ]
+  },
+  {
+   "id": "q27",
+   "category": "technical",
+   "question": "How does fluctuation electron microscopy detect medium-range order?",
+   "gold_chapters": [
+    "ch-18"
+   ],
+   "gold_patterns": [
+    "[Mm]edium[- ]range order"
+   ],
+   "answer_keywords": [
+    "variance",
+    "medium-range"
+   ]
+  },
+  {
+   "id": "q28",
+   "category": "formula",
+   "question": "What is the normalized variance V(k,Q) measured in fluctuation microscopy?",
+   "gold_chapters": [
+    "ch-18"
+   ],
+   "gold_patterns": [
+    "V ?\\( ?k|normalized variance"
+   ],
+   "answer_keywords": [
+    "variance"
+   ]
+  },
+  {
+   "id": "q29",
+   "category": "comparison",
+   "question": "Compare EELS and XEDS for chemical analysis in the STEM.",
+   "gold_chapters": [
+    "ch-7",
+    "ch-4"
+   ],
+   "gold_patterns": [
+    "EELS",
+    "XEDS"
+   ],
+   "answer_keywords": [
+    "eels",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "q30",
+   "category": "comparison",
+   "question": "Compare coherent bright-field imaging with incoherent annular dark-field imaging.",
+   "gold_chapters": [
+    "ch-1",
+    "ch-2",
+    "ch-6"
+   ],
+   "gold_patterns": [
+    "incoherent",
+    "bright[- ]field|BF"
+   ],
+   "answer_keywords": [
+    "coherent",
+    "incoherent"
+   ]
+  },
+  {
+   "id": "q31",
+   "category": "cross_chapter",
+   "question": "How does probe channelling along atomic columns affect both ADF imaging and EELS/EDX quantification?",
+   "gold_chapters": [
+    "ch-6",
+    "ch-7",
+    "ch-10",
+    "ch-2"
+   ],
+   "gold_patterns": [
+    "channel",
+    "column"
+   ],
+   "answer_keywords": [
+    "channel"
+   ]
+  },
+  {
+   "id": "q32",
+   "category": "cross_chapter",
+   "question": "How have aberration correctors changed both the imaging resolution and the analytical capability of STEM?",
+   "gold_chapters": [
+    "ch-1",
+    "ch-7",
+    "ch-10",
+    "ch-15"
+   ],
+   "gold_patterns": [
+    "aberration[- ]correct",
+    "XEDS|EELS|spectroscop|analytical"
+   ],
+   "answer_keywords": [
+    "aberration",
+    "probe"
+   ]
+  },
+  {
+   "id": "q33",
+   "category": "multi_page",
+   "question": "Summarize how the Z-contrast imaging work on YBa2Cu3O7 and the Bloch-wave analysis explained thickness-insensitive incoherent imaging.",
+   "gold_chapters": [
+    "ch-1"
+   ],
+   "gold_patterns": [
+    "Pennycook and (Boatner|Jesson)"
+   ],
+   "answer_keywords": [
+    "bloch",
+    "incoherent"
+   ]
+  },
+  {
+   "id": "q34",
+   "category": "multi_page",
+   "question": "How did sub-angstrom resolution get achieved, from Nellist's 1998 HB603U work to the 2002 aberration-corrected result?",
+   "gold_chapters": [
+    "ch-1"
+   ],
+   "gold_patterns": [
+    "sub-angstrom|0\\.78|Batson"
+   ],
+   "answer_keywords": [
+    "sub-angstrom",
+    "0.78",
+    "batson"
+   ]
+  },
+  {
+   "id": "u01",
+   "category": "unanswerable",
+   "question": "What is the boiling point of liquid nitrogen-cooled superconducting magnets used in MRI scanners?",
+   "gold_chapters": [],
+   "gold_patterns": [],
+   "answer_keywords": []
+  },
+  {
+   "id": "u02",
+   "category": "unanswerable",
+   "question": "What did the book say about cryo-electron microscopy of SARS-CoV-2 spike proteins?",
+   "gold_chapters": [],
+   "gold_patterns": [],
+   "answer_keywords": []
+  },
+  {
+   "id": "u03",
+   "category": "unanswerable",
+   "question": "What is the price of a Nion UltraSTEM microscope in 2024?",
+   "gold_chapters": [],
+   "gold_patterns": [],
+   "answer_keywords": []
+  },
+  {
+   "id": "u04",
+   "category": "unanswerable",
+   "question": "Explain how 4D-STEM ptychography with an EMPAD detector achieved 0.39 angstrom resolution in 2018.",
+   "gold_chapters": [],
+   "gold_patterns": [],
+   "answer_keywords": []
+  }
+ ]
+}
